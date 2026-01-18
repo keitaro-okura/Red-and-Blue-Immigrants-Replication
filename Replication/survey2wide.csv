@@ -1,0 +1,1310 @@
+"ResponseId","RespParty","RespParty2","RespRace","RespGender","RespAge","RespEducation3","Condition_Venezuela","DV_Choose","DV_Diff","DV_Expire","DV_Expire_Scale2","DV_College","DV_Legal"
+"R_2cpX8kNqWu8T6BK","Democrat","Democrat","White","Man","18-24","Some college/Associate","Treat Venezuela",1,1,4,0.75,1,1
+"R_6DtZhDyf07mN87f","Democrat","Democrat","White","Man","25-34","BA","Control Venezuela",1,-2,4,0.75,1,1
+"R_6kpj8a1E6S3aJKz","Democrat","Democrat","White","Woman","18-24","Some college/Associate","Treat Venezuela",0,0,1,0,1,1
+"R_7DMVUgVwSNXquSO","Republican","Republican","White","Man","65+","BA","Control Venezuela",1,3,5,1,0,1
+"R_1J5kpMFWid3xIij","Democrat","Democrat","White","Woman","45-54","HS or less","Control Venezuela",1,6,1,0,1,1
+"R_6ahpvKcYMfZNdul","Independent","Republican","White","Woman","65+","Some college/Associate","Treat Venezuela",1,0,5,1,0,1
+"R_1lPHdWi42rQf4Uz","Republican","Republican","White","Woman","25-34","HS or less","Control Venezuela",1,1,2,0.25,1,1
+"R_6N8JkqznuhLJPJK","Independent","Republican","White","Man","45-54","Some college/Associate","Treat Venezuela",0,0,3,0.5,0,1
+"R_6xQS1Kbawa47KCg","Independent","Democrat","White","Woman","45-54","BA","Treat Venezuela",1,1,2,0.25,0,1
+"R_1c0hxxScyUstvRX","Independent","Republican","Other","Man","18-24","Some college/Associate","Control Venezuela",1,1,1,0,1,1
+"R_6S2lHnFwBFNlR3G","Democrat","Democrat","White","Woman","35-44","HS or less","Control Venezuela",0,1,3,0.5,1,1
+"R_6VDTHl4IHdzdr7W","Democrat","Democrat","Black or African American","Man","55-64","Some college/Associate","Control Venezuela",0,-1,2,0.25,1,1
+"R_6CcVJ3IMj0kUgEF","Democrat","Democrat","White","Woman","65+","BA","Treat Venezuela",1,2,2,0.25,1,1
+"R_7xy9T0VkBbR4QI9","Republican","Republican","Hispanic or Latino","Man","18-24","BA","Treat Venezuela",0,-1,2,0.25,0,1
+"R_60i7iqtdhzBLRHR","Democrat","Democrat","Hispanic or Latino","Man","65+","Some college/Associate","Treat Venezuela",1,0,2,0.25,0,1
+"R_3CEHYjyy9O80skl","Republican","Republican","White","Woman","45-54","Some college/Associate","Treat Venezuela",1,0,4,0.75,0,1
+"R_6QYozj423SbNjMQ","Democrat","Democrat","White","Woman","18-24","Some college/Associate","Treat Venezuela",1,0,1,0,1,1
+"R_3MQjJrWoEkNImC0","Independent","Republican","Hispanic or Latino","Man","35-44","BA+","Control Venezuela",0,0,5,1,0,1
+"R_14s5BdpyKyiLUs1","Democrat","Democrat","White","Woman","35-44","Some college/Associate","Treat Venezuela",1,1,1,0,1,1
+"R_6Pvgc5VsUxtQT5C","Democrat","Democrat","Black or African American","Man","65+","HS or less","Control Venezuela",1,0,4,0.75,1,1
+"R_3i8K8qUdltoBfHG","Independent","Republican","White","Man","25-34","BA","Treat Venezuela",0,0,3,0.5,0,1
+"R_7NErpZf37mJ05Mi","Republican","Republican","White","Man","25-34","BA","Treat Venezuela",0,0,3,0.5,0,1
+"R_5TEzbWpJsMP9iVj","Independent","Democrat","Black or African American","Woman","18-24","HS or less","Control Venezuela",0,-1,3,0.5,0,1
+"R_12tOEToEEIUXnlp","Democrat","Democrat","Asian","Man","45-54","BA+","Control Venezuela",1,6,1,0,1,1
+"R_6ylUHqT2IYj6Zvw","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",0,0,5,1,0,1
+"R_5XHGLhwznzNKHqp","Republican","Republican","White","Man","45-54","BA","Control Venezuela",1,3,5,1,0,1
+"R_3qpmVfoYZizrrBa","Independent","Republican","White","Woman","25-34","BA","Control Venezuela",0,-2,4,0.75,0,1
+"R_5kbL8MbGK3BrRYP","Republican","Republican","Hispanic or Latino","Woman","35-44","Some college/Associate","Treat Venezuela",0,0,2,0.25,1,1
+"R_3zYBk5anTlTp8z3","Independent","Republican","White","Man","65+","Some college/Associate","Treat Venezuela",1,5,4,0.75,0,1
+"R_5rADjAWUWEfxkA1","Republican","Republican","White","Woman","65+","BA","Control Venezuela",0,0,4,0.75,0,1
+"R_38Y80Uc2XRkNgEJ","Independent","Democrat","Other","Man","18-24","Some college/Associate","Treat Venezuela",1,1,1,0,1,1
+"R_5lkiUNx7p2kGR9v","Independent","Republican","White","Man","45-54","BA","Control Venezuela",0,0,4,0.75,1,1
+"R_1YfUBlWMj12eU3I","Democrat","Democrat","White","Man","45-54","BA","Control Venezuela",1,0,1,0,1,1
+"R_1ONp2Xchf8ReBbj","Democrat","Democrat","White","Man","35-44","BA+","Treat Venezuela",0,0,2,0.25,1,1
+"R_1meLPiKj3jqjRBi","Republican","Republican","White","Woman","45-54","Some college/Associate","Control Venezuela",0,-2,2,0.25,0,1
+"R_3E59RtYj4vIJh9E","Democrat","Democrat","Hispanic or Latino","Man","18-24","Some college/Associate","Treat Venezuela",1,1,1,0,1,1
+"R_68Sg0p3wdHspMRc","Independent","Democrat","Hispanic or Latino","Man","45-54","HS or less","Treat Venezuela",0,0,3,0.5,0,1
+"R_31ckhptZeHagtTJ","Democrat","Democrat","White","Woman","18-24","Some college/Associate","Treat Venezuela",0,0,2,0.25,1,1
+"R_6Kv5ecnE2DKFgpb","Independent","Democrat","White","Man","45-54","Some college/Associate","Treat Venezuela",0,-2,3,0.5,0,1
+"R_5ixoIX8QLnWTL0d","Independent","Republican","White","Man","65+","Some college/Associate","Treat Venezuela",1,0,2,0.25,0,1
+"R_7msVFlPIYJ5LWxO","Democrat","Democrat","White","Something else (please specify)","18-24","BA","Control Venezuela",0,0,2,0.25,1,1
+"R_5hwqOYWV8dlcPAZ","Democrat","Democrat","White","Man","45-54","Some college/Associate","Control Venezuela",1,0,2,0.25,1,1
+"R_1PXdIUny0p8Q7Pq","Republican","Republican","White","Man","65+","BA+","Treat Venezuela",0,0,1,0,1,1
+"R_7IXBqUQy6KomlNr","Independent","Democrat","White","Man","55-64","Some college/Associate","Control Venezuela",0,-2,1,0,0,1
+"R_5egbT7IUpiDI0HF","Independent","Republican","White","Woman","18-24","Some college/Associate","Treat Venezuela",0,-1,1,0,1,1
+"R_5wzzCZ1KVZsw0io","Democrat","Democrat","White","Man","25-34","BA+","Control Venezuela",0,-1,5,1,0,1
+"R_75yfew0IYNOlHFA","Democrat","Democrat","Asian","Woman","25-34","BA","Control Venezuela",1,0,5,1,0,1
+"R_7klpqB7SfTUPUsx","Republican","Republican","White","Man","55-64","Some college/Associate","Control Venezuela",1,2,5,1,0,1
+"R_79gd7EikzPGYkx3","Democrat","Democrat","White","Woman","65+","Some college/Associate","Treat Venezuela",0,0,2,0.25,0,1
+"R_6n0gE800jFEJhwN","Democrat","Democrat","White","Woman","65+","Some college/Associate","Treat Venezuela",1,1,3,0.5,1,1
+"R_7egmArCo32uO955","Independent","Republican","Black or African American","Man","35-44","Some college/Associate","Control Venezuela",1,0,5,1,0,1
+"R_7lKxC1vwQzAciBe","Democrat","Democrat","White","Woman","65+","BA","Control Venezuela",1,1,2,0.25,0,1
+"R_3y2QdOKl8DijjP6","Democrat","Democrat","White","Man","65+","BA","Control Venezuela",1,0,5,1,1,1
+"R_7xKMiPpoCTQLpYl","Democrat","Democrat","White","Man","25-34","BA","Treat Venezuela",0,0,3,0.5,0,1
+"R_5pb4wuGq59Cqpup","Republican","Republican","Hispanic or Latino","Man","25-34","HS or less","Control Venezuela",1,0,1,0,0,1
+"R_1jzINqWoHeZxaaR","Democrat","Democrat","White","Woman","65+","Some college/Associate","Control Venezuela",0,-1,1,0,1,1
+"R_6uKNADw6W5iEAy5","Republican","Republican","White","Man","25-34","HS or less","Control Venezuela",1,2,5,1,0,1
+"R_778xDoCYCosTvY6","Democrat","Democrat","Asian","Woman","18-24","Some college/Associate","Control Venezuela",0,0,4,0.75,1,1
+"R_7NPccTnldnHkOq2","Independent","Democrat","White","Man","45-54","BA","Control Venezuela",1,1,1,0,1,1
+"R_6L5NZqd9540NQv4","Republican","Republican","Black or African American","Woman","35-44","HS or less","Treat Venezuela",0,0,5,1,0,1
+"R_7ME6jGmc9YplGjs","Republican","Republican","White","Man","55-64","Some college/Associate","Treat Venezuela",1,2,3,0.5,1,1
+"R_71L6j8Z7Rd4xXAa","Democrat","Democrat","White","Woman","55-64","Some college/Associate","Treat Venezuela",0,-3,5,1,0,1
+"R_3iFk4G0b8ZsTePx","Independent","Republican","Asian","Man","25-34","BA","Treat Venezuela",1,3,4,0.75,0,1
+"R_7CmojnoSYaVmlU6","Democrat","Democrat","Black or African American","Man","35-44","Some college/Associate","Treat Venezuela",0,-2,2,0.25,1,1
+"R_3ELmYL1uVCnUGOy","Democrat","Democrat","White","Woman","45-54","BA","Treat Venezuela",0,0,1,0,1,1
+"R_5saHWh6WzdMr7p8","Democrat","Democrat","Asian","Man","35-44","BA","Control Venezuela",1,0,3,0.5,1,1
+"R_7z5yuDNnbx6ILB2","Independent","Democrat","Other","Man","65+","Some college/Associate","Treat Venezuela",0,-2,4,0.75,0,1
+"R_5ZPwxGPeFtrzEEz","Democrat","Democrat","White","Woman","35-44","BA","Control Venezuela",0,0,5,1,0,1
+"R_78ULYkwBZDscr2E","Independent","Democrat","White","Woman","55-64","BA","Control Venezuela",1,3,2,0.25,1,1
+"R_5ZHSf9pKZQu1aY0","Republican","Republican","White","Woman","45-54","BA","Control Venezuela",1,0,5,1,0,1
+"R_72ocA6eQxViG48L","Democrat","Democrat","White","Man","45-54","BA","Treat Venezuela",1,0,2,0.25,1,1
+"R_5lvQCDgwDY0Cfu1","Independent","Republican","White","Man","25-34","Some college/Associate","Treat Venezuela",0,-2,3,0.5,0,1
+"R_7FM4zsiwH8W8ziU","Republican","Republican","Hispanic or Latino","Man","45-54","HS or less","Control Venezuela",1,0,3,0.5,1,1
+"R_7zYKB4FlGzpByOw","Democrat","Democrat","Other","Woman","65+","BA","Control Venezuela",0,-2,1,0,0,1
+"R_3VdyPFm1ULxlKlv","Republican","Republican","White","Something else (please specify)","65+","HS or less","Treat Venezuela",1,2,5,1,0,1
+"R_5fZUUWP6aEbV255","Democrat","Democrat","White","Woman","65+","HS or less","Treat Venezuela",1,2,2,0.25,1,1
+"R_7QRKVh2unJPmo3i","Republican","Republican","White","Woman","35-44","Some college/Associate","Control Venezuela",0,0,4,0.75,1,1
+"R_6ASVXp2ieyMBla5","Republican","Republican","White","Man","55-64","HS or less","Treat Venezuela",1,1,5,1,0,1
+"R_7mnyEnSjd4MSnvz","Independent","Democrat","Black or African American","Woman","55-64","Some college/Associate","Control Venezuela",1,0,3,0.5,0,1
+"R_5rMuZJCMRXahhtL","Democrat","Democrat","Asian","Man","18-24","Some college/Associate","Control Venezuela",1,0,3,0.5,0,1
+"R_7Yb9BlQkrTFZDqy","Independent","Republican","Black or African American","Man","35-44","HS or less","Treat Venezuela",0,0,5,1,1,1
+"R_3qgndiz0S2ADfRw","Democrat","Democrat","Black or African American","Woman","25-34","Some college/Associate","Treat Venezuela",1,2,3,0.5,1,1
+"R_12AmEUSwNFuSv3b","Democrat","Democrat","White","Woman","45-54","BA","Control Venezuela",0,-1,1,0,1,1
+"R_7g0jyLadBN9W3zE","Democrat","Democrat","White","Woman","25-34","BA","Control Venezuela",0,-2,4,0.75,0,1
+"R_1Bai32qEFLL7pTv","Democrat","Democrat","White","Man","35-44","HS or less","Control Venezuela",1,0,2,0.25,0,1
+"R_3wrPlzFs3iLTdQd","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,2,2,0.25,0,1
+"R_6VEMno9DIPrqFkl","Democrat","Democrat","White","Man","55-64","BA","Control Venezuela",0,0,1,0,1,1
+"R_3NLlqbiHp8bIbKO","Democrat","Democrat","Black or African American","Man","25-34","HS or less","Treat Venezuela",0,6,5,1,1,1
+"R_1Ekp7XmEv8ZHL6F","Republican","Republican","White","Man","25-34","BA+","Treat Venezuela",0,-4,4,0.75,0,1
+"R_3WNmzqJUrPVASab","Republican","Republican","White","Man","25-34","BA+","Control Venezuela",1,0,5,1,0,1
+"R_7lGMpG6CN76HOP7","Republican","Republican","White","Woman","55-64","Some college/Associate","Control Venezuela",0,0,5,1,0,1
+"R_3j2jV38XWUpjxo4","Republican","Republican","White","Woman","25-34","BA","Control Venezuela",0,-2,4,0.75,0,1
+"R_5rvIoWaT70GlX1f","Democrat","Democrat","White","Woman","35-44","BA","Control Venezuela",1,1,1,0,1,1
+"R_3bNvQHoQCPgOfuM","Democrat","Democrat","White","Woman","55-64","Some college/Associate","Treat Venezuela",1,1,2,0.25,0,1
+"R_3ozHfoBBbdOWIFl","Independent","Republican","White","Woman","35-44","Some college/Associate","Treat Venezuela",0,-1,3,0.5,1,1
+"R_3ab1cQnX2VSq6vl","Republican","Republican","White","Man","45-54","Some college/Associate","Control Venezuela",0,0,5,1,0,1
+"R_6WU4hNpITz9tKXt","Democrat","Democrat","White","Woman","55-64","Some college/Associate","Treat Venezuela",0,0,1,0,1,1
+"R_6tasdU4TmtEINX3","Republican","Republican","White","Woman","35-44","BA+","Treat Venezuela",0,-3,4,0.75,0,1
+"R_6LJ9CXBjLY0PRzr","Democrat","Democrat","White","Man","35-44","BA","Control Venezuela",0,0,4,0.75,1,1
+"R_50dyFqcJl0XbZHr","Democrat","Democrat","Hispanic or Latino","Woman","25-34","BA","Treat Venezuela",1,0,2,0.25,1,1
+"R_5j8WYW3sk9M7wqu","Democrat","Democrat","Black or African American","Man","25-34","BA","Control Venezuela",1,1,4,0.75,1,1
+"R_7nemRjubYhXTnfr","Independent","Republican","White","Man","65+","BA+","Treat Venezuela",1,0,1,0,0,1
+"R_7hbTgnzY07TxWtr","Democrat","Democrat","White","Man","65+","BA","Treat Venezuela",0,-2,2,0.25,1,1
+"R_5PLsPC9ieYyvAZj","Democrat","Democrat","White","Man","45-54","BA","Control Venezuela",1,2,1,0,1,1
+"R_7NIhCWkJek0a7RC","Republican","Republican","White","Man","55-64","Some college/Associate","Control Venezuela",1,2,5,1,0,1
+"R_6TuWFzPduCVTvph","Democrat","Democrat","White","Man","65+","BA+","Treat Venezuela",0,0,1,0,1,1
+"R_37HDniCZyMq9d8T","Democrat","Democrat","Asian","Woman","18-24","Some college/Associate","Treat Venezuela",0,1,1,0,1,1
+"R_12zijfBN8HuIczM","Democrat","Democrat","White","Woman","65+","Some college/Associate","Treat Venezuela",0,0,1,0,1,1
+"R_72rnETPNLxAFVvR","Republican","Republican","White","Man","65+","Some college/Associate","Control Venezuela",0,-3,5,1,0,1
+"R_3KMUVkT2HQ5JaKt","Democrat","Democrat","Black or African American","Man","55-64","BA","Treat Venezuela",1,0,1,0,1,1
+"R_1IYmqzX2oEyYxH1","Republican","Republican","White","Woman","65+","Some college/Associate","Treat Venezuela",1,0,3,0.5,0,1
+"R_777DbG8rGlP80gg","Democrat","Democrat","Hispanic or Latino","Woman","25-34","Some college/Associate","Control Venezuela",0,0,3,0.5,1,1
+"R_3HfPhuZUh2aZmz7","Republican","Republican","Hispanic or Latino","Woman","35-44","HS or less","Control Venezuela",1,0,4,0.75,0,1
+"R_3nT2bSOhhQgYUuD","Republican","Republican","White","Man","65+","Some college/Associate","Control Venezuela",1,3,3,0.5,1,1
+"R_7Jnp12xm62m3FPb","Democrat","Democrat","White","Woman","25-34","BA","Control Venezuela",1,2,2,0.25,1,1
+"R_6NdCXWtzqfeKxz3","Republican","Republican","White","Man","35-44","BA","Treat Venezuela",1,4,3,0.5,0,1
+"R_3GBWcN88bVyhVD4","Republican","Republican","White","Man","35-44","BA+","Control Venezuela",0,-3,4,0.75,1,1
+"R_7gOr95NRC2jjxDI","Democrat","Democrat","White","Woman","65+","Some college/Associate","Control Venezuela",1,0,1,0,1,1
+"R_146ulrTMfhZ4hXU","Democrat","Democrat","White","Woman","35-44","BA","Control Venezuela",0,0,3,0.5,0,1
+"R_1QMcYOZfyX43U9n","Democrat","Democrat","White","Man","55-64","BA+","Treat Venezuela",1,3,5,1,0,1
+"R_5jVpFJvmfzcYCtE","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",0,-1,3,0.5,0,1
+"R_7JIQzxFpk09SMG4","Democrat","Democrat","White","Man","55-64","BA","Treat Venezuela",1,3,3,0.5,0,1
+"R_53Epdb21ET7HmPD","Independent","Republican","White","Woman","65+","BA+","Control Venezuela",0,0,5,1,0,1
+"R_5njEKY3bNWMpiIR","Republican","Republican","White","Man","65+","BA","Control Venezuela",1,0,5,1,0,1
+"R_7mDb2JzN9rDOdxg","Democrat","Democrat","White","Man","45-54","BA","Treat Venezuela",1,1,1,0,1,1
+"R_3purMpgbe43kGGO","Independent","Republican","White","Man","18-24","Some college/Associate","Control Venezuela",0,-1,2,0.25,0,1
+"R_12r8UHrx8oIhdv3","Republican","Republican","White","Man","65+","BA+","Treat Venezuela",1,0,3,0.5,0,1
+"R_6wHUqxeTh1ftgQY","Independent","Republican","White","Man","65+","Some college/Associate","Treat Venezuela",1,2,5,1,0,1
+"R_8iKAuDW1hTLEHqz","Republican","Republican","Black or African American","Man","25-34","BA","Control Venezuela",0,-1,4,0.75,1,1
+"R_3hWiaFaRj3PARMd","Democrat","Democrat","Black or African American","Woman","55-64","BA+","Treat Venezuela",0,0,3,0.5,0,1
+"R_5luyJ9TwxYRf2dD","Democrat","Democrat","Black or African American","Man","18-24","HS or less","Control Venezuela",0,-1,3,0.5,1,1
+"R_5s7vX5C4PdOdu5B","Democrat","Democrat","White","Woman","45-54","Some college/Associate","Control Venezuela",0,-2,4,0.75,0,1
+"R_3DiL9x5Yb00iSph","Democrat","Democrat","White","Man","65+","Some college/Associate","Treat Venezuela",1,0,2,0.25,0,1
+"R_6sh9tThFd8rVbYl","Democrat","Democrat","Black or African American","Man","45-54","HS or less","Control Venezuela",0,0,1,0,1,1
+"R_5UVgaJVzpADlExT","Democrat","Democrat","White","Man","45-54","HS or less","Treat Venezuela",1,6,5,1,0,1
+"R_311kpuL7Ycl5pkJ","Independent","Democrat","White","Man","65+","Some college/Associate","Control Venezuela",1,3,3,0.5,0,1
+"R_1HLWGZc7XPCyNvJ","Democrat","Democrat","Black or African American","Man","35-44","Some college/Associate","Treat Venezuela",0,1,4,0.75,0,1
+"R_63a4BizI72Nz8gp","Independent","Democrat","White","Woman","35-44","BA","Treat Venezuela",1,4,5,1,0,1
+"R_7NrGRiToqAEGrie","Independent","Republican","Hispanic or Latino","Man","65+","BA","Control Venezuela",0,-1,4,0.75,0,1
+"R_3WTLsNuMxSdU6F5","Democrat","Democrat","White","Woman","18-24","HS or less","Treat Venezuela",1,1,4,0.75,1,1
+"R_6VNOMgQYq6a7Mi4","Republican","Republican","Hispanic or Latino","Woman","35-44","Some college/Associate","Control Venezuela",1,6,5,1,0,1
+"R_6TGFWp16OhonQFE","Democrat","Democrat","White","Man","45-54","BA+","Treat Venezuela",1,0,1,0,1,1
+"R_7PRdAJTjGD6n1EL","Democrat","Democrat","White","Man","45-54","Some college/Associate","Control Venezuela",0,0,2,0.25,0,1
+"R_7lus3hgoNILpJwR","Republican","Republican","White","Woman","65+","Some college/Associate","Treat Venezuela",1,2,2,0.25,0,1
+"R_5My55Tld9upcApv","Republican","Republican","White","Man","65+","HS or less","Control Venezuela",1,4,4,0.75,0,1
+"R_1dZZQGeZheikOOJ","Republican","Republican","Hispanic or Latino","Woman","35-44","HS or less","Treat Venezuela",1,6,1,0,1,0
+"R_6IfUWwEZAxHyUGQ","Democrat","Democrat","White","Woman","55-64","HS or less","Control Venezuela",1,0,1,0,1,0
+"R_1QSNdOPn7DiIDoD","Democrat","Democrat","White","Woman","55-64","HS or less","Control Venezuela",0,0,1,0,1,0
+"R_5wHRpHX9nigrsjT","Democrat","Democrat","Black or African American","Man","45-54","Some college/Associate","Treat Venezuela",1,5,3,0.5,0,1
+"R_7kRgcLYpVoAUEgB","Democrat","Democrat","White","Man","25-34","Some college/Associate","Treat Venezuela",1,3,3,0.5,1,0
+"R_3La86gOP5ljV7sB","Independent","Republican","White","Woman","55-64","HS or less","Control Venezuela",0,-1,3,0.5,0,0
+"R_1ncqFUtJry2krnR","Independent","Republican","White","Woman","45-54","BA","Control Venezuela",0,0,2,0.25,0,0
+"R_5ff80qQTtROQvMV","Democrat","Democrat","White","Man","65+","Some college/Associate","Control Venezuela",0,0,3,0.5,0,1
+"R_6f0z85bnXdX5IgJ","Republican","Republican","White","Woman","35-44","HS or less","Treat Venezuela",1,0,3,0.5,0,0
+"R_7inkmDAiS3mGCib","Republican","Republican","Hispanic or Latino","Man","25-34","BA+","Treat Venezuela",0,-2,1,0,0,1
+"R_5Jlq3grWaBJsHI3","Democrat","Democrat","White","Man","45-54","BA","Control Venezuela",1,3,5,1,1,0
+"R_6TGVLyIPl2qyNuE","Democrat","Democrat","White","Woman","65+","HS or less","Treat Venezuela",1,3,4,0.75,1,0
+"R_5AL0H9uOgJVDIPz","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",0,-2,4,0.75,1,0
+"R_675B3N71RyYCSQh","Independent","Democrat","White","Woman","65+","Some college/Associate","Control Venezuela",0,0,1,0,0,0
+"R_5Hk3E4Wqep60FdO","Republican","Republican","White","Woman","65+","Some college/Associate","Treat Venezuela",1,0,4,0.75,0,1
+"R_3Rw7SNzOyhazpPC","Democrat","Democrat","Hispanic or Latino","Man","35-44","BA+","Control Venezuela",1,5,2,0.25,0,1
+"R_7fxk1v8LAfiZRaM","Democrat","Democrat","Asian","Woman","25-34","BA","Treat Venezuela",0,0,2,0.25,0,0
+"R_7AQjMJFYUHqUZjW","Independent","Republican","White","Man","35-44","Some college/Associate","Treat Venezuela",0,-4,2,0.25,1,0
+"R_7QJsgSBFa3NWjkQ","Independent","Republican","Hispanic or Latino","Man","45-54","Some college/Associate","Control Venezuela",1,3,4,0.75,0,0
+"R_7uZAYTZHX7tEYQa","Democrat","Democrat","White","Woman","45-54","Some college/Associate","Control Venezuela",0,-4,2,0.25,1,0
+"R_3w6KveKKcAHPu2v","Democrat","Democrat","Black or African American","Woman","45-54","BA","Treat Venezuela",1,6,5,1,1,1
+"R_78zD6tCbjowMoQc","Democrat","Democrat","White","Man","55-64","HS or less","Control Venezuela",1,6,1,0,0,0
+"R_5pQJDhK6k1aDs0k","Independent","Democrat","White","Man","35-44","BA","Treat Venezuela",0,-1,4,0.75,0,1
+"R_3FOLwEWgIOMwLyR","Republican","Republican","White","Woman","35-44","Some college/Associate","Treat Venezuela",1,0,2,0.25,0,0
+"R_6gGXdZwjXIs9HRz","Democrat","Democrat","White","Man","18-24","Some college/Associate","Control Venezuela",0,-1,2,0.25,1,0
+"R_7TH3672PWEcIFQn","Independent","Republican","Black or African American","Man","25-34","BA+","Control Venezuela",0,0,3,0.5,0,1
+"R_6l6LBiqejsKjgYW","Republican","Republican","White","Woman","65+","HS or less","Treat Venezuela",0,5,5,1,0,1
+"R_3E4hJeczYeooZmt","Democrat","Democrat","Black or African American","Woman","45-54","BA+","Control Venezuela",1,3,4,0.75,1,0
+"R_6gHbDW3DPp1LnLr","Republican","Republican","White","Woman","65+","BA+","Treat Venezuela",1,3,4,0.75,0,1
+"R_3M0zaJ9ZEdr1sv8","Republican","Republican","White","Woman","55-64","BA+","Control Venezuela",1,3,5,1,0,1
+"R_34XHzyAKYPpCgCt","Independent","Democrat","White","Woman","35-44","Some college/Associate","Treat Venezuela",1,2,3,0.5,1,1
+"R_7RHk7YstdgBJmzn","Democrat","Democrat","Black or African American","Man","25-34","HS or less","Treat Venezuela",1,2,5,1,0,1
+"R_5oitao3DeOwidpv","Republican","Republican","White","Man","65+","BA","Treat Venezuela",0,-5,4,0.75,0,0
+"R_7z8DLw3JtOaUuRC","Democrat","Democrat","Hispanic or Latino","Woman","25-34","BA+","Control Venezuela",0,-3,3,0.5,1,0
+"R_7l6sxacC8KFHiib","Independent","Democrat","White","Woman","25-34","BA","Treat Venezuela",0,0,4,0.75,1,0
+"R_67p1VTXGWuRg0gx","Independent","Democrat","White","Man","45-54","Some college/Associate","Control Venezuela",0,0,3,0.5,0,0
+"R_65zNHc86JVgdRwK","Republican","Republican","White","Woman","35-44","Some college/Associate","Control Venezuela",0,-3,4,0.75,1,0
+"R_3XnBFr9MaXqDxV3","Democrat","Democrat","White","Man","35-44","BA","Treat Venezuela",0,0,3,0.5,1,0
+"R_5xF1PYLATQfJAGd","Democrat","Democrat","White","Woman","65+","BA+","Treat Venezuela",1,1,1,0,1,0
+"R_5WB729IZ6GBUY5k","Republican","Republican","White","Man","45-54","Some college/Associate","Control Venezuela",1,1,4,0.75,0,1
+"R_6cCw6oBQaLr3dh7","Republican","Republican","White","Man","65+","BA","Control Venezuela",1,4,1,0,0,1
+"R_3cSV4LzSuXTOhGy","Republican","Republican","Asian","Man","35-44","HS or less","Treat Venezuela",1,3,1,0,1,0
+"R_6Cahfvc2Y9zNr6F","Democrat","Democrat","White","Man","35-44","BA","Treat Venezuela",1,4,4,0.75,0,1
+"R_6DQg2wagWwaT30t","Republican","Republican","White","Man","45-54","BA","Control Venezuela",1,0,2,0.25,0,0
+"R_7KHFZix3ABvDlm8","Democrat","Democrat","Black or African American","Man","35-44","Some college/Associate","Control Venezuela",0,-3,3,0.5,1,0
+"R_10MsjLrvT3AZ2QC","Republican","Republican","White","Woman","35-44","Some college/Associate","Control Venezuela",0,0,1,0,1,0
+"R_3jS3evoSrVSB7zz","Republican","Republican","White","Man","65+","Some college/Associate","Treat Venezuela",0,-2,3,0.5,0,1
+"R_1pWoZoOMTgKkhX3","Democrat","Democrat","White","Woman","25-34","Some college/Associate","Control Venezuela",1,1,1,0,1,0
+"R_3zvXKSFnWU4wSkC","Republican","Republican","White","Woman","55-64","Some college/Associate","Treat Venezuela",0,0,1,0,0,0
+"R_1UjLMZX6lt7oOLn","Democrat","Democrat","White","Man","25-34","HS or less","Treat Venezuela",1,6,2,0.25,1,0
+"R_6m2W2XXdFRGjrdH","Republican","Republican","Hispanic or Latino","Woman","18-24","Some college/Associate","Control Venezuela",0,-1,2,0.25,0,0
+"R_3DO10v4QTa38z2i","Republican","Republican","White","Man","65+","BA+","Treat Venezuela",0,-2,2,0.25,0,1
+"R_5zV10Oq05SuAhLM","Republican","Republican","White","Woman","25-34","HS or less","Control Venezuela",1,5,3,0.5,1,0
+"R_6etKsJUEMmpwtX3","Democrat","Democrat","Asian","Man","35-44","BA","Treat Venezuela",1,1,2,0.25,1,0
+"R_728PisGUyEbaDYi","Independent","Republican","Other","Woman","35-44","BA","Treat Venezuela",0,-5,2,0.25,1,0
+"R_5rvjOPgupWRkwXo","Independent","Democrat","Black or African American","Woman","55-64","BA","Control Venezuela",0,0,2,0.25,0,1
+"R_5aVIwGvzTU5OD1Q","Republican","Republican","White","Man","18-24","HS or less","Control Venezuela",0,0,3,0.5,0,1
+"R_7QMKKNwfsIVdz6V","Republican","Republican","White","Man","35-44","BA","Treat Venezuela",0,-1,4,0.75,1,0
+"R_6MZht5LcecxPOy6","Democrat","Democrat","White","Man","65+","BA","Control Venezuela",1,0,5,1,1,0
+"R_3OOqfwcjU3C9pwu","Republican","Republican","White","Woman","65+","BA","Treat Venezuela",1,4,3,0.5,0,1
+"R_5Wv7wbzQ6S9dIoG","Republican","Republican","White","Woman","55-64","HS or less","Control Venezuela",0,-1,3,0.5,0,1
+"R_53WxQ00E3yNuUjd","Independent","Democrat","Black or African American","Woman","35-44","HS or less","Control Venezuela",1,4,3,0.5,0,1
+"R_5MmlIFovT6LFTtl","Democrat","Democrat","White","Man","45-54","BA","Treat Venezuela",1,5,5,1,0,1
+"R_1q28PDWfcWKb3ds","Democrat","Democrat","Black or African American","Woman","25-34","HS or less","Treat Venezuela",1,5,4,0.75,1,0
+"R_5Q46FS4Z18EP4hU","Democrat","Democrat","White","Man","45-54","BA","Control Venezuela",1,3,1,0,1,0
+"R_11WQlJAbYm9Yu39","Republican","Republican","White","Woman","35-44","Some college/Associate","Control Venezuela",1,0,5,1,0,1
+"R_1h5YcLp568DObzb","Independent","Democrat","White","Woman","18-24","Some college/Associate","Treat Venezuela",1,1,4,0.75,0,1
+"R_541L9dIkItVESfL","Independent","Democrat","Other","Man","65+","BA","Treat Venezuela",1,0,5,1,0,0
+"R_62mqojrn5umNifP","Democrat","Democrat","White","Man","35-44","Some college/Associate","Treat Venezuela",1,0,2,0.25,0,0
+"R_5TKgr8YU3pvKlFL","Independent","Democrat","White","Woman","35-44","HS or less","Treat Venezuela",0,-2,2,0.25,1,0
+"R_5eAmagoqe3kHmxP","Republican","Republican","White","Woman","35-44","BA+","Control Venezuela",0,0,2,0.25,1,0
+"R_7hzHv1gDkQ5zMkt","Independent","Democrat","White","Man","65+","BA+","Control Venezuela",1,2,1,0,1,0
+"R_3AiATbMEsWcSHkZ","Democrat","Democrat","White","Man","65+","HS or less","Control Venezuela",1,4,1,0,0,0
+"R_6NVVneBpZBYcwaT","Republican","Republican","White","Man","65+","Some college/Associate","Treat Venezuela",1,0,5,1,0,1
+"R_71uJtHOB6gCJeql","Independent","Republican","Hispanic or Latino","Man","18-24","HS or less","Treat Venezuela",0,-3,3,0.5,1,0
+"R_8dLdWw7h3rC8Zd5","Republican","Republican","Asian","Man","18-24","HS or less","Control Venezuela",0,-2,2,0.25,0,0
+"R_54CR0fwkxZVZL2i","Democrat","Democrat","Black or African American","Woman","25-34","Some college/Associate","Treat Venezuela",1,6,5,1,0,1
+"R_1pKWLT9Gy1msu0V","Independent","Republican","White","Man","65+","BA","Treat Venezuela",0,-2,2,0.25,0,1
+"R_3y0YezmuKEmBmTE","Democrat","Democrat","White","Man","65+","HS or less","Control Venezuela",1,3,3,0.5,0,1
+"R_5b7nxlS0uwZoLlL","Democrat","Democrat","Black or African American","Woman","65+","HS or less","Treat Venezuela",1,0,3,0.5,0,1
+"R_32ms9NiHJvyT1Up","Independent","Republican","Asian","Man","18-24","HS or less","Control Venezuela",0,-3,3,0.5,1,0
+"R_5s979wnKjXJ8VnH","Democrat","Democrat","White","Man","65+","BA","Control Venezuela",0,0,2,0.25,0,1
+"R_3Lbg2O59ldX6Lvf","Independent","Republican","White","Man","65+","Some college/Associate","Treat Venezuela",1,2,5,1,0,0
+"R_5WTo1L7gmOScv5k","Democrat","Democrat","White","Woman","65+","HS or less","Treat Venezuela",1,3,2,0.25,1,0
+"R_50QP3A6DbubD4v7","Republican","Republican","White","Man","55-64","Some college/Associate","Control Venezuela",0,0,4,0.75,0,0
+"R_3PRFVP12CmLSnSq","Independent","Democrat","White","Woman","45-54","Some college/Associate","Control Venezuela",0,-1,4,0.75,0,1
+"R_7dWJB4MPmkCaLTu","Democrat","Democrat","White","Woman","65+","Some college/Associate","Treat Venezuela",0,-2,5,1,0,0
+"R_7OjgMHpwMQppSXo","Democrat","Democrat","Black or African American","Man","25-34","Some college/Associate","Control Venezuela",1,1,3,0.5,1,0
+"R_1Ka5Bja7MgHkW8q","Independent","Republican","Black or African American","Man","45-54","Some college/Associate","Treat Venezuela",0,1,3,0.5,1,0
+"R_5lXlf2PGlJ99sFH","Independent","Democrat","Asian","Man","25-34","Some college/Associate","Control Venezuela",1,1,2,0.25,1,0
+"R_3QWFsUV0MmAe8mL","Republican","Republican","White","Woman","45-54","Some college/Associate","Treat Venezuela",1,0,3,0.5,0,1
+"R_7FJAtTi1OMTbbcZ","Republican","Republican","White","Woman","65+","BA+","Control Venezuela",0,1,2,0.25,0,0
+"R_71ysVwoa7cAlzsc","Independent","Democrat","Asian","Man","35-44","BA","Treat Venezuela",0,0,3,0.5,1,0
+"R_3XYQeqYmv8BkoMx","Independent","Democrat","White","Man","45-54","Some college/Associate","Treat Venezuela",1,4,1,0,1,0
+"R_5xXkN4hKhVKgeP4","Democrat","Democrat","White","Man","65+","BA","Treat Venezuela",1,0,4,0.75,1,0
+"R_7cbf7AMjVQf4tp9","Democrat","Democrat","White","Man","45-54","BA+","Control Venezuela",1,4,2,0.25,1,0
+"R_5IcNP15wCTLOI8j","Independent","Democrat","White","Man","65+","BA+","Treat Venezuela",0,0,2,0.25,1,0
+"R_6QN1i6rtml0Ef1W","Republican","Republican","White","Woman","65+","Some college/Associate","Control Venezuela",0,-3,3,0.5,0,1
+"R_5r2htmI4UAEkWoM","Independent","Democrat","Black or African American","Woman","55-64","HS or less","Control Venezuela",1,0,2,0.25,1,0
+"R_5D5dRR50eheyhro","Democrat","Democrat","Black or African American","Woman","65+","BA+","Treat Venezuela",1,4,1,0,1,0
+"R_5AF4F2t2CMGrHft","Democrat","Democrat","White","Woman","45-54","Some college/Associate","Treat Venezuela",1,6,1,0,0,1
+"R_3lzWpsaVSKr17oG","Independent","Republican","White","Man","55-64","Some college/Associate","Control Venezuela",0,0,5,1,0,1
+"R_5S0ne8VqVUssA3D","Democrat","Democrat","Asian","Man","18-24","BA+","Treat Venezuela",0,-2,2,0.25,1,0
+"R_7E409xhiFsSECGM","Independent","Democrat","Other","Woman","45-54","HS or less","Control Venezuela",1,1,2,0.25,0,0
+"R_1Le48VtGlcFLiuJ","Democrat","Democrat","Black or African American","Woman","25-34","Some college/Associate","Treat Venezuela",0,2,4,0.75,1,0
+"R_5E6iWCNRy0aoKNJ","Republican","Republican","White","Man","18-24","BA","Control Venezuela",1,1,5,1,0,1
+"R_5NfgKz8EQraU63M","Republican","Republican","Hispanic or Latino","Something else (please specify)","25-34","BA+","Control Venezuela",1,0,2,0.25,0,1
+"R_3JWpFNq5pDCFrNU","Republican","Republican","White","Something else (please specify)","65+","Some college/Associate","Treat Venezuela",1,1,2,0.25,0,0
+"R_3NLn7pju11PuA6m","Republican","Republican","White","Man","55-64","BA","Control Venezuela",0,-3,5,1,0,1
+"R_3Fac425EmWBWmF0","Republican","Republican","White","Man","35-44","BA+","Treat Venezuela",0,-3,4,0.75,0,1
+"R_7IlT482mSG1Ks5b","Independent","Democrat","White","Woman","55-64","HS or less","Treat Venezuela",1,0,3,0.5,1,0
+"R_1fUHKPnxtf5Z15g","Independent","Democrat","White","Man","65+","HS or less","Control Venezuela",1,0,3,0.5,0,1
+"R_3FVXeYTcx8j9FwD","Independent","Republican","White","Man","25-34","HS or less","Treat Venezuela",0,0,4,0.75,1,1
+"R_6cCOKXPYXBPLeIB","Democrat","Democrat","White","Man","55-64","BA","Control Venezuela",0,-3,5,1,0,1
+"R_7KADTgVu6ebSiKJ","Democrat","Democrat","White","Man","35-44","HS or less","Control Venezuela",0,-1,5,1,0,1
+"R_3rZbJpEmmJz1RQD","Democrat","Democrat","White","Woman","25-34","Some college/Associate","Treat Venezuela",0,-1,4,0.75,1,1
+"R_8HwzDumVl7Q82aK","Democrat","Democrat","White","Man","35-44","BA+","Treat Venezuela",0,1,5,1,1,1
+"R_6G2gNLTJBvLdgz5","Democrat","Democrat","Asian","Woman","18-24","BA","Control Venezuela",1,1,1,0,1,0
+"R_3w06ynStuujGQ2L","Independent","Democrat","White","Something else (please specify)","18-24","BA","Control Venezuela",1,0,1,0,1,0
+"R_6OeDW3G8w6Xr3Tr","Democrat","Democrat","White","Woman","65+","HS or less","Treat Venezuela",1,2,3,0.5,0,1
+"R_1FPuFLAyE6QwuLf","Democrat","Democrat","Black or African American","Man","18-24","HS or less","Treat Venezuela",0,0,1,0,0,0
+"R_3ZCWdRBrJ14Mt7S","Republican","Republican","White","Woman","65+","Some college/Associate","Control Venezuela",1,1,3,0.5,0,1
+"R_3e8dairB7np5gHV","Republican","Republican","White","Man","45-54","BA","Control Venezuela",1,1,3,0.5,0,1
+"R_3DoJdqpcEjsx64q","Independent","Republican","White","Man","45-54","Some college/Associate","Treat Venezuela",0,-2,4,0.75,0,1
+"R_7enBdutH60sj1e1","Republican","Republican","White","Woman","55-64","Some college/Associate","Treat Venezuela",1,5,4,0.75,0,1
+"R_1rP4Qn060lPUWJl","Democrat","Democrat","White","Man","65+","BA","Control Venezuela",1,2,4,0.75,1,1
+"R_3DOlteD5wdPbHB7","Independent","Democrat","White","Woman","45-54","Some college/Associate","Treat Venezuela",1,0,3,0.5,1,1
+"R_5pVKpl6fSd7aCkm","Democrat","Democrat","White","Woman","35-44","BA+","Control Venezuela",0,0,3,0.5,0,0
+"R_1R81Ovmj1AYfTKa","Independent","Democrat","White","Woman","35-44","Some college/Associate","Treat Venezuela",1,0,3,0.5,0,0
+"R_5QN5eACNS3gJT4a","Independent","Republican","White","Man","45-54","BA","Treat Venezuela",1,0,3,0.5,0,0
+"R_3en3ZJHI8AG5bK0","Independent","Democrat","White","Man","65+","HS or less","Control Venezuela",0,-1,2,0.25,1,1
+"R_1ESTB63WSDHqJTJ","Independent","Republican","Hispanic or Latino","Woman","25-34","Some college/Associate","Treat Venezuela",0,0,2,0.25,1,0
+"R_3dA98pzaFMsQkaj","Republican","Republican","White","Man","35-44","Some college/Associate","Control Venezuela",0,0,3,0.5,0,1
+"R_5Rfo9VmbVBuwD5z","Independent","Democrat","Black or African American","Man","35-44","HS or less","Control Venezuela",1,0,1,0,0,0
+"R_5CY3G7fW2RTYkEx","Republican","Republican","White","Woman","35-44","Some college/Associate","Control Venezuela",1,0,2,0.25,0,1
+"R_5q9iRwgWH2jecLz","Independent","Democrat","Black or African American","Man","25-34","BA","Treat Venezuela",1,2,1,0,1,0
+"R_6Bet4eYbLDGfHNS","Republican","Republican","White","Man","55-64","Some college/Associate","Treat Venezuela",1,3,2,0.25,0,0
+"R_5cexHhSD7iPQDFC","Independent","Democrat","White","Woman","45-54","BA","Control Venezuela",1,4,4,0.75,1,1
+"R_7saed5XfcDTIK8h","Democrat","Democrat","Black or African American","Man","45-54","BA","Treat Venezuela",0,3,4,0.75,1,1
+"R_5e4u3ryLYCVucp5","Independent","Democrat","White","Woman","55-64","HS or less","Control Venezuela",0,0,4,0.75,0,1
+"R_5Ybm7oX8RAZgV6P","Democrat","Democrat","Black or African American","Man","45-54","Some college/Associate","Control Venezuela",0,-2,5,1,0,0
+"R_6EavIWZHonyCSZy","Republican","Republican","White","Man","25-34","BA","Treat Venezuela",1,2,5,1,0,1
+"R_5ib2OY98pMUscVE","Democrat","Democrat","White","Man","35-44","Some college/Associate","Control Venezuela",0,0,2,0.25,0,1
+"R_7kn6VbisuhiZyVo","Independent","Democrat","Hispanic or Latino","Man","55-64","Some college/Associate","Treat Venezuela",1,1,4,0.75,0,0
+"R_5gHaFgobbQeHe0h","Republican","Republican","White","Woman","65+","BA+","Treat Venezuela",1,3,4,0.75,0,1
+"R_3aCpuzlJvr6zrZT","Democrat","Democrat","Black or African American","Woman","65+","Some college/Associate","Control Venezuela",1,5,4,0.75,1,0
+"R_1VdKa2LxcxO6Gqc","Republican","Republican","Black or African American","Man","18-24","Some college/Associate","Treat Venezuela",0,-1,1,0,0,1
+"R_9ymSDuvFhlM94M9","Democrat","Democrat","Asian","Man","25-34","BA+","Control Venezuela",1,1,2,0.25,1,0
+"R_7dAUez5T4nkdVIi","Republican","Republican","White","Man","65+","Some college/Associate","Treat Venezuela",0,-2,2,0.25,0,1
+"R_5tGqTewoKszPccc","Republican","Republican","White","Man","25-34","BA+","Control Venezuela",1,-1,5,1,1,1
+"R_5DMyrOtWURIMusC","Democrat","Democrat","Hispanic or Latino","Man","18-24","Some college/Associate","Treat Venezuela",1,1,4,0.75,0,0
+"R_8ee7sxWuAwMPQdZ","Democrat","Democrat","White","Man","35-44","BA+","Control Venezuela",0,3,3,0.5,1,0
+"R_68OS9epTZnSLiHn","Independent","Republican","White","Woman","35-44","Some college/Associate","Control Venezuela",0,0,3,0.5,0,1
+"R_70YugeDz6DXR1Bd","Independent","Democrat","White","Woman","45-54","BA","Treat Venezuela",1,6,1,0,1,0
+"R_12r8H3ZveLkt5oR","Democrat","Democrat","White","Woman","55-64","BA","Control Venezuela",0,0,2,0.25,1,0
+"R_3e4CORVjc7IZlFz","Republican","Republican","Other","Something else (please specify)","18-24","HS or less","Treat Venezuela",1,0,3,0.5,1,1
+"R_7anYZRS7uMpXGxP","Independent","Republican","Black or African American","Man","25-34","HS or less","Control Venezuela",1,1,3,0.5,1,1
+"R_5yd88DJUMmwhZe6","Independent","Republican","Hispanic or Latino","Man","35-44","HS or less","Treat Venezuela",0,0,3,0.5,1,0
+"R_7KfNGKnnbAbIKbo","Republican","Republican","Hispanic or Latino","Man","18-24","HS or less","Treat Venezuela",0,-2,2,0.25,1,0
+"R_1TDmubOtOSgZXq1","Republican","Republican","White","Woman","45-54","HS or less","Control Venezuela",0,0,2,0.25,1,0
+"R_8yjvkH6YEJZlvrK","Democrat","Democrat","White","Woman","25-34","BA+","Treat Venezuela",1,0,2,0.25,1,1
+"R_3qkabh7N9dIwc4M","Republican","Republican","White","Woman","25-34","Some college/Associate","Control Venezuela",1,0,3,0.5,1,0
+"R_5pdxFH9vRxAsNfH","Democrat","Democrat","White","Woman","65+","BA","Treat Venezuela",1,0,2,0.25,0,0
+"R_7in9SMabcoEFbp3","Independent","Republican","White","Man","55-64","BA","Control Venezuela",1,1,4,0.75,0,1
+"R_7KvUhQjlIZCK60T","Independent","Democrat","Asian","Man","25-34","BA","Control Venezuela",1,0,1,0,1,0
+"R_3YGph52iJnNUQxj","Independent","Democrat","Black or African American","Man","25-34","Some college/Associate","Treat Venezuela",1,-4,5,1,1,1
+"R_7p4h9nFEXtiHVRO","Independent","Republican","White","Man","65+","Some college/Associate","Control Venezuela",0,0,3,0.5,0,1
+"R_5rI7XR34fFYv1BL","Republican","Republican","Black or African American","Woman","18-24","Some college/Associate","Control Venezuela",0,-5,2,0.25,1,1
+"R_61BuO0JH9Juh30v","Democrat","Democrat","Hispanic or Latino","Woman","18-24","Some college/Associate","Treat Venezuela",1,1,3,0.5,1,0
+"R_3Glumu7aBLrEYbD","Democrat","Democrat","Black or African American","Man","35-44","Some college/Associate","Treat Venezuela",1,-5,5,1,0,1
+"R_5gkcoipuzHQyfYK","Republican","Republican","White","Man","35-44","BA","Treat Venezuela",0,0,2,0.25,0,1
+"R_3B8ct3vTKmHgurv","Democrat","Democrat","Black or African American","Man","18-24","HS or less","Control Venezuela",1,0,1,0,1,0
+"R_3sT48sAWctjNMor","Republican","Republican","White","Man","55-64","BA","Treat Venezuela",1,0,2,0.25,0,0
+"R_1zOnCQ2Bwkzbbpt","Republican","Republican","White","Woman","45-54","HS or less","Control Venezuela",1,0,5,1,0,0
+"R_6p4ecbUpEUEzSwh","Democrat","Democrat","White","Woman","25-34","BA","Treat Venezuela",0,1,1,0,1,0
+"R_6myAFUOuBgAhOSW","Democrat","Democrat","White","Woman","25-34","HS or less","Control Venezuela",1,1,4,0.75,0,0
+"R_14106QXhJZ5wHXH","Republican","Republican","Hispanic or Latino","Man","55-64","BA+","Control Venezuela",0,0,4,0.75,0,1
+"R_6KfOMffC9eooWJh","Republican","Republican","White","Woman","45-54","Some college/Associate","Treat Venezuela",0,0,3,0.5,0,1
+"R_5KvYpKvZ32Fvvv5","Republican","Republican","White","Man","45-54","Some college/Associate","Control Venezuela",1,0,5,1,0,1
+"R_7mmEI5mh376AtA0","Republican","Republican","White","Man","65+","Some college/Associate","Control Venezuela",1,2,2,0.25,1,0
+"R_3pQUyb9i2M9S7d1","Democrat","Democrat","White","Woman","25-34","Some college/Associate","Treat Venezuela",1,2,2,0.25,1,0
+"R_7rc6DwVLyxKAYii","Democrat","Democrat","White","Woman","35-44","Some college/Associate","Treat Venezuela",1,0,4,0.75,1,0
+"R_1IZiHuUb6kr2bRd","Republican","Republican","White","Woman","25-34","HS or less","Treat Venezuela",0,0,3,0.5,1,1
+"R_5fZERsxqO9O7gUE","Democrat","Democrat","White","Woman","55-64","Some college/Associate","Treat Venezuela",0,-2,2,0.25,1,0
+"R_5JYnZpuaPIBCowh","Republican","Republican","Asian","Man","35-44","HS or less","Control Venezuela",0,-1,2,0.25,1,1
+"R_10Dl0GWPBS6AhKk","Republican","Republican","White","Man","55-64","HS or less","Control Venezuela",0,0,2,0.25,0,1
+"R_3P7wapptcvMy4Gp","Democrat","Democrat","Hispanic or Latino","Woman","45-54","BA","Control Venezuela",0,0,1,0,1,0
+"R_6dRf02Byy9STpHv","Democrat","Democrat","Black or African American","Woman","45-54","HS or less","Control Venezuela",0,0,4,0.75,0,1
+"R_5fq8jRNtoM77k8u","Democrat","Democrat","Black or African American","Woman","35-44","BA","Control Venezuela",0,-3,1,0,0,0
+"R_5TMe583Jz0gKcqS","Democrat","Democrat","White","Woman","65+","HS or less","Treat Venezuela",1,0,2,0.25,1,0
+"R_5i42tYCMNLvAwXs","Democrat","Democrat","Hispanic or Latino","Man","65+","HS or less","Treat Venezuela",1,6,5,1,0,1
+"R_1H5AyJwj1SNn9KQ","Republican","Republican","White","Woman","45-54","BA","Control Venezuela",1,4,5,1,0,1
+"R_1EbL0bI35vKOOZL","Democrat","Democrat","White","Woman","55-64","Some college/Associate","Treat Venezuela",1,0,1,0,1,0
+"R_6KZOmxQJf2NIsCl","Democrat","Democrat","White","Woman","65+","BA+","Treat Venezuela",1,1,5,1,0,1
+"R_5OiY5JffkvAL1IQ","Republican","Republican","White","Man","55-64","Some college/Associate","Control Venezuela",1,4,5,1,0,1
+"R_6vCwhKSWzkYpYL7","Democrat","Democrat","White","Woman","18-24","Some college/Associate","Treat Venezuela",0,-4,1,0,1,0
+"R_7Pkj48Uvy4Lvig3","Republican","Republican","Asian","Woman","25-34","Some college/Associate","Treat Venezuela",0,0,5,1,1,1
+"R_1OVaGJpChity4EH","Republican","Republican","White","Woman","25-34","Some college/Associate","Treat Venezuela",1,0,2,0.25,1,0
+"R_3q32GUMswWr7Z6I","Republican","Republican","White","Man","55-64","HS or less","Control Venezuela",1,0,5,1,0,1
+"R_3HLUF8mQAXO4b1t","Republican","Republican","White","Man","35-44","HS or less","Control Venezuela",0,-1,4,0.75,0,1
+"R_6qwYCvuIqXkv5JV","Republican","Republican","White","Man","55-64","HS or less","Treat Venezuela",1,4,1,0,0,1
+"R_5drQerArdSYKYM5","Democrat","Democrat","White","Man","45-54","BA+","Treat Venezuela",1,1,1,0,1,0
+"R_1NtIo6t2E3IZROF","Republican","Republican","Hispanic or Latino","Man","45-54","HS or less","Control Venezuela",0,0,2,0.25,0,0
+"R_6wJ0xCGIRI5cNpf","Republican","Republican","White","Man","55-64","Some college/Associate","Control Venezuela",1,0,3,0.5,0,1
+"R_5qrEPdc941eekAK","Republican","Republican","White","Woman","55-64","BA","Treat Venezuela",0,0,2,0.25,0,0
+"R_5dy9Y0RpT5sRnoO","Republican","Republican","White","Woman","25-34","HS or less","Control Venezuela",1,-1,3,0.5,0,0
+"R_7EystQCFz0LfF0R","Republican","Republican","White","Man","65+","Some college/Associate","Control Venezuela",1,1,4,0.75,0,0
+"R_1k85OCvxacBpH3s","Democrat","Democrat","Black or African American","Man","55-64","Some college/Associate","Treat Venezuela",1,1,3,0.5,1,0
+"R_6gwPzCEN69EksX0","Democrat","Democrat","Asian","Woman","55-64","Some college/Associate","Control Venezuela",1,0,1,0,0,0
+"R_7YJjDup1XTEEAKZ","Republican","Republican","Black or African American","Man","35-44","BA","Treat Venezuela",1,2,2,0.25,1,0
+"R_6ePcl9JujwuLETu","Republican","Republican","White","Woman","55-64","Some college/Associate","Control Venezuela",0,-2,3,0.5,1,0
+"R_5dXh8a3oAKO5PUv","Republican","Republican","White","Woman","45-54","Some college/Associate","Treat Venezuela",1,0,4,0.75,0,1
+"R_1erxJy7RezuiFZE","Republican","Republican","White","Man","18-24","HS or less","Treat Venezuela",0,0,1,0,1,1
+"R_3S7H9dobd7WwSWC","Republican","Republican","White","Man","55-64","HS or less","Control Venezuela",0,0,4,0.75,0,1
+"R_70xyPxoqIZvCXMN","Democrat","Democrat","White","Woman","25-34","BA","Control Venezuela",1,5,1,0,1,0
+"R_6dYbjdNkKH2YiGO","Republican","Republican","White","Woman","65+","Some college/Associate","Treat Venezuela",1,2,4,0.75,0,1
+"R_1L4yqxaToUWl28x","Republican","Republican","White","Woman","35-44","HS or less","Control Venezuela",1,1,5,1,0,1
+"R_6qKmemFeAslOjZM","Democrat","Democrat","Asian","Woman","65+","BA+","Treat Venezuela",1,5,4,0.75,0,0
+"R_3FknxK1OJJFqLHb","Democrat","Democrat","Asian","Woman","45-54","BA","Control Venezuela",1,5,3,0.5,1,0
+"R_6K4MqBrb6lV0Po5","Republican","Republican","White","Man","35-44","BA+","Treat Venezuela",0,-3,3,0.5,0,0
+"R_7txRs4FakdxhTmU","Republican","Republican","White","Woman","55-64","HS or less","Control Venezuela",1,0,5,1,0,1
+"R_6dRX0STLYVZELkn","Republican","Republican","White","Woman","35-44","BA","Control Venezuela",1,0,4,0.75,0,1
+"R_6nGK4yDg1N0FQop","Republican","Republican","White","Woman","65+","Some college/Associate","Treat Venezuela",0,-2,3,0.5,0,1
+"R_72PKJ1fKYsKBPhT","Democrat","Democrat","Hispanic or Latino","Man","35-44","BA","Treat Venezuela",1,1,1,0,1,0
+"R_1w6N5IWMFcnkwHg","Democrat","Democrat","Asian","Woman","55-64","Some college/Associate","Treat Venezuela",1,5,2,0.25,0,1
+"R_1dv4yFYQf9b70UZ","Democrat","Democrat","White","Man","65+","Some college/Associate","Treat Venezuela",1,0,2,0.25,0,0
+"R_6UCw0bJyyCpF16h","Republican","Republican","White","Woman","55-64","Some college/Associate","Control Venezuela",1,0,4,0.75,0,1
+"R_5GqWc2oTuuJG2MF","Republican","Republican","Asian","Man","35-44","BA+","Control Venezuela",1,1,5,1,0,1
+"R_1lABnCwFhoWCDDY","Republican","Republican","White","Man","45-54","Some college/Associate","Control Venezuela",0,-2,5,1,0,1
+"R_1FrAaeUjdSnkLwS","Republican","Republican","White","Woman","25-34","Some college/Associate","Control Venezuela",1,0,2,0.25,0,1
+"R_71GaGZCvx3RtFQ2","Republican","Republican","White","Man","65+","HS or less","Treat Venezuela",1,2,3,0.5,0,0
+"R_1VlM8sKxK6hWLDL","Republican","Republican","White","Man","65+","HS or less","Treat Venezuela",0,-2,5,1,0,1
+"R_3fWYqy0ytClV8Tn","Republican","Republican","White","Woman","45-54","Some college/Associate","Control Venezuela",1,2,4,0.75,0,1
+"R_6101LIwRDC7Egfh","Democrat","Democrat","White","Woman","55-64","HS or less","Treat Venezuela",0,-3,2,0.25,0,1
+"R_6cCsUnewEV26l8Q","Republican","Republican","White","Man","45-54","BA","Treat Venezuela",0,-3,4,0.75,0,1
+"R_1wahINDY1pmGjZD","Republican","Republican","White","Man","55-64","BA","Control Venezuela",1,-1,5,1,0,1
+"R_5OIXLZiLo4kLkY3","Republican","Republican","White","Woman","55-64","HS or less","Control Venezuela",0,0,4,0.75,0,1
+"R_3wIgiDrTPzSSDGV","Republican","Republican","White","Man","18-24","HS or less","Treat Venezuela",0,-1,4,0.75,1,1
+"R_5vSLH0eX9jZCtl7","Republican","Republican","White","Woman","65+","BA","Control Venezuela",0,-1,2,0.25,0,0
+"R_7EgXfriF8mIReyS","Democrat","Democrat","Asian","Man","25-34","BA","Control Venezuela",1,4,1,0,0,0
+"R_6WCsckrM4ekynfz","Democrat","Democrat","Asian","Woman","35-44","BA+","Treat Venezuela",0,0,2,0.25,1,0
+"R_3Lewtrsxa7lmd2x","Democrat","Democrat","Hispanic or Latino","Man","35-44","BA","Treat Venezuela",0,-2,2,0.25,1,0
+"R_7DPhxlaQexgzZGi","Democrat","Democrat","Other","Man","18-24","HS or less","Control Venezuela",0,0,1,0,1,0
+"R_6EnS72wwipWXemw","Democrat","Democrat","White","Woman","45-54","HS or less","Control Venezuela",0,2,3,0.5,1,1
+"R_1IEPa2ctvndvBhA","Democrat","Democrat","Asian","Woman","45-54","BA","Treat Venezuela",1,1,2,0.25,1,1
+"R_5dt9v5LkxRESJH3","Republican","Republican","White","Man","35-44","BA+","Control Venezuela",0,0,4,0.75,0,1
+"R_7J3phvDpjd81ZYM","Republican","Republican","Asian","Woman","45-54","HS or less","Treat Venezuela",1,5,3,0.5,0,1
+"R_7PaXH0iYzVfyLkj","Republican","Republican","White","Woman","55-64","Some college/Associate","Treat Venezuela",1,2,3,0.5,1,1
+"R_77oVLl9qTmjjqiR","Republican","Republican","White","Man","55-64","BA","Control Venezuela",1,0,1,0,0,1
+"R_1QJULcPIcv0UgCx","Republican","Republican","Asian","Woman","55-64","BA","Treat Venezuela",0,-2,4,0.75,1,0
+"R_7LGSuLzuqQoexOc","Democrat","Democrat","Hispanic or Latino","Woman","25-34","Some college/Associate","Treat Venezuela",0,-1,3,0.5,1,0
+"R_1RXoFF5OeGd0oQv","Democrat","Democrat","Black or African American","Man","18-24","HS or less","Control Venezuela",0,-2,2,0.25,1,0
+"R_6dK3AwT7oW4F2Fa","Democrat","Democrat","Asian","Something else (please specify)","18-24","BA","Control Venezuela",1,4,1,0,1,0
+"R_1OrUsgHGKyz2YjA","Democrat","Democrat","Black or African American","Man","35-44","HS or less","Treat Venezuela",1,2,3,0.5,1,0
+"R_5LRTBLw8Dte8w9A","Independent","Republican","White","Woman","25-34","Some college/Associate","Treat Venezuela",0,-2,3,0.5,0,1
+"R_7Qs7oDXUiPuPJmx","Republican","Republican","White","Woman","25-34","BA","Control Venezuela",0,-3,3,0.5,1,0
+"R_6Cg1Iwkk4WV55Lu","Republican","Republican","White","Woman","35-44","Some college/Associate","Treat Venezuela",1,6,3,0.5,1,0
+"R_1Ez1nPI9Ec9mU7V","Democrat","Democrat","Black or African American","Man","35-44","HS or less","Control Venezuela",1,0,1,0,1,0
+"R_5qa3fw75PyY8xUf","Democrat","Democrat","White","Woman","55-64","HS or less","Treat Venezuela",1,1,1,0,0,0
+"R_6q2AsSgZULAbBi2","Democrat","Democrat","White","Man","18-24","Some college/Associate","Treat Venezuela",0,0,1,0,1,0
+"R_7qjkFMrIOY27jab","Republican","Republican","Hispanic or Latino","Man","35-44","HS or less","Control Venezuela",0,-2,4,0.75,0,1
+"R_6wT8XEZkRK44IuU","Republican","Republican","Hispanic or Latino","Man","25-34","Some college/Associate","Treat Venezuela",0,-1,4,0.75,0,1
+"R_71cvCI8xKOQysh4","Democrat","Democrat","White","Woman","18-24","Some college/Associate","Control Venezuela",1,0,1,0,1,1
+"R_7QJImPJyFh5jKtC","Republican","Republican","Black or African American","Woman","45-54","HS or less","Treat Venezuela",0,-1,4,0.75,0,1
+"R_6DUMw7XFUTwivB0","Democrat","Democrat","Hispanic or Latino","Woman","55-64","BA+","Control Venezuela",0,0,3,0.5,0,1
+"R_52ymb4NO9bMXFy5","Republican","Republican","Asian","Man","35-44","BA","Treat Venezuela",0,0,3,0.5,1,0
+"R_3y48HO9lHSKudh2","Democrat","Democrat","Black or African American","Woman","35-44","Some college/Associate","Control Venezuela",1,-1,4,0.75,1,1
+"R_6qaO0EUBoOx5uwX","Democrat","Democrat","White","Man","18-24","HS or less","Treat Venezuela",0,-2,5,1,1,1
+"R_6nPAjPUhIby2lKZ","Democrat","Democrat","Asian","Woman","18-24","Some college/Associate","Control Venezuela",1,0,5,1,1,0
+"R_6GVn3M2WcLKHS8P","Democrat","Democrat","Asian","Man","18-24","HS or less","Control Venezuela",0,0,2,0.25,1,0
+"R_6BLTRa5b6H6MLm1","Republican","Republican","White","Man","18-24","Some college/Associate","Treat Venezuela",0,1,4,0.75,1,1
+"R_63f5tyr76B6vpu1","Democrat","Democrat","Black or African American","Man","65+","HS or less","Control Venezuela",1,1,3,0.5,1,0
+"R_3zqF3ZDduzCo4Qd","Republican","Republican","White","Woman","35-44","Some college/Associate","Treat Venezuela",0,0,3,0.5,0,0
+"R_7kmVkDP6QafL9Op","Republican","Republican","White","Man","18-24","HS or less","Control Venezuela",1,1,4,0.75,1,1
+"R_5GCdNq5EIBMbz0E","Republican","Republican","White","Man","35-44","HS or less","Treat Venezuela",0,-6,4,0.75,0,0
+"R_7NMHadRUpGVrqLf","Republican","Republican","White","Woman","45-54","HS or less","Control Venezuela",1,0,5,1,1,1
+"R_1l3N7UFPjb9HbFT","Republican","Republican","White","Woman","35-44","HS or less","Treat Venezuela",0,0,3,0.5,1,0
+"R_7JFpRxmc5vKOsQZ","Democrat","Democrat","White","Woman","25-34","BA","Treat Venezuela",1,1,1,0,1,0
+"R_5oeg0exs1AHsuo5","Republican","Republican","White","Man","55-64","HS or less","Control Venezuela",1,0,3,0.5,0,1
+"R_6nTkp3ZiJ1Rh4HL","Democrat","Democrat","White","Man","65+","BA","Treat Venezuela",1,0,1,0,0,1
+"R_7qkiRqnnR88xTYf","Democrat","Democrat","Asian","Woman","25-34","BA","Control Venezuela",1,0,2,0.25,1,0
+"R_5DpRh6C1LngY0Pb","Republican","Republican","White","Man","65+","Some college/Associate","Control Venezuela",1,3,2,0.25,0,1
+"R_1O69NbAZqpL4KNj","Democrat","Democrat","White","Woman","35-44","HS or less","Control Venezuela",1,2,3,0.5,1,0
+"R_5ibdnEr2V0TE5em","Independent","Republican","White","Man","55-64","Some college/Associate","Treat Venezuela",0,-4,3,0.5,0,1
+"R_1VCN18zLrX4HEtZ","Democrat","Democrat","White","Man","25-34","BA","Treat Venezuela",0,2,4,0.75,1,1
+"R_72fMYsIPvaR5sVH","Democrat","Democrat","Asian","Man","55-64","Some college/Associate","Treat Venezuela",0,-1,4,0.75,0,0
+"R_765aT9rb6NgeUDP","Democrat","Democrat","Black or African American","Man","65+","BA","Control Venezuela",1,1,5,1,1,0
+"R_7644rLOOyvYFtOk","Republican","Republican","White","Woman","35-44","BA","Control Venezuela",1,6,3,0.5,0,1
+"R_5ptwdIxxnbcrmTv","Democrat","Democrat","White","Man","35-44","BA+","Treat Venezuela",0,-1,4,0.75,1,0
+"R_5PsSOplsoAvkoDy","Republican","Republican","White","Woman","55-64","HS or less","Control Venezuela",0,0,2,0.25,0,1
+"R_3O2EYhdeBlmwTy7","Democrat","Democrat","Hispanic or Latino","Woman","65+","Some college/Associate","Treat Venezuela",1,2,2,0.25,0,1
+"R_6K0AJETs8zlB2sj","Democrat","Democrat","White","Man","45-54","BA","Control Venezuela",0,-1,1,0,1,0
+"R_5aVZs1XRLJBwwJX","Republican","Republican","Asian","Woman","45-54","BA","Treat Venezuela",0,-1,4,0.75,0,0
+"R_1yfLUqSot4MqzUa","Democrat","Democrat","White","Man","35-44","BA+","Control Venezuela",0,1,5,1,1,0
+"R_4AQmjPD6vAue09f","Democrat","Democrat","Asian","Man","25-34","BA","Control Venezuela",0,-1,1,0,1,0
+"R_5oIstumS5smUGlq","Democrat","Democrat","White","Man","65+","HS or less","Treat Venezuela",1,1,2,0.25,1,0
+"R_5qeocxP3xDLKjri","Republican","Republican","Asian","Woman","65+","BA","Control Venezuela",1,2,3,0.5,0,1
+"R_5sCQxDaOozo0XDj","Republican","Republican","Black or African American","Woman","25-34","Some college/Associate","Treat Venezuela",0,0,3,0.5,0,0
+"R_7aDefLqfa5Mktbf","Democrat","Democrat","Black or African American","Woman","45-54","Some college/Associate","Control Venezuela",1,2,3,0.5,1,1
+"R_1BxpkrmxaYvuVxL","Democrat","Democrat","Black or African American","Woman","18-24","Some college/Associate","Treat Venezuela",1,2,3,0.5,1,1
+"R_3dFzZ8MCKrKYhWy","Republican","Republican","White","Woman","65+","BA","Control Venezuela",0,0,4,0.75,0,1
+"R_7Ym6UI0QdfDPgPj","Republican","Republican","White","Man","35-44","BA","Control Venezuela",1,3,5,1,0,1
+"R_76mCFHSqxy30exH","Republican","Republican","White","Man","25-34","HS or less","Treat Venezuela",0,-2,2,0.25,1,0
+"R_5kFwxP8bCz2oKfU","Democrat","Democrat","Asian","Woman","65+","BA","Control Venezuela",0,0,2,0.25,1,0
+"R_53WwFCtWPScr0xE","Republican","Republican","Asian","Man","45-54","BA+","Treat Venezuela",1,1,4,0.75,0,0
+"R_3qzhthJ2ADC2mQN","Independent","Republican","White","Woman","35-44","HS or less","Treat Venezuela",1,0,1,0,0,0
+"R_3rJr4L9mm4BHa5Q","Democrat","Democrat","White","Woman","18-24","Some college/Associate","Control Venezuela",0,0,2,0.25,1,0
+"R_6gNn2rN0BeaTdgl","Republican","Republican","White","Man","65+","BA+","Treat Venezuela",0,0,5,1,0,1
+"R_52zCJyxEkkGe1Hy","Republican","Republican","White","Man","45-54","HS or less","Control Venezuela",1,4,5,1,0,1
+"R_6rIn0OJBWkIzUcL","Republican","Republican","White","Man","55-64","Some college/Associate","Treat Venezuela",0,-1,1,0,0,1
+"R_5q1zo7qSIeLKMGN","Democrat","Democrat","Hispanic or Latino","Woman","18-24","Some college/Associate","Treat Venezuela",1,0,1,0,1,0
+"R_5qaaoVVUvzPnZBa","Republican","Republican","White","Woman","55-64","HS or less","Control Venezuela",1,0,5,1,0,1
+"R_3O8HhpEbZxrz0YR","Republican","Republican","White","Man","55-64","Some college/Associate","Treat Venezuela",1,1,4,0.75,0,1
+"R_3Iomcic3hvcI7pD","Democrat","Democrat","White","Woman","55-64","Some college/Associate","Control Venezuela",1,5,3,0.5,0,1
+"R_5ERoRmRbwdCJPVv","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,3,4,0.75,0,1
+"R_6bUHmSjjMwRHY1u","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,0,1,0,1,0
+"R_3dMRcbNoBwI5JgB","Democrat","Democrat","White","Woman","65+","Some college/Associate","Control Venezuela",0,-1,3,0.5,0,1
+"R_1Dr4hpyK9GPcBjx","Republican","Republican","White","Man","65+","BA+","Control Venezuela",0,0,3,0.5,0,1
+"R_3MBSOZQ3Uf4t8XL","Republican","Republican","Asian","Man","55-64","Some college/Associate","Treat Venezuela",0,0,2,0.25,1,0
+"R_5EsdyXNb0yx2PQf","Republican","Republican","White","Woman","35-44","Some college/Associate","Control Venezuela",1,0,3,0.5,0,0
+"R_7F2kH2eaJCYV8fv","Democrat","Democrat","Black or African American","Man","55-64","BA","Treat Venezuela",1,1,4,0.75,0,0
+"R_5JX5S4HJXdZeb9f","Democrat","Democrat","Hispanic or Latino","Man","35-44","HS or less","Treat Venezuela",1,0,5,1,0,1
+"R_5MMUVpfvcAmOwnj","Democrat","Democrat","White","Man","18-24","Some college/Associate","Control Venezuela",1,1,1,0,1,0
+"R_3amHfoZp9ysUmA1","Democrat","Democrat","White","Woman","25-34","HS or less","Control Venezuela",1,1,3,0.5,0,0
+"R_1pn8LouYPN0Tism","Republican","Republican","White","Woman","65+","BA+","Control Venezuela",0,-6,4,0.75,0,1
+"R_1Eu79kRp1FSCutj","Democrat","Democrat","Black or African American","Woman","25-34","HS or less","Treat Venezuela",1,0,3,0.5,1,0
+"R_7OphyCyeEZeqaNr","Independent","Democrat","White","Man","65+","Some college/Associate","Treat Venezuela",1,4,3,0.5,0,0
+"R_5ee3WLZDBP7JUZ8","Democrat","Democrat","White","Woman","25-34","Some college/Associate","Control Venezuela",0,5,4,0.75,1,0
+"R_3Z6xF175gxRDK5H","Democrat","Democrat","White","Man","25-34","BA","Treat Venezuela",0,1,1,0,1,0
+"R_30OSpIB7PAkn8UD","Republican","Republican","White","Woman","45-54","HS or less","Control Venezuela",1,1,4,0.75,1,1
+"R_1T7pL0LNIadlg7T","Democrat","Democrat","Other","Woman","25-34","HS or less","Treat Venezuela",1,1,1,0,1,0
+"R_7rTglnW6VV87TXS","Democrat","Democrat","Black or African American","Man","45-54","BA","Treat Venezuela",1,5,1,0,1,0
+"R_5fcJPVd8H8AG2cs","Democrat","Democrat","Other","Man","18-24","Some college/Associate","Treat Venezuela",0,-2,1,0,1,0
+"R_6MCyRwzN4vgV7HP","Independent","Democrat","Black or African American","Man","45-54","HS or less","Treat Venezuela",0,-2,4,0.75,0,1
+"R_3EB8AD0cWcmZpap","Democrat","Democrat","White","Woman","65+","BA+","Control Venezuela",1,0,3,0.5,1,0
+"R_5ecXsCS9IUbuJYl","Democrat","Democrat","Black or African American","Man","45-54","Some college/Associate","Treat Venezuela",0,-1,2,0.25,1,1
+"R_7JC5RHpeI7vFMlS","Democrat","Democrat","White","Woman","55-64","HS or less","Control Venezuela",0,-1,1,0,1,0
+"R_1qsBEr2FxQrWNXi","Republican","Republican","White","Man","45-54","BA","Control Venezuela",0,-1,2,0.25,1,0
+"R_3oOHLiYM1SW8xln","Independent","Democrat","Black or African American","Man","18-24","HS or less","Treat Venezuela",0,-3,3,0.5,1,0
+"R_6JCJe5rVWbs83GO","Democrat","Democrat","Black or African American","Woman","18-24","HS or less","Control Venezuela",0,5,3,0.5,1,0
+"R_7gqgK4HUcW82C1O","Democrat","Democrat","Hispanic or Latino","Woman","25-34","BA","Control Venezuela",0,0,1,0,1,0
+"R_7h0EDX3dSXJPKNz","Democrat","Democrat","White","Man","65+","Some college/Associate","Control Venezuela",0,3,4,0.75,0,1
+"R_5eQMlhkl6U1Uh8d","Democrat","Democrat","White","Woman","65+","HS or less","Treat Venezuela",1,4,4,0.75,0,1
+"R_6YQDq00DfsDDNsv","Democrat","Democrat","White","Woman","18-24","Some college/Associate","Treat Venezuela",1,-1,3,0.5,0,0
+"R_1UVrAGIsE7gEU2t","Democrat","Democrat","White","Man","45-54","Some college/Associate","Control Venezuela",1,0,1,0,1,0
+"R_52iy09luB9LFx5f","Democrat","Democrat","White","Man","35-44","HS or less","Control Venezuela",1,6,4,0.75,0,0
+"R_5eut1aTHrCH52Hn","Democrat","Democrat","White","Woman","35-44","HS or less","Treat Venezuela",0,-3,3,0.5,1,0
+"R_1co72TBCSB8iXSl","Democrat","Democrat","White","Man","65+","BA+","Control Venezuela",0,0,1,0,1,0
+"R_5sikIjI2eDVZBE5","Democrat","Democrat","White","Woman","35-44","HS or less","Control Venezuela",1,1,3,0.5,1,0
+"R_1dSyTPOt5XlaLFt","Republican","Republican","Hispanic or Latino","Man","55-64","Some college/Associate","Treat Venezuela",0,-1,2,0.25,0,0
+"R_5fVsev5pBOUL3WQ","Democrat","Democrat","Black or African American","Woman","25-34","Some college/Associate","Treat Venezuela",1,0,2,0.25,1,0
+"R_1OoC5en71U7eny1","Republican","Republican","White","Woman","55-64","Some college/Associate","Control Venezuela",0,-1,4,0.75,0,1
+"R_1lR174yCfn5zkZ1","Republican","Republican","White","Woman","45-54","BA","Treat Venezuela",0,0,3,0.5,1,0
+"R_66NGbwcOw29MQc9","Democrat","Democrat","White","Woman","18-24","Some college/Associate","Control Venezuela",1,1,2,0.25,1,0
+"R_5LjFM7GOtClsIZH","Democrat","Democrat","Black or African American","Woman","55-64","HS or less","Treat Venezuela",0,0,3,0.5,0,0
+"R_6UW2G0AxXLAaTfU","Democrat","Democrat","Asian","Man","65+","Some college/Associate","Treat Venezuela",0,-1,1,0,1,0
+"R_5mX1uhqYy1pm5C9","Democrat","Democrat","Black or African American","Woman","18-24","HS or less","Treat Venezuela",1,4,4,0.75,1,1
+"R_7rlI9ePINRFRAY3","Independent","Democrat","Black or African American","Man","25-34","Some college/Associate","Control Venezuela",0,0,3,0.5,1,0
+"R_6FSajXjyUqFzW0o","Republican","Republican","White","Woman","65+","HS or less","Control Venezuela",1,2,3,0.5,0,1
+"R_63BEe1KOSbpLmlK","Democrat","Democrat","White","Woman","35-44","HS or less","Treat Venezuela",0,-1,4,0.75,1,1
+"R_3MxrRmuKbJ5pARG","Democrat","Democrat","White","Man","55-64","Some college/Associate","Treat Venezuela",1,4,5,1,0,1
+"R_30fXYtbTZjjBALT","Democrat","Democrat","White","Man","18-24","Some college/Associate","Control Venezuela",0,-1,1,0,0,0
+"R_5DsZs5ENiQ6KEz7","Republican","Republican","White","Woman","55-64","Some college/Associate","Treat Venezuela",1,3,2,0.25,0,1
+"R_6sZmx1r0abdSYJp","Republican","Republican","White","Man","65+","Some college/Associate","Control Venezuela",0,-3,5,1,0,0
+"R_6eR8RrBV3m40wi7","Democrat","Democrat","Hispanic or Latino","Woman","25-34","Some college/Associate","Treat Venezuela",0,0,3,0.5,1,0
+"R_51bZzYukbwvHAit","Republican","Republican","White","Man","65+","BA","Control Venezuela",1,3,5,1,0,1
+"R_5ogT1LARLGPcO2A","Democrat","Democrat","White","Man","45-54","Some college/Associate","Control Venezuela",0,-2,1,0,0,0
+"R_1iJvaskndhbwoua","Republican","Republican","White","Woman","45-54","BA","Control Venezuela",1,0,4,0.75,0,1
+"R_7vQG5HWyzzXpft7","Democrat","Democrat","Hispanic or Latino","Woman","45-54","HS or less","Treat Venezuela",1,0,3,0.5,1,0
+"R_1CJZTo3SgeLXjBO","Democrat","Democrat","Black or African American","Man","65+","HS or less","Control Venezuela",1,3,3,0.5,0,0
+"R_6CDS7vySVVADNZa","Republican","Republican","White","Man","35-44","HS or less","Treat Venezuela",1,1,3,0.5,0,1
+"R_50BqI3BLjFQ86kM","Republican","Republican","White","Man","35-44","HS or less","Treat Venezuela",0,0,5,1,0,1
+"R_7fHlcRcfETqgW9v","Republican","Republican","White","Woman","25-34","BA","Control Venezuela",1,1,5,1,0,1
+"R_6FwG5ma8LsumCbq","Republican","Republican","Black or African American","Man","45-54","HS or less","Control Venezuela",1,0,1,0,1,0
+"R_6oveNDf3iNG4uIz","Republican","Republican","White","Man","45-54","HS or less","Treat Venezuela",1,1,3,0.5,0,1
+"R_5oQIPQNTXuW1oFH","Republican","Republican","Black or African American","Woman","18-24","HS or less","Control Venezuela",0,-1,3,0.5,0,0
+"R_7n0tLl5rzIlqFb3","Republican","Republican","Black or African American","Man","35-44","Some college/Associate","Treat Venezuela",0,-3,5,1,0,1
+"R_35YPqDHq20N2R2S","Republican","Republican","White","Woman","25-34","HS or less","Treat Venezuela",0,0,4,0.75,0,0
+"R_12EA2ky7z3a82hs","Republican","Republican","White","Woman","25-34","Some college/Associate","Control Venezuela",0,-3,4,0.75,1,0
+"R_3b14mz1E6oHEMvu","Democrat","Democrat","White","Woman","65+","BA","Treat Venezuela",1,1,5,1,1,0
+"R_7g7qjodv5h0zq8u","Republican","Republican","White","Woman","25-34","Some college/Associate","Treat Venezuela",1,0,5,1,0,0
+"R_6dQBsSFcVTYo8JR","Democrat","Democrat","Black or African American","Woman","55-64","Some college/Associate","Treat Venezuela",1,0,3,0.5,1,0
+"R_5PQQ4b9gKDwBdrq","Democrat","Democrat","White","Woman","18-24","HS or less","Control Venezuela",1,0,1,0,1,0
+"R_7FIzERZGe5AgHxM","Republican","Republican","White","Woman","55-64","Some college/Associate","Control Venezuela",0,1,4,0.75,1,0
+"R_3x9UBakz5OzmaXv","Democrat","Democrat","White","Woman","55-64","Some college/Associate","Treat Venezuela",1,-1,2,0.25,0,1
+"R_1f9MB4F6OIR9HpH","Democrat","Democrat","White","Woman","18-24","Some college/Associate","Control Venezuela",1,0,1,0,1,0
+"R_1g4Tw1RtP3k3CHK","Democrat","Democrat","Black or African American","Woman","25-34","BA","Control Venezuela",0,0,1,0,1,0
+"R_5DD58H9huzRGJWh","Democrat","Democrat","White","Something else (please specify)","18-24","Some college/Associate","Treat Venezuela",1,1,1,0,1,0
+"R_1vUSW2ypKjOT16h","Democrat","Democrat","White","Woman","45-54","HS or less","Control Venezuela",1,3,2,0.25,0,0
+"R_1jHy6VY61p7ORhc","Democrat","Democrat","White","Woman","35-44","Some college/Associate","Control Venezuela",1,4,1,0,1,0
+"R_5mr8fXmz9lYirWB","Independent","Democrat","Hispanic or Latino","Woman","55-64","Some college/Associate","Treat Venezuela",0,0,4,0.75,0,1
+"R_3qq7VgK2P4vise6","Democrat","Democrat","White","Woman","55-64","Some college/Associate","Treat Venezuela",1,1,3,0.5,0,1
+"R_7O216GQuQY3oB4L","Republican","Republican","White","Woman","55-64","HS or less","Control Venezuela",1,5,5,1,0,1
+"R_5gT005G4gorEkuH","Republican","Republican","Hispanic or Latino","Man","25-34","BA","Treat Venezuela",1,6,4,0.75,0,1
+"R_3EO6N8xve5d21Lb","Democrat","Democrat","White","Man","18-24","HS or less","Control Venezuela",0,-1,1,0,1,0
+"R_3xJY2sqy2ur2vrH","Republican","Republican","White","Woman","65+","HS or less","Control Venezuela",0,0,4,0.75,0,1
+"R_5shv2YHLTVyblXB","Democrat","Democrat","Asian","Woman","25-34","BA","Treat Venezuela",0,-1,3,0.5,0,1
+"R_5yjc7UwE0YCg6Co","Democrat","Democrat","Black or African American","Woman","65+","BA+","Control Venezuela",1,0,1,0,1,0
+"R_7rwYa1wqpcFhs9Z","Democrat","Democrat","White","Woman","55-64","BA","Treat Venezuela",1,3,1,0,0,0
+"R_5jpSx0yHfABaIGM","Independent","Republican","White","Woman","25-34","BA","Control Venezuela",0,0,5,1,0,1
+"R_34uUsG4T3VgBJ3H","Democrat","Democrat","Black or African American","Man","55-64","BA","Treat Venezuela",1,1,2,0.25,1,1
+"R_5Qteirnu0E87V4b","Independent","Republican","White","Man","25-34","HS or less","Treat Venezuela",1,1,3,0.5,0,1
+"R_3E7jQ1KvEHBpybj","Republican","Republican","White","Woman","55-64","Some college/Associate","Control Venezuela",1,2,4,0.75,0,0
+"R_6Opi8oXZgxflTCR","Independent","Republican","White","Man","55-64","Some college/Associate","Treat Venezuela",0,-3,5,1,0,1
+"R_7vleS4eaL70fLMx","Republican","Republican","Asian","Man","18-24","BA","Control Venezuela",0,-1,5,1,0,1
+"R_1QVgy7glhmtSXPH","Democrat","Democrat","White","Woman","55-64","HS or less","Control Venezuela",1,2,1,0,1,0
+"R_5mViPPzfcmKIAEh","Democrat","Democrat","Black or African American","Man","25-34","Some college/Associate","Treat Venezuela",0,0,3,0.5,1,0
+"R_3joWIVdGExg7DFL","Independent","Republican","White","Man","55-64","BA+","Control Venezuela",0,0,5,1,0,1
+"R_3493CZvpVNBkI6D","Democrat","Democrat","White","Woman","45-54","BA","Treat Venezuela",1,1,1,0,0,0
+"R_5OidHhwn5it1oIO","Republican","Republican","White","Man","25-34","BA","Control Venezuela",0,-2,3,0.5,0,1
+"R_5CrkT3158ZtUBZU","Democrat","Democrat","Asian","Woman","45-54","BA+","Control Venezuela",1,1,4,0.75,1,0
+"R_3QXthItC1barzXj","Republican","Republican","White","Man","65+","HS or less","Treat Venezuela",1,4,4,0.75,0,1
+"R_6IT5VCWhUVvdGfu","Democrat","Democrat","White","Man","25-34","BA","Treat Venezuela",1,1,2,0.25,1,0
+"R_7Jt80VMg5UpIckp","Republican","Republican","White","Man","55-64","BA","Treat Venezuela",1,5,3,0.5,0,0
+"R_6J7Pu2LSzJ363kH","Democrat","Democrat","Black or African American","Woman","55-64","BA+","Control Venezuela",1,1,1,0,1,0
+"R_5bWa5Ysx1hgzR50","Independent","Republican","White","Woman","25-34","HS or less","Control Venezuela",0,-1,4,0.75,1,0
+"R_3lsIScQlpPIRipn","Democrat","Democrat","White","Woman","18-24","BA","Treat Venezuela",0,-1,3,0.5,0,1
+"R_76BwdQGnGa2yt5n","Democrat","Democrat","White","Man","55-64","BA","Treat Venezuela",0,-1,2,0.25,0,1
+"R_51Z82euLdCHPFrr","Democrat","Democrat","White","Woman","55-64","BA","Control Venezuela",1,0,1,0,1,0
+"R_6afdh4x0dgFkLb5","Democrat","Democrat","Hispanic or Latino","Woman","35-44","Some college/Associate","Control Venezuela",0,0,3,0.5,1,0
+"R_3aeRWDIg2Wrubqp","Republican","Republican","White","Man","65+","BA","Treat Venezuela",1,3,2,0.25,0,0
+"R_5PAIQMz3qD9mpln","Republican","Republican","White","Man","55-64","HS or less","Treat Venezuela",1,1,3,0.5,0,0
+"R_1QnYX5SVBRyCQ19","Democrat","Democrat","White","Woman","55-64","BA","Control Venezuela",1,0,1,0,0,0
+"R_7jQfuGP1sHX0s7k","Republican","Republican","White","Woman","55-64","BA+","Control Venezuela",1,4,4,0.75,0,1
+"R_3fAZgjBH5Y9L09t","Independent","Democrat","Hispanic or Latino","Woman","35-44","BA","Treat Venezuela",1,3,3,0.5,1,0
+"R_60opfQbLO9ygoQp","Republican","Republican","Black or African American","Man","18-24","HS or less","Control Venezuela",0,0,4,0.75,0,0
+"R_6I69NCUyZMnnRLi","Republican","Republican","Other","Man","25-34","Some college/Associate","Control Venezuela",1,2,1,0,0,0
+"R_1pPStVyj1KHyHdv","Republican","Republican","Black or African American","Woman","35-44","Some college/Associate","Treat Venezuela",1,3,3,0.5,1,0
+"R_8AsIF6UVVJe7vX3","Democrat","Democrat","Asian","Woman","25-34","BA","Control Venezuela",1,2,3,0.5,1,0
+"R_5LYbt50Vx8MQqEN","Democrat","Democrat","Asian","Man","18-24","BA","Control Venezuela",0,-1,2,0.25,0,0
+"R_7lY4wcpSaGQdIjE","Democrat","Democrat","Black or African American","Man","35-44","Some college/Associate","Treat Venezuela",1,3,1,0,1,0
+"R_6BtSTOvERJe5jv9","Democrat","Democrat","Hispanic or Latino","Woman","55-64","HS or less","Treat Venezuela",1,3,5,1,1,1
+"R_34uT7KdsDl7RlGq","Independent","Republican","White","Man","35-44","BA","Treat Venezuela",0,-5,2,0.25,0,1
+"R_1suD4hT1tqrEYU1","Democrat","Democrat","White","Man","25-34","BA","Control Venezuela",0,-1,2,0.25,1,0
+"R_7nH6dkPKu2CfQUj","Independent","Republican","White","Man","65+","Some college/Associate","Control Venezuela",1,5,2,0.25,1,1
+"R_1aE4GzKi0twzZTt","Democrat","Democrat","White","Man","55-64","HS or less","Treat Venezuela",0,-1,2,0.25,0,0
+"R_3NWiADzhfjvXXXy","Republican","Republican","White","Man","45-54","BA","Control Venezuela",0,0,4,0.75,0,1
+"R_3fqYKShb3jFIz1A","Democrat","Democrat","Asian","Woman","35-44","BA","Treat Venezuela",1,1,3,0.5,0,0
+"R_7SogjBawmbePrPq","Republican","Republican","Hispanic or Latino","Woman","55-64","HS or less","Control Venezuela",1,-1,4,0.75,0,1
+"R_3zUuDlpIytp3Mit","Independent","Republican","White","Woman","35-44","Some college/Associate","Treat Venezuela",1,1,3,0.5,0,0
+"R_6CJZ1wTwQ2D0cKv","Republican","Republican","Hispanic or Latino","Woman","18-24","HS or less","Control Venezuela",0,1,1,0,1,0
+"R_6lJamLEN9S8zEv7","Independent","Republican","Black or African American","Man","25-34","Some college/Associate","Treat Venezuela",1,0,5,1,0,0
+"R_3ill9ddY3RzTPnw","Republican","Republican","White","Man","35-44","HS or less","Treat Venezuela",1,4,5,1,0,1
+"R_74IqlTVBjvm8WrA","Independent","Democrat","White","Man","45-54","Some college/Associate","Control Venezuela",1,6,1,0,0,0
+"R_7dAygc3dR8X32HY","Democrat","Democrat","White","Man","45-54","HS or less","Treat Venezuela",0,0,1,0,1,0
+"R_11R8XAuklbkQv5m","Republican","Republican","Black or African American","Woman","65+","Some college/Associate","Control Venezuela",1,0,5,1,0,1
+"R_1nNrL1SBT8Urbca","Republican","Republican","Hispanic or Latino","Man","55-64","BA","Treat Venezuela",1,1,3,0.5,0,0
+"R_6TiBMsMyiQ1oxEd","Democrat","Democrat","White","Woman","65+","Some college/Associate","Control Venezuela",1,0,2,0.25,0,0
+"R_7YincF5IC1njBnP","Democrat","Democrat","Black or African American","Woman","65+","BA","Treat Venezuela",1,1,2,0.25,0,1
+"R_1lMqUPKMZBikJfR","Independent","Republican","White","Woman","45-54","Some college/Associate","Treat Venezuela",0,0,3,0.5,1,0
+"R_1jP5Ig21f3W3oi3","Republican","Republican","White","Woman","55-64","HS or less","Control Venezuela",1,4,1,0,0,1
+"R_7K10bXarlfmFzSY","Republican","Republican","White","Man","45-54","HS or less","Control Venezuela",0,-1,1,0,0,0
+"R_74GIPg2XpeTJmCf","Democrat","Democrat","Hispanic or Latino","Man","45-54","BA","Control Venezuela",1,1,1,0,1,0
+"R_3smyVJDli813gGJ","Democrat","Democrat","Asian","Something else (please specify)","18-24","Some college/Associate","Treat Venezuela",1,0,1,0,1,0
+"R_1mdvCFfCAiDQeHT","Republican","Republican","White","Man","35-44","HS or less","Treat Venezuela",1,4,4,0.75,0,1
+"R_52DqBcdeCfFucJ3","Democrat","Democrat","White","Man","65+","Some college/Associate","Control Venezuela",1,1,1,0,0,0
+"R_5qGNTYEVnkBHM0p","Democrat","Democrat","Black or African American","Woman","65+","HS or less","Control Venezuela",0,6,2,0.25,1,0
+"R_3HEJ2wNVbCd1eRX","Democrat","Democrat","Black or African American","Woman","35-44","BA","Treat Venezuela",1,0,4,0.75,1,1
+"R_6cKYwFU0iK6w85r","Republican","Republican","Other","Man","65+","BA","Treat Venezuela",1,0,5,1,0,1
+"R_7cYA12KfGrkEBBu","Independent","Republican","Hispanic or Latino","Man","18-24","Some college/Associate","Control Venezuela",0,-3,3,0.5,0,0
+"R_5s1GEvRVnM3vWBQ","Democrat","Democrat","White","Man","35-44","HS or less","Treat Venezuela",0,0,3,0.5,0,1
+"R_7rIxqAbXm0SFEvv","Republican","Republican","White","Man","65+","HS or less","Control Venezuela",1,2,3,0.5,0,0
+"R_7GTwDVbdIXHL4lj","Independent","Democrat","White","Woman","18-24","Some college/Associate","Treat Venezuela",0,-1,2,0.25,0,1
+"R_7lxELhJIRvUk7U9","Republican","Republican","White","Man","55-64","Some college/Associate","Control Venezuela",0,-1,4,0.75,0,0
+"R_55YhKbP60lSwBPm","Republican","Republican","Hispanic or Latino","Woman","45-54","BA","Control Venezuela",0,-2,3,0.5,1,0
+"R_5cvarED5BbEAnQw","Republican","Republican","Asian","Man","25-34","HS or less","Control Venezuela",1,1,3,0.5,1,0
+"R_79gY7Y8r7hXYPxa","Republican","Republican","White","Man","65+","BA","Treat Venezuela",1,0,4,0.75,0,1
+"R_7ZuPwQDPjkUsqAh","Democrat","Democrat","Black or African American","Woman","45-54","HS or less","Treat Venezuela",1,1,5,1,1,0
+"R_3EuThpbohnMS2H5","Democrat","Democrat","White","Woman","25-34","BA+","Control Venezuela",0,0,2,0.25,1,0
+"R_5hz1psq1tVIr83w","Republican","Republican","White","Man","65+","BA+","Treat Venezuela",1,1,3,0.5,0,1
+"R_1KkzAYSuzbpTlul","Republican","Republican","White","Woman","65+","HS or less","Control Venezuela",1,4,2,0.25,0,0
+"R_3xQKvN0NU7wFRZJ","Republican","Republican","White","Man","25-34","HS or less","Control Venezuela",0,0,4,0.75,0,0
+"R_3CIoEcmm1d3KV5o","Republican","Republican","White","Man","35-44","BA","Treat Venezuela",0,0,4,0.75,0,1
+"R_3OSPDbyUZWtCwKB","Republican","Republican","Black or African American","Man","25-34","BA","Treat Venezuela",1,0,5,1,0,1
+"R_1QVlXfoE1GuWiAn","Democrat","Democrat","White","Woman","35-44","BA","Control Venezuela",1,1,5,1,1,1
+"R_3aA8FX37zjesJVL","Republican","Republican","White","Man","45-54","HS or less","Treat Venezuela",1,0,3,0.5,0,1
+"R_1EGglyC5d06ip7u","Democrat","Democrat","White","Woman","35-44","BA","Treat Venezuela",0,0,5,1,1,1
+"R_3fhNXKScAevVwI1","Democrat","Democrat","White","Woman","55-64","Some college/Associate","Control Venezuela",1,5,5,1,0,0
+"R_5EBWEbCMLs2JfXj","Democrat","Democrat","Black or African American","Woman","55-64","HS or less","Treat Venezuela",1,0,4,0.75,1,1
+"R_3Nm56nIsa0YpFTz","Democrat","Democrat","White","Woman","55-64","HS or less","Control Venezuela",1,2,5,1,1,1
+"R_7eaDImSbYLNCgwh","Republican","Republican","White","Man","55-64","HS or less","Treat Venezuela",1,0,3,0.5,0,1
+"R_5FnAB1sE74MbLtG","Democrat","Democrat","White","Woman","65+","Some college/Associate","Control Venezuela",1,1,2,0.25,1,0
+"R_7fSMICmCHl1GxxM","Republican","Republican","Hispanic or Latino","Woman","35-44","BA","Control Venezuela",0,-2,2,0.25,0,0
+"R_5m2XuYN1BGYMx04","Democrat","Democrat","Black or African American","Man","65+","Some college/Associate","Control Venezuela",1,0,2,0.25,1,0
+"R_7G47xT31Ga2pbhL","Democrat","Democrat","Black or African American","Man","25-34","HS or less","Treat Venezuela",1,0,4,0.75,1,0
+"R_6OVMp1jIICaCG88","Democrat","Democrat","White","Man","35-44","BA+","Treat Venezuela",0,1,4,0.75,1,1
+"R_1fQyHwYu8BhCsRb","Democrat","Democrat","Asian","Man","35-44","Some college/Associate","Treat Venezuela",1,0,2,0.25,1,0
+"R_6dhHK77EpnQ1r2r","Democrat","Democrat","Hispanic or Latino","Man","45-54","HS or less","Control Venezuela",0,-2,1,0,0,0
+"R_65MHjETv4piApjP","Democrat","Democrat","Black or African American","Man","25-34","HS or less","Control Venezuela",0,1,5,1,1,1
+"R_1ZIYcDtPFarbmHG","Democrat","Democrat","White","Woman","65+","HS or less","Treat Venezuela",0,0,1,0,1,0
+"R_6KRheNSE0e4EiFr","Democrat","Democrat","Black or African American","Man","45-54","BA","Control Venezuela",0,0,1,0,0,1
+"R_7wSguDEQQySIjDj","Democrat","Democrat","White","Woman","55-64","BA","Treat Venezuela",0,0,1,0,1,0
+"R_3jZZGyJWuI6Bag8","Democrat","Democrat","White","Woman","65+","BA","Control Venezuela",0,-1,2,0.25,1,1
+"R_3lM2topqC3wjNsQ","Independent","Democrat","Hispanic or Latino","Man","35-44","HS or less","Treat Venezuela",1,3,2,0.25,1,0
+"R_5koGOm4WegOizxh","Republican","Republican","Asian","Woman","25-34","BA+","Treat Venezuela",1,6,1,0,0,0
+"R_3e2XdfgI9JSgRpw","Democrat","Democrat","White","Woman","55-64","HS or less","Control Venezuela",0,0,1,0,1,0
+"R_6RzOAHfj3DOH2Tf","Republican","Republican","White","Man","65+","BA","Treat Venezuela",1,1,1,0,0,1
+"R_66gcLryJUtVFtRv","Democrat","Democrat","Black or African American","Woman","65+","HS or less","Control Venezuela",1,1,3,0.5,1,0
+"R_678HOfdEwpfjtRf","Republican","Republican","Black or African American","Woman","45-54","HS or less","Treat Venezuela",0,-2,4,0.75,0,1
+"R_1OT6IoY41kR8MQN","Democrat","Democrat","White","Woman","55-64","Some college/Associate","Control Venezuela",1,0,2,0.25,0,1
+"R_1Sr7eqKXayskb56","Republican","Republican","Hispanic or Latino","Man","55-64","Some college/Associate","Control Venezuela",1,0,4,0.75,0,1
+"R_71XxUMrsrAoUY6J","Democrat","Democrat","White","Woman","65+","BA+","Treat Venezuela",1,1,4,0.75,0,1
+"R_6eWwpUzDYMrRggI","Independent","Republican","White","Man","25-34","Some college/Associate","Treat Venezuela",0,1,4,0.75,0,1
+"R_5fjRV7nsgk28eXZ","Democrat","Democrat","White","Woman","18-24","HS or less","Treat Venezuela",0,0,1,0,0,0
+"R_7EddT4zzKIAQuGW","Republican","Republican","White","Man","25-34","Some college/Associate","Treat Venezuela",0,0,3,0.5,1,1
+"R_5hBuS4YCVmftV8R","Republican","Republican","White","Woman","55-64","Some college/Associate","Control Venezuela",1,0,5,1,0,1
+"R_3rMLXxxwR6ki2qD","Democrat","Democrat","Other","Woman","25-34","BA","Control Venezuela",1,1,1,0,1,0
+"R_1yfqiwBTYR6ps2u","Republican","Republican","White","Woman","35-44","BA","Treat Venezuela",0,-1,2,0.25,1,0
+"R_14HHWvySSk9aeTr","Democrat","Democrat","Black or African American","Woman","65+","Some college/Associate","Control Venezuela",1,1,3,0.5,1,0
+"R_7pCCgCvVFQ0WTlL","Democrat","Democrat","White","Man","45-54","BA+","Control Venezuela",1,1,5,1,0,1
+"R_5jMZ6jAEyM1Adc5","Democrat","Democrat","Hispanic or Latino","Woman","55-64","Some college/Associate","Treat Venezuela",0,0,5,1,0,0
+"R_6QEJ2h9kIKM5IUO","Republican","Republican","Asian","Man","35-44","HS or less","Control Venezuela",0,-1,1,0,1,0
+"R_34i9jHi8jAbPKnq","Democrat","Democrat","Black or African American","Man","55-64","BA","Treat Venezuela",1,3,2,0.25,1,0
+"R_5ffJP0bKOIUhZR2","Republican","Republican","White","Man","35-44","HS or less","Control Venezuela",1,3,4,0.75,0,1
+"R_1AZ1oGlZa22qf3O","Republican","Republican","White","Woman","45-54","Some college/Associate","Treat Venezuela",0,0,1,0,1,0
+"R_7aaeCExbNAKIWFd","Democrat","Democrat","White","Man","18-24","HS or less","Treat Venezuela",0,-2,1,0,1,0
+"R_5atO5lyFHyEQgjq","Democrat","Democrat","Black or African American","Woman","55-64","Some college/Associate","Control Venezuela",1,6,1,0,1,0
+"R_6pusoj5F8VA42Un","Democrat","Democrat","White","Man","18-24","Some college/Associate","Control Venezuela",0,0,3,0.5,1,1
+"R_1sDif4T7LLJIka5","Republican","Republican","White","Woman","45-54","BA","Treat Venezuela",0,-1,5,1,0,1
+"R_5Zh6Ugk4Q0dKGY1","Republican","Republican","White","Woman","45-54","BA","Treat Venezuela",1,0,2,0.25,0,1
+"R_1wbEC5JSG2dWsJS","Democrat","Democrat","White","Man","65+","BA","Control Venezuela",1,2,1,0,1,0
+"R_5gqCN25NIPtThKs","Republican","Republican","Asian","Man","18-24","HS or less","Control Venezuela",1,-1,2,0.25,0,1
+"R_5RRyUjltq5GkxUt","Republican","Republican","White","Man","35-44","HS or less","Treat Venezuela",1,3,5,1,0,1
+"R_545AQmMI4gRtjza","Republican","Republican","White","Man","35-44","BA","Treat Venezuela",0,-4,4,0.75,0,1
+"R_6U3JDF3M4GGgGI8","Republican","Republican","White","Woman","35-44","Some college/Associate","Control Venezuela",0,0,3,0.5,0,0
+"R_6q1qIPVV01F5RCd","Republican","Republican","White","Man","65+","BA","Treat Venezuela",0,1,2,0.25,0,0
+"R_3iETPfptgBskHq6","Democrat","Democrat","Hispanic or Latino","Man","35-44","Some college/Associate","Control Venezuela",1,6,5,1,1,0
+"R_5qdsmex9D7zFliD","Independent","Democrat","White","Woman","65+","Some college/Associate","Control Venezuela",1,4,1,0,1,0
+"R_1NxJGHONXh4tLmr","Democrat","Democrat","Hispanic or Latino","Woman","45-54","HS or less","Treat Venezuela",0,-1,2,0.25,0,0
+"R_60UgXno6dtFEeLW","Republican","Republican","White","Woman","45-54","Some college/Associate","Treat Venezuela",1,2,5,1,0,0
+"R_3odp7jHbtqcetz6","Democrat","Democrat","White","Woman","35-44","BA","Control Venezuela",1,0,4,0.75,0,1
+"R_688fWPrRqNC6sW5","Democrat","Democrat","Hispanic or Latino","Woman","65+","BA+","Treat Venezuela",1,0,2,0.25,1,0
+"R_7JDXqmw8QsjTbkq","Democrat","Democrat","White","Man","65+","HS or less","Control Venezuela",1,6,1,0,0,0
+"R_7VIOJ3TfXFCLKYx","Democrat","Democrat","Black or African American","Woman","55-64","Some college/Associate","Control Venezuela",1,4,2,0.25,1,0
+"R_7JUizpXX5wxvWfL","Republican","Republican","White","Man","45-54","HS or less","Treat Venezuela",0,-2,2,0.25,0,0
+"R_7lAgbok5CEvlVy1","Democrat","Democrat","White","Woman","65+","Some college/Associate","Treat Venezuela",1,2,3,0.5,0,0
+"R_7MzBlgVKorykgKd","Democrat","Democrat","Black or African American","Woman","25-34","Some college/Associate","Control Venezuela",0,1,3,0.5,1,1
+"R_74vGYyWuCiZuuzS","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",0,-1,2,0.25,0,0
+"R_7PMDuYOxdiGaTHW","Democrat","Democrat","Hispanic or Latino","Woman","45-54","HS or less","Control Venezuela",0,-3,1,0,1,0
+"R_3ZNvgGHyuS28TS1","Democrat","Democrat","Other","Man","45-54","BA","Treat Venezuela",0,0,1,0,1,0
+"R_7clBdR0F3iwABBD","Democrat","Democrat","White","Man","65+","BA","Treat Venezuela",1,1,3,0.5,0,0
+"R_6C1FKWXgLCncMRT","Republican","Republican","White","Woman","65+","Some college/Associate","Control Venezuela",1,5,5,1,0,1
+"R_7z8oejXh9vhVK6Z","Republican","Republican","Hispanic or Latino","Woman","35-44","BA","Control Venezuela",1,-1,5,1,1,1
+"R_6D6eXAslTLGjmoI","Democrat","Democrat","Hispanic or Latino","Man","45-54","HS or less","Control Venezuela",0,-3,2,0.25,0,1
+"R_51bmop0EOaez5Ah","Republican","Republican","Hispanic or Latino","Man","45-54","Some college/Associate","Treat Venezuela",1,4,4,0.75,0,0
+"R_7ERKfijrBFgS5TY","Democrat","Democrat","Hispanic or Latino","Woman","45-54","HS or less","Control Venezuela",1,1,4,0.75,1,0
+"R_5qFSTOBISu0e3pD","Republican","Republican","White","Man","45-54","HS or less","Treat Venezuela",0,-1,2,0.25,0,1
+"R_50U0UkjOc0fy3RY","Democrat","Democrat","White","Woman","65+","BA","Treat Venezuela",1,6,3,0.5,1,0
+"R_73l1X0M0i01bwfT","Republican","Republican","White","Woman","65+","HS or less","Control Venezuela",1,0,5,1,0,1
+"R_5npRVJ8XWcEwGg9","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",1,0,5,1,0,1
+"R_3EEIlv2iTI1VF8b","Republican","Republican","White","Man","65+","Some college/Associate","Control Venezuela",0,0,5,1,0,1
+"R_723YjxmigFSPSlC","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",1,0,3,0.5,0,1
+"R_1O9dZ1lpJn6mxbL","Democrat","Democrat","White","Man","35-44","BA+","Control Venezuela",1,2,1,0,1,0
+"R_5Ra0KN6GlhVp3ux","Democrat","Democrat","Hispanic or Latino","Man","55-64","HS or less","Treat Venezuela",0,-1,3,0.5,1,0
+"R_7ZCaaI5X82Mj960","Democrat","Democrat","White","Woman","55-64","HS or less","Control Venezuela",0,0,3,0.5,0,0
+"R_3s0ioDRnAZv9SHz","Democrat","Democrat","Black or African American","Man","18-24","Some college/Associate","Treat Venezuela",1,0,1,0,1,0
+"R_5GDJHWLkeSpLkzh","Republican","Republican","White","Man","35-44","BA","Treat Venezuela",1,-2,4,0.75,0,1
+"R_6wbGqI0tGzMQjYG","Republican","Republican","White","Woman","65+","Some college/Associate","Control Venezuela",1,0,4,0.75,0,0
+"R_1OHqUc2nOefeUOx","Democrat","Democrat","White","Man","65+","BA","Treat Venezuela",0,-1,2,0.25,1,0
+"R_7YPpdCMhzcEYSQt","Republican","Republican","Asian","Man","45-54","BA","Control Venezuela",1,5,5,1,0,1
+"R_7cj6IWOZm4yez9I","Independent","Republican","White","Woman","45-54","HS or less","Treat Venezuela",0,-1,2,0.25,0,1
+"R_7QGGRVVjZIrAPgD","Democrat","Democrat","Black or African American","Woman","45-54","HS or less","Control Venezuela",1,0,3,0.5,0,1
+"R_7g02CvsqTnbf53V","Republican","Republican","White","Woman","35-44","Some college/Associate","Treat Venezuela",1,0,3,0.5,0,1
+"R_3GKpAb8848dVyUo","Independent","Republican","Hispanic or Latino","Woman","45-54","Some college/Associate","Control Venezuela",1,-1,1,0,0,1
+"R_668LvOzb5Ya6gM1","Republican","Republican","White","Man","35-44","BA","Treat Venezuela",0,-3,3,0.5,0,1
+"R_1BXl46vKPuQYUxP","Republican","Republican","White","Woman","45-54","HS or less","Control Venezuela",0,0,3,0.5,0,0
+"R_1GdppnrDABL2nqy","Republican","Republican","White","Man","25-34","BA","Control Venezuela",1,-1,3,0.5,0,1
+"R_5rpEdbMSi2pi42x","Republican","Republican","White","Man","65+","Some college/Associate","Treat Venezuela",0,0,1,0,0,0
+"R_7H6M5AYJhJGGQzz","Independent","Democrat","White","Man","35-44","BA","Control Venezuela",0,1,4,0.75,1,0
+"R_6rpyhKqu57lAFO0","Democrat","Democrat","White","Man","18-24","HS or less","Treat Venezuela",1,0,1,0,1,0
+"R_3gUCTr076veyYQX","Democrat","Democrat","White","Woman","55-64","HS or less","Control Venezuela",0,-1,2,0.25,0,0
+"R_7iwFVoGpzEhel5g","Democrat","Democrat","Black or African American","Man","25-34","BA+","Treat Venezuela",0,0,3,0.5,1,1
+"R_6sBhsLO552P6iw9","Democrat","Democrat","White","Woman","45-54","HS or less","Treat Venezuela",0,-1,3,0.5,0,1
+"R_1dY2y1G5CL83PgB","Republican","Republican","White","Woman","45-54","Some college/Associate","Treat Venezuela",0,-1,3,0.5,0,0
+"R_7F3DYAFzrhiq79H","Democrat","Democrat","White","Man","55-64","Some college/Associate","Control Venezuela",0,0,2,0.25,0,0
+"R_7oGAV5jYqLGIeLg","Republican","Republican","White","Man","65+","HS or less","Control Venezuela",0,-2,2,0.25,0,0
+"R_7RaBsNZkfqUWEyr","Independent","Republican","White","Woman","35-44","BA","Treat Venezuela",0,0,3,0.5,0,0
+"R_6i54FArW34qENYP","Republican","Republican","White","Man","45-54","BA","Control Venezuela",0,-2,5,1,0,1
+"R_7ydw02Ym6omFL4l","Republican","Republican","White","Woman","25-34","HS or less","Treat Venezuela",1,0,3,0.5,0,0
+"R_3EyqTgBI9R79mfP","Independent","Democrat","White","Man","18-24","BA+","Control Venezuela",0,-1,3,0.5,0,1
+"R_6OONhxZxyKcUs5w","Democrat","Democrat","White","Woman","55-64","HS or less","Treat Venezuela",1,0,5,1,0,1
+"R_3V9OdKQTFyJBwbn","Republican","Republican","White","Woman","35-44","HS or less","Control Venezuela",0,0,5,1,0,1
+"R_3CxvYfN4C4HfzCu","Democrat","Democrat","Other","Man","25-34","BA+","Control Venezuela",1,2,1,0,0,0
+"R_7YXNjIuMnx58560","Republican","Republican","White","Man","45-54","BA+","Treat Venezuela",0,0,3,0.5,0,0
+"R_1KDVpS2DMNaxZq8","Democrat","Democrat","Asian","Man","35-44","BA+","Control Venezuela",1,0,3,0.5,1,0
+"R_5EgJ1AJ5VInubHb","Republican","Republican","White","Woman","65+","HS or less","Treat Venezuela",0,-1,2,0.25,0,0
+"R_3EFsp3I3s14Tpkb","Democrat","Democrat","Hispanic or Latino","Man","65+","BA","Treat Venezuela",1,0,4,0.75,0,1
+"R_5QQP4EP6Q1um88E","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",1,0,3,0.5,0,1
+"R_5IuOWskLfP3MPPm","Republican","Republican","White","Man","25-34","BA","Control Venezuela",0,-1,3,0.5,0,1
+"R_5PvxPoBarCjVA4m","Republican","Republican","White","Woman","55-64","Some college/Associate","Treat Venezuela",1,4,1,0,0,0
+"R_5pFsSZQ7JJ4CbtL","Republican","Republican","White","Woman","35-44","HS or less","Control Venezuela",1,0,3,0.5,1,1
+"R_5GVMU3envDkqzMP","Democrat","Democrat","Asian","Man","35-44","BA+","Control Venezuela",0,0,2,0.25,1,0
+"R_6wa7mY3rq8Sagrj","Democrat","Democrat","Hispanic or Latino","Man","35-44","Some college/Associate","Treat Venezuela",1,0,2,0.25,0,1
+"R_52igvEbXxUMpcoL","Democrat","Democrat","White","Woman","45-54","BA","Control Venezuela",1,1,1,0,1,0
+"R_6FafraI1wbcV3Nt","Democrat","Democrat","Black or African American","Woman","65+","HS or less","Treat Venezuela",1,6,1,0,1,0
+"R_3kYTUj2XJ6ZW7Bt","Republican","Republican","White","Man","25-34","BA+","Control Venezuela",0,1,3,0.5,0,1
+"R_6NKQXsbBz9dcR31","Republican","Republican","White","Man","25-34","BA","Treat Venezuela",0,0,3,0.5,0,0
+"R_1tm605bKSSZ4wqk","Democrat","Democrat","White","Woman","65+","HS or less","Control Venezuela",0,-1,2,0.25,0,1
+"R_6ULIwsm1IUdCT2p","Republican","Republican","White","Woman","65+","HS or less","Control Venezuela",0,-4,4,0.75,0,1
+"R_1CwWKEbc0e2YbIZ","Republican","Republican","White","Woman","18-24","BA","Treat Venezuela",1,0,3,0.5,0,1
+"R_3tDevSkjRu7TP0d","Democrat","Democrat","White","Man","65+","BA","Treat Venezuela",1,5,5,1,0,0
+"R_6QmHdNHLKfi0W5s","Democrat","Democrat","Asian","Woman","35-44","BA+","Control Venezuela",0,-1,3,0.5,1,0
+"R_3XStCQHtTs4iJTr","Republican","Republican","White","Man","65+","Some college/Associate","Treat Venezuela",1,1,4,0.75,0,0
+"R_7Jn9Tt3JtZC8KYh","Republican","Republican","Other","Man","25-34","HS or less","Control Venezuela",1,2,4,0.75,0,1
+"R_7DNDDofQe7sqOkV","Republican","Republican","White","Man","55-64","HS or less","Treat Venezuela",0,0,3,0.5,0,0
+"R_7rYBbzN0olrwpzw","Republican","Republican","White","Man","55-64","Some college/Associate","Control Venezuela",0,0,3,0.5,1,0
+"R_71v9ajLu1LoxSgr","Democrat","Democrat","Other","Woman","55-64","HS or less","Treat Venezuela",1,6,3,0.5,0,0
+"R_1gGcQZWBE5y4MsP","Republican","Republican","White","Man","25-34","HS or less","Treat Venezuela",0,-1,3,0.5,0,1
+"R_7L60aOjTwuPLGwu","Democrat","Democrat","Black or African American","Woman","18-24","Some college/Associate","Control Venezuela",0,0,5,1,1,1
+"R_5NEwGqFMCIpiTzj","Republican","Republican","Hispanic or Latino","Woman","25-34","HS or less","Control Venezuela",0,-1,2,0.25,0,1
+"R_7A9wKenlgEsTes9","Democrat","Democrat","Black or African American","Woman","35-44","HS or less","Treat Venezuela",1,6,3,0.5,1,0
+"R_33f2WaSuPCnmsKZ","Democrat","Democrat","Hispanic or Latino","Man","35-44","BA","Control Venezuela",0,-3,5,1,0,1
+"R_5CEpAkCXPZcMLVN","Republican","Republican","White","Man","18-24","BA","Treat Venezuela",1,-1,3,0.5,1,0
+"R_3fjw98iLN0kXOau","Republican","Republican","White","Woman","25-34","Some college/Associate","Control Venezuela",1,-4,3,0.5,0,0
+"R_38GP4K2ftXoXsKf","Republican","Republican","White","Woman","35-44","HS or less","Control Venezuela",1,2,4,0.75,1,0
+"R_5vhLBYO8RD5WDi5","Republican","Republican","White","Woman","35-44","Some college/Associate","Treat Venezuela",0,1,3,0.5,0,1
+"R_39wVOSLQXFX7Wvf","Democrat","Democrat","Black or African American","Man","25-34","HS or less","Treat Venezuela",1,6,3,0.5,1,0
+"R_30woMfrq7AMWknU","Republican","Republican","White","Woman","25-34","HS or less","Control Venezuela",0,0,2,0.25,0,1
+"R_7nN45zcJKQH5qVa","Republican","Republican","White","Man","55-64","BA","Treat Venezuela",0,0,1,0,0,1
+"R_6D7gxcd04oaTo9r","Republican","Republican","Black or African American","Man","25-34","BA","Control Venezuela",0,-2,5,1,1,0
+"R_5lDBQa7UlrVn5aN","Republican","Republican","Hispanic or Latino","Man","55-64","Some college/Associate","Treat Venezuela",1,0,4,0.75,0,0
+"R_1dyiAVFUJx7NyRb","Republican","Republican","White","Man","65+","HS or less","Control Venezuela",1,0,5,1,0,1
+"R_3ZJlkjbQe4AtEit","Democrat","Democrat","White","Woman","35-44","HS or less","Control Venezuela",1,4,1,0,1,0
+"R_7qfD1JhnWnTgvvx","Democrat","Democrat","White","Woman","25-34","HS or less","Control Venezuela",1,0,1,0,1,0
+"R_7d3Mjl7st380U8N","Republican","Republican","White","Woman","45-54","Some college/Associate","Treat Venezuela",1,2,3,0.5,0,1
+"R_1isWNQ5m6BRnVS1","Democrat","Democrat","White","Woman","18-24","HS or less","Control Venezuela",0,-2,1,0,1,0
+"R_1fcLjDujZGOzY8y","Republican","Republican","White","Woman","65+","HS or less","Treat Venezuela",1,3,3,0.5,0,0
+"R_6C8hCTGmqMurumt","Democrat","Democrat","Hispanic or Latino","Man","25-34","HS or less","Control Venezuela",1,6,3,0.5,1,0
+"R_1MhuaG5mh7jKCYp","Democrat","Democrat","White","Woman","55-64","Some college/Associate","Treat Venezuela",0,0,2,0.25,1,0
+"R_1u4j5OylEWtRLa1","Democrat","Democrat","White","Woman","65+","HS or less","Treat Venezuela",1,4,1,0,0,1
+"R_7z6BHUmMPsRT7i0","Democrat","Democrat","Hispanic or Latino","Woman","45-54","Some college/Associate","Treat Venezuela",1,6,1,0,0,1
+"R_5ePkZMdrDkD1BXx","Democrat","Democrat","White","Man","65+","HS or less","Control Venezuela",1,1,3,0.5,1,1
+"R_5jTEiUKMhCCOXOO","Republican","Republican","White","Woman","65+","HS or less","Treat Venezuela",1,1,4,0.75,0,1
+"R_5FsMfP7JVTc5gD5","Republican","Republican","White","Woman","45-54","HS or less","Control Venezuela",0,0,4,0.75,0,0
+"R_7G5PRJ4R0ct2brr","Republican","Republican","Hispanic or Latino","Man","18-24","Some college/Associate","Control Venezuela",0,1,4,0.75,0,0
+"R_5HjVqLEgTvjVBKv","Democrat","Democrat","White","Woman","18-24","Some college/Associate","Treat Venezuela",0,-1,1,0,1,0
+"R_5fTpyEbcjVVTnrP","Democrat","Democrat","Asian","Woman","25-34","BA+","Treat Venezuela",1,0,1,0,1,0
+"R_1jBz8VIbE7BZYe5","Republican","Republican","White","Woman","35-44","HS or less","Treat Venezuela",0,-5,5,1,0,0
+"R_6BbV1ABSrSDdrBD","Republican","Republican","Black or African American","Woman","18-24","BA+","Control Venezuela",1,4,5,1,0,1
+"R_10pZW2OQJNu74Fv","Republican","Republican","Hispanic or Latino","Man","55-64","HS or less","Control Venezuela",1,-1,2,0.25,1,1
+"R_1XbPrOlkQxhV0YJ","Republican","Republican","Hispanic or Latino","Man","55-64","Some college/Associate","Control Venezuela",0,0,5,1,0,1
+"R_7ehriKGwszBUJDj","Republican","Republican","Hispanic or Latino","Woman","35-44","Some college/Associate","Treat Venezuela",0,-4,2,0.25,0,0
+"R_1cpayE9pbQS0Upx","Democrat","Democrat","White","Woman","45-54","HS or less","Treat Venezuela",0,0,3,0.5,0,1
+"R_5JPZOAmjETzgvi7","Republican","Republican","White","Woman","18-24","Some college/Associate","Treat Venezuela",1,1,3,0.5,0,1
+"R_3PhQ7dYJwlICcLS","Republican","Republican","White","Woman","25-34","HS or less","Treat Venezuela",1,3,3,0.5,0,1
+"R_3fK9ArrZwbP99UV","Democrat","Democrat","Hispanic or Latino","Woman","35-44","Some college/Associate","Control Venezuela",1,1,2,0.25,1,1
+"R_6y4lSvYMElgg7l4","Democrat","Democrat","Hispanic or Latino","Man","35-44","Some college/Associate","Control Venezuela",0,-2,2,0.25,1,0
+"R_7Nw4S6JlrwRewHl","Democrat","Democrat","Black or African American","Woman","25-34","BA","Control Venezuela",0,0,4,0.75,0,1
+"R_67m0mzKjTX1GB77","Democrat","Democrat","Hispanic or Latino","Man","55-64","HS or less","Control Venezuela",1,0,3,0.5,1,0
+"R_6iCvvlAnS5KkTFD","Republican","Republican","White","Man","45-54","BA","Treat Venezuela",0,-1,4,0.75,0,1
+"R_6olEBT3dVscyHRv","Democrat","Democrat","Black or African American","Man","55-64","HS or less","Control Venezuela",0,0,3,0.5,0,1
+"R_7MxInB7qM5RgMvo","Republican","Republican","White","Woman","35-44","HS or less","Treat Venezuela",1,2,5,1,0,1
+"R_3n2BLbT79BSNNPy","Democrat","Democrat","Hispanic or Latino","Man","35-44","Some college/Associate","Treat Venezuela",1,4,1,0,1,0
+"R_38GM3Uzfm2DyLrk","Republican","Republican","White","Woman","45-54","HS or less","Control Venezuela",1,6,5,1,0,1
+"R_1FpbagM3NGgynAd","Democrat","Democrat","White","Woman","65+","HS or less","Control Venezuela",1,0,1,0,1,0
+"R_1N9WOdbKJXXbUQ3","Republican","Republican","Hispanic or Latino","Man","25-34","BA","Treat Venezuela",1,1,2,0.25,1,1
+"R_3q86dcMAGAriVFJ","Democrat","Democrat","Hispanic or Latino","Man","18-24","HS or less","Control Venezuela",1,0,1,0,1,0
+"R_1zUbIWlhjHSEfwi","Republican","Republican","White","Man","65+","Some college/Associate","Treat Venezuela",1,6,3,0.5,0,1
+"R_6BR9VXp8GrXjOCR","Republican","Republican","White","Man","65+","BA","Treat Venezuela",1,2,3,0.5,0,1
+"R_76hju6UC07FeTf6","Democrat","Democrat","Hispanic or Latino","Woman","35-44","BA+","Control Venezuela",1,1,1,0,1,0
+"R_1PtABcYLxTErRY9","Republican","Republican","White","Man","35-44","Some college/Associate","Control Venezuela",1,6,1,0,0,1
+"R_1DpOx4nIEzujM0Z","Republican","Republican","White","Man","65+","BA","Treat Venezuela",1,2,3,0.5,0,0
+"R_3ix3SfKrnCJDxkm","Republican","Republican","White","Man","35-44","HS or less","Control Venezuela",0,-1,3,0.5,0,1
+"R_5fvr6aAPalbtYty","Republican","Republican","White","Woman","25-34","HS or less","Treat Venezuela",0,-1,3,0.5,0,1
+"R_3fNSsoa4yWxphC6","Democrat","Democrat","Other","Man","45-54","Some college/Associate","Treat Venezuela",1,0,5,1,0,1
+"R_7BhdeyRlwOA5tIu","Democrat","Democrat","Hispanic or Latino","Woman","55-64","BA","Control Venezuela",1,5,1,0,0,0
+"R_3DGbVX4DUtNIVR6","Democrat","Democrat","Hispanic or Latino","Woman","55-64","HS or less","Treat Venezuela",0,0,2,0.25,1,0
+"R_7YJN7a7T9rbKOmV","Democrat","Democrat","White","Woman","18-24","HS or less","Treat Venezuela",0,1,4,0.75,1,0
+"R_3k1Fj2sujee88Nu","Republican","Republican","White","Man","45-54","Some college/Associate","Control Venezuela",1,2,4,0.75,0,1
+"R_1dsM8jV7hRNkTwR","Republican","Republican","Hispanic or Latino","Man","35-44","BA","Control Venezuela",0,0,3,0.5,0,1
+"R_7HNZqtxAFJPnzJ7","Republican","Republican","White","Man","55-64","BA","Control Venezuela",0,0,4,0.75,1,0
+"R_3QV3P6DaEF7TTS9","Independent","Democrat","White","Man","55-64","BA","Control Venezuela",1,0,2,0.25,0,0
+"R_7ro0pSnTHiEojE0","Republican","Republican","White","Woman","65+","HS or less","Treat Venezuela",1,5,2,0.25,0,1
+"R_3FJnstl9lV4dyx8","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,3,3,0.5,0,1
+"R_33VKId8LuxWq7UR","Republican","Republican","White","Woman","25-34","BA","Control Venezuela",0,-1,3,0.5,0,0
+"R_7JFOzdVr1UTfCXW","Republican","Republican","Black or African American","Man","25-34","Some college/Associate","Treat Venezuela",1,3,5,1,0,1
+"R_6V4u7AOzdIVYrV5","Democrat","Democrat","White","Man","55-64","HS or less","Control Venezuela",0,0,1,0,1,0
+"R_1dyNj8t3Z4UUhX3","Republican","Republican","White","Man","45-54","HS or less","Treat Venezuela",1,-1,2,0.25,0,0
+"R_3JxCGkCu7hjo453","Democrat","Democrat","Hispanic or Latino","Man","45-54","HS or less","Control Venezuela",0,-4,2,0.25,1,0
+"R_5HjxfMUsKlivv1z","Democrat","Democrat","Hispanic or Latino","Woman","18-24","BA","Control Venezuela",1,1,1,0,1,0
+"R_765bh23U154sGAN","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,0,2,0.25,1,0
+"R_6IuJpJ1uGdpjOgh","Democrat","Democrat","White","Woman","55-64","HS or less","Treat Venezuela",1,0,2,0.25,1,0
+"R_5gGU4OpHk5HWefy","Democrat","Democrat","White","Woman","35-44","BA+","Control Venezuela",0,-1,1,0,1,0
+"R_32qNDM8Nlcd11ex","Republican","Republican","White","Woman","35-44","Some college/Associate","Treat Venezuela",1,1,4,0.75,0,1
+"R_3ZcLddXkqpHoCYx","Republican","Republican","White","Man","45-54","HS or less","Control Venezuela",1,0,4,0.75,0,1
+"R_6prQLtbccSziu0G","Democrat","Democrat","Black or African American","Woman","25-34","HS or less","Treat Venezuela",0,-2,2,0.25,0,0
+"R_57VDsmaQsTKbORa","Democrat","Democrat","White","Woman","25-34","BA+","Control Venezuela",1,0,2,0.25,1,0
+"R_54E8itOErZGO25z","Republican","Republican","Black or African American","Woman","35-44","BA+","Treat Venezuela",0,-4,5,1,0,1
+"R_5TyCyfgNesF1xj9","Republican","Republican","White","Woman","25-34","HS or less","Treat Venezuela",0,0,3,0.5,1,0
+"R_1svpRnEeXUjQpiU","Democrat","Democrat","White","Woman","25-34","Some college/Associate","Treat Venezuela",1,1,2,0.25,1,0
+"R_5y8VuGA7Yc19P9Y","Republican","Republican","Hispanic or Latino","Man","35-44","HS or less","Control Venezuela",1,0,3,0.5,0,1
+"R_6meFp0kMyo5sSGi","Republican","Republican","White","Woman","45-54","Some college/Associate","Control Venezuela",0,0,3,0.5,0,1
+"R_1OPjeX03mQwo6Pu","Republican","Republican","White","Woman","65+","HS or less","Control Venezuela",0,0,5,1,0,1
+"R_52X0169pK9RhtEW","Republican","Republican","White","Man","35-44","HS or less","Treat Venezuela",1,0,3,0.5,0,1
+"R_3isWXsd4kuhFL5c","Republican","Republican","Black or African American","Man","18-24","HS or less","Control Venezuela",0,-4,5,1,0,1
+"R_1CeaWyWLcq5ZJpD","Democrat","Democrat","Black or African American","Woman","65+","HS or less","Treat Venezuela",0,-6,5,1,0,1
+"R_3usboSgQB6ySEXr","Democrat","Democrat","Black or African American","Man","25-34","HS or less","Treat Venezuela",0,-1,1,0,1,0
+"R_6kQgVRHwnhv1tzr","Republican","Republican","Hispanic or Latino","Woman","45-54","HS or less","Treat Venezuela",1,1,4,0.75,0,1
+"R_3gwgcdmkfXAGC6R","Republican","Republican","White","Man","55-64","Some college/Associate","Control Venezuela",0,-1,4,0.75,0,1
+"R_3n1TEAj6BMUj924","Republican","Republican","Black or African American","Woman","25-34","Some college/Associate","Control Venezuela",1,2,4,0.75,1,0
+"R_3MWEdnnPHHwl29z","Republican","Republican","White","Woman","35-44","HS or less","Treat Venezuela",0,0,3,0.5,0,0
+"R_17pytR6VvPq2rvP","Democrat","Democrat","Hispanic or Latino","Woman","55-64","HS or less","Control Venezuela",1,0,1,0,1,0
+"R_1Uh0rYwpC4RYBNL","Republican","Republican","White","Man","65+","Some college/Associate","Control Venezuela",1,0,4,0.75,1,0
+"R_7dK0P7QuilvQRzB","Republican","Republican","White","Man","45-54","HS or less","Treat Venezuela",1,2,4,0.75,0,1
+"R_7ffOAaeBnPSEh7g","Republican","Republican","Hispanic or Latino","Man","18-24","HS or less","Control Venezuela",0,-1,3,0.5,1,1
+"R_7ZuK6TTNioTwms1","Republican","Republican","White","Woman","35-44","HS or less","Treat Venezuela",0,-1,3,0.5,0,1
+"R_7fHkMUvJAndjjBd","Republican","Republican","White","Man","45-54","HS or less","Treat Venezuela",0,0,5,1,0,1
+"R_7i86IzFNIofzutE","Democrat","Democrat","White","Something else (please specify)","18-24","HS or less","Control Venezuela",1,0,1,0,1,0
+"R_6nGkIxqWdjg5UpC","Republican","Republican","White","Woman","65+","Some college/Associate","Treat Venezuela",1,3,4,0.75,0,1
+"R_7lxGgTrfY7iLVPl","Democrat","Democrat","Hispanic or Latino","Man","45-54","HS or less","Control Venezuela",1,0,3,0.5,0,1
+"R_5ihR0QpVqNpd6H7","Republican","Republican","White","Woman","65+","Some college/Associate","Control Venezuela",1,2,2,0.25,0,1
+"R_3Iaz7e9a652TEzL","Republican","Republican","White","Woman","18-24","HS or less","Control Venezuela",0,-1,4,0.75,0,1
+"R_5CCAtOTOr7ZJzLP","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",0,-2,3,0.5,0,1
+"R_1aUIxpkOgnjPkDx","Republican","Republican","White","Woman","65+","HS or less","Treat Venezuela",1,2,3,0.5,0,1
+"R_6w1wWyDdlwKMg41","Democrat","Democrat","Black or African American","Man","25-34","HS or less","Control Venezuela",0,1,5,1,1,0
+"R_6SBmHDg8bev2bM7","Republican","Republican","White","Man","35-44","BA","Control Venezuela",1,2,4,0.75,0,0
+"R_5rjg1ZUl64vn7mo","Republican","Republican","White","Man","65+","BA+","Treat Venezuela",0,-1,3,0.5,0,1
+"R_5BaqpZ38m4m93Yo","Republican","Republican","Hispanic or Latino","Woman","35-44","BA","Treat Venezuela",0,-2,4,0.75,0,0
+"R_3SBwVIhYq6QQhke","Republican","Republican","Hispanic or Latino","Woman","35-44","BA","Treat Venezuela",0,-3,3,0.5,0,0
+"R_50ZBnTOfqfAc22d","Democrat","Democrat","Hispanic or Latino","Man","65+","BA+","Control Venezuela",1,5,4,0.75,1,0
+"R_6UbtMI1Q0T1Hv0Z","Republican","Republican","White","Man","65+","Some college/Associate","Treat Venezuela",1,5,4,0.75,0,0
+"R_5QlFL149VsWVZrt","Independent","Democrat","White","Woman","65+","HS or less","Control Venezuela",1,1,2,0.25,1,0
+"R_5W6NSVlUPT3qQHn","Independent","Democrat","Black or African American","Woman","25-34","Some college/Associate","Control Venezuela",1,4,1,0,1,0
+"R_3PiPAK9GsfQXJff","Democrat","Democrat","Hispanic or Latino","Woman","35-44","Some college/Associate","Treat Venezuela",1,1,2,0.25,1,0
+"R_6uEgUlr6W9bWTpe","Republican","Republican","White","Man","55-64","Some college/Associate","Control Venezuela",0,-4,5,1,0,1
+"R_6oGhHAcfwPyp7hy","Republican","Republican","White","Woman","25-34","BA","Treat Venezuela",1,0,5,1,0,1
+"R_7DkfzPbr0CeHpYc","Democrat","Democrat","Hispanic or Latino","Woman","45-54","BA+","Control Venezuela",1,4,4,0.75,0,0
+"R_5qBIG30NOrDdzij","Democrat","Democrat","Black or African American","Woman","25-34","BA+","Treat Venezuela",0,-1,5,1,1,0
+"R_5pa1IJOjzqi6EIN","Democrat","Democrat","White","Woman","35-44","HS or less","Control Venezuela",1,6,1,0,1,0
+"R_1ZExVV4hc6Tl0QE","Republican","Republican","Hispanic or Latino","Woman","45-54","HS or less","Treat Venezuela",1,0,3,0.5,1,0
+"R_1BA8yv2JLQcluuv","Democrat","Democrat","Black or African American","Woman","45-54","BA+","Control Venezuela",1,1,1,0,1,0
+"R_7NJOhi4nWJRI8y7","Democrat","Democrat","Hispanic or Latino","Woman","45-54","HS or less","Control Venezuela",0,-1,3,0.5,1,0
+"R_5xFcXe1hiaUDr71","Democrat","Democrat","White","Man","45-54","HS or less","Treat Venezuela",1,0,2,0.25,1,0
+"R_17LRIBhFdsfI4ff","Republican","Republican","White","Woman","55-64","Some college/Associate","Treat Venezuela",0,-4,4,0.75,0,0
+"R_7YabGD52RAWbkQ5","Democrat","Democrat","Hispanic or Latino","Woman","35-44","HS or less","Treat Venezuela",1,6,3,0.5,1,0
+"R_5XbrzlTJmjaKOL4","Republican","Republican","White","Man","45-54","Some college/Associate","Control Venezuela",0,-2,2,0.25,0,0
+"R_6QKgJkycILs831I","Democrat","Democrat","White","Woman","65+","HS or less","Control Venezuela",1,0,3,0.5,0,1
+"R_7EnGOgkCiKm93cF","Republican","Republican","White","Man","65+","Some college/Associate","Treat Venezuela",1,3,4,0.75,0,1
+"R_3c1zJiejykS2aeR","Republican","Republican","Hispanic or Latino","Man","35-44","Some college/Associate","Treat Venezuela",0,0,2,0.25,1,0
+"R_6ack94rpPegUDtL","Democrat","Democrat","White","Man","25-34","HS or less","Control Venezuela",1,0,1,0,1,0
+"R_3RYXVG9apOd47fz","Democrat","Democrat","White","Man","65+","Some college/Associate","Control Venezuela",1,0,5,1,0,0
+"R_7TI5ARDpvNE4tjK","Democrat","Democrat","Asian","Woman","18-24","HS or less","Treat Venezuela",1,-1,3,0.5,1,1
+"R_7my6ji0rBegkcJr","Democrat","Democrat","Hispanic or Latino","Woman","25-34","HS or less","Control Venezuela",1,1,1,0,1,0
+"R_7PegfTIQ1ubhqdH","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",0,-1,1,0,0,0
+"R_7fHoMriE95k5RND","Republican","Republican","Black or African American","Woman","35-44","Some college/Associate","Control Venezuela",1,4,3,0.5,0,0
+"R_5MSDAEMlV09txM5","Democrat","Democrat","Black or African American","Man","18-24","Some college/Associate","Treat Venezuela",1,5,4,0.75,1,1
+"R_5kLlT5KsWMwrVXn","Democrat","Democrat","White","Man","45-54","Some college/Associate","Control Venezuela",0,-2,1,0,0,1
+"R_5lsq6a3kTbFcyel","Democrat","Democrat","White","Woman","55-64","Some college/Associate","Treat Venezuela",0,-1,3,0.5,1,0
+"R_6OluGZmHidKV9x1","Democrat","Democrat","Black or African American","Man","45-54","HS or less","Control Venezuela",0,0,4,0.75,1,1
+"R_6Xops5FaQbGBZCg","Republican","Republican","Hispanic or Latino","Woman","18-24","BA","Treat Venezuela",0,-2,4,0.75,0,1
+"R_5PufKvXDIyEj7Hu","Democrat","Democrat","White","Man","35-44","Some college/Associate","Control Venezuela",1,0,5,1,1,0
+"R_5LCVATyJJCgmj85","Democrat","Democrat","White","Woman","55-64","HS or less","Treat Venezuela",1,1,3,0.5,0,0
+"R_3YRkBQ5dzCZ5d4Z","Democrat","Democrat","Black or African American","Man","25-34","HS or less","Treat Venezuela",1,0,3,0.5,0,0
+"R_7IfMyRQzBFw24BK","Democrat","Democrat","White","Woman","25-34","Some college/Associate","Control Venezuela",1,1,2,0.25,1,0
+"R_6LbkydrorlSwz29","Democrat","Democrat","Black or African American","Woman","65+","BA","Control Venezuela",0,0,2,0.25,1,0
+"R_6Ok4KIkpb8iBS6U","Democrat","Democrat","Black or African American","Woman","25-34","HS or less","Treat Venezuela",0,0,5,1,1,1
+"R_7JREyhFG6JHogvx","Republican","Republican","White","Woman","45-54","HS or less","Control Venezuela",1,0,2,0.25,0,1
+"R_3F8U72oJHhIKauO","Democrat","Democrat","Black or African American","Woman","55-64","HS or less","Control Venezuela",0,0,3,0.5,1,0
+"R_5PicYQO67xBvE37","Democrat","Democrat","Hispanic or Latino","Woman","25-34","BA+","Control Venezuela",0,-1,3,0.5,0,0
+"R_7cvZJQYvDOW4BSg","Democrat","Democrat","Hispanic or Latino","Woman","45-54","Some college/Associate","Treat Venezuela",1,2,1,0,1,1
+"R_7b4enX4VIKYHxwB","Democrat","Democrat","Black or African American","Man","55-64","HS or less","Treat Venezuela",1,6,5,1,0,1
+"R_51aOVnZY1LTqpXT","Republican","Republican","Black or African American","Man","25-34","HS or less","Treat Venezuela",0,1,5,1,0,1
+"R_5pFWIhkrUhHEcLL","Democrat","Democrat","White","Woman","65+","BA","Treat Venezuela",0,0,3,0.5,0,0
+"R_7PSMivLvefq5Jqb","Democrat","Democrat","White","Man","25-34","HS or less","Treat Venezuela",1,3,4,0.75,1,0
+"R_5wc52vBiDGjYy1C","Republican","Republican","White","Man","45-54","HS or less","Control Venezuela",0,0,5,1,0,1
+"R_6mdOIyS1h7zstIK","Democrat","Democrat","Black or African American","Woman","35-44","BA","Control Venezuela",1,0,4,0.75,0,0
+"R_6PTuz6rN16zURKX","Democrat","Democrat","Asian","Woman","35-44","BA","Control Venezuela",0,0,5,1,1,0
+"R_306MtKReaZlnl9s","Democrat","Democrat","Black or African American","Woman","18-24","Some college/Associate","Treat Venezuela",1,1,4,0.75,1,0
+"R_5ueCciDdZ6dgiNr","Republican","Republican","White","Woman","65+","HS or less","Treat Venezuela",1,3,5,1,0,1
+"R_7DhH3NtDlKiT1tg","Republican","Republican","White","Man","45-54","Some college/Associate","Treat Venezuela",1,2,3,0.5,1,1
+"R_3COzSMXjA6uAzE8","Republican","Republican","White","Woman","35-44","HS or less","Control Venezuela",0,0,3,0.5,0,1
+"R_3DGcbNunVABFzUJ","Democrat","Democrat","White","Woman","35-44","HS or less","Control Venezuela",0,-3,2,0.25,1,1
+"R_7WHnft9HvlVDqht","Republican","Republican","White","Woman","45-54","Some college/Associate","Control Venezuela",1,0,5,1,0,1
+"R_5j9aPOr2kEiWH2p","Republican","Republican","White","Man","55-64","BA","Treat Venezuela",0,0,3,0.5,0,0
+"R_1eDHns3nLfVQRSx","Democrat","Democrat","Hispanic or Latino","Man","25-34","HS or less","Treat Venezuela",1,4,1,0,1,0
+"R_3WYCQZ5TkMIdViw","Republican","Republican","White","Man","55-64","Some college/Associate","Treat Venezuela",0,-1,2,0.25,0,1
+"R_1K8svHcNu5sd9ix","Republican","Republican","White","Man","35-44","HS or less","Control Venezuela",1,0,5,1,1,0
+"R_131Lo3J4WOEO16k","Republican","Republican","Black or African American","Woman","25-34","HS or less","Treat Venezuela",1,2,3,0.5,1,1
+"R_3qUiwR1pYLNaIrp","Democrat","Democrat","Hispanic or Latino","Man","65+","Some college/Associate","Control Venezuela",1,0,1,0,0,0
+"R_5LMbfRijufpHJPs","Democrat","Democrat","Hispanic or Latino","Woman","35-44","Some college/Associate","Control Venezuela",0,1,3,0.5,0,1
+"R_1scuCVWG40WcFI5","Democrat","Democrat","White","Man","25-34","Some college/Associate","Control Venezuela",1,2,2,0.25,1,0
+"R_6Pe6pPHGHGPrYQG","Democrat","Democrat","Black or African American","Woman","35-44","HS or less","Treat Venezuela",1,1,3,0.5,1,1
+"R_5CrcRTxt83q3mT7","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",1,-3,4,0.75,0,1
+"R_3HntZiDwPrF9SJI","Democrat","Democrat","White","Man","35-44","HS or less","Control Venezuela",1,4,4,0.75,0,0
+"R_5JxQeSSluvTnymV","Democrat","Democrat","Black or African American","Man","25-34","HS or less","Control Venezuela",1,3,3,0.5,0,1
+"R_3bZCxarF1vm0XH5","Democrat","Democrat","Hispanic or Latino","Woman","35-44","BA+","Treat Venezuela",0,-1,2,0.25,1,0
+"R_5ZIUClrsDqi5oYX","Democrat","Democrat","Black or African American","Woman","35-44","HS or less","Treat Venezuela",1,2,4,0.75,1,1
+"R_1qkySc2dSBtR2R3","Democrat","Democrat","White","Woman","55-64","BA","Control Venezuela",1,2,1,0,1,0
+"R_6jpR9vsdU2d9tI9","Republican","Republican","White","Man","65+","HS or less","Control Venezuela",0,-5,3,0.5,0,1
+"R_7wWf2RK1J00peGR","Democrat","Democrat","White","Man","65+","BA+","Control Venezuela",0,0,1,0,1,0
+"R_5imSYxEovdo7r5l","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",0,-1,2,0.25,1,1
+"R_3w2oUelsEFyt85z","Republican","Republican","White","Woman","35-44","HS or less","Control Venezuela",1,1,4,0.75,0,1
+"R_6ezQLg9ncSOIe4s","Republican","Republican","White","Man","55-64","HS or less","Control Venezuela",0,-5,3,0.5,1,0
+"R_1rAoERs3G4hPYjW","Republican","Republican","White","Woman","65+","HS or less","Treat Venezuela",0,0,2,0.25,0,0
+"R_6K0Yh6xZp5LcQp3","Republican","Republican","Black or African American","Man","35-44","HS or less","Treat Venezuela",0,0,3,0.5,0,1
+"R_6dXQo4zCcM0kRM0","Republican","Republican","Hispanic or Latino","Woman","25-34","BA","Treat Venezuela",1,2,3,0.5,0,0
+"R_7rGSHNiKcfJTvpi","Democrat","Democrat","Black or African American","Man","35-44","HS or less","Treat Venezuela",1,6,3,0.5,1,0
+"R_568aC9nQrYyU1Nf","Democrat","Democrat","Black or African American","Woman","25-34","Some college/Associate","Control Venezuela",0,2,3,0.5,1,0
+"R_3iCIxAjGEcI6jxw","Republican","Republican","White","Man","25-34","Some college/Associate","Control Venezuela",0,-2,2,0.25,1,1
+"R_7tneMm939mxeWZI","Republican","Republican","Black or African American","Woman","25-34","HS or less","Control Venezuela",1,4,1,0,0,1
+"R_5nCAzD0p1GtEy2A","Republican","Republican","White","Man","45-54","HS or less","Treat Venezuela",1,3,5,1,0,1
+"R_5ee425hZTn3ZtfT","Democrat","Democrat","Black or African American","Man","55-64","BA","Treat Venezuela",1,2,2,0.25,0,0
+"R_7JlrQRrNSqKhNID","Democrat","Democrat","Hispanic or Latino","Man","25-34","Some college/Associate","Control Venezuela",1,2,3,0.5,1,0
+"R_3d4cNfn2g0vwgP7","Republican","Republican","White","Man","45-54","HS or less","Treat Venezuela",1,1,4,0.75,0,1
+"R_5lMFGLF5MwGevZc","Republican","Republican","White","Man","25-34","BA","Control Venezuela",1,2,4,0.75,0,1
+"R_3tnRSq6q6y0xUWb","Democrat","Democrat","White","Man","65+","HS or less","Control Venezuela",0,0,5,1,0,0
+"R_6rXOPZgNKAPATlf","Democrat","Democrat","Hispanic or Latino","Man","45-54","Some college/Associate","Treat Venezuela",1,3,3,0.5,0,1
+"R_5PLi4iXHDDnv0ZK","Democrat","Democrat","Hispanic or Latino","Man","18-24","Some college/Associate","Treat Venezuela",1,2,1,0,1,0
+"R_1iDoerLNvAhkLBb","Republican","Republican","White","Man","35-44","HS or less","Treat Venezuela",0,-2,2,0.25,0,1
+"R_7c1NUbc640WYIix","Republican","Republican","White","Woman","45-54","HS or less","Control Venezuela",1,0,5,1,1,0
+"R_6nINA0C0rMTJ5Id","Democrat","Democrat","White","Man","55-64","Some college/Associate","Control Venezuela",1,0,1,0,1,1
+"R_5vdYMLTkEI92Z9T","Republican","Republican","White","Man","35-44","BA","Treat Venezuela",0,0,5,1,0,1
+"R_1JOyq2L21TzY8W9","Republican","Republican","White","Man","55-64","Some college/Associate","Control Venezuela",1,0,2,0.25,1,0
+"R_7BtOETJN3CTaAmd","Democrat","Democrat","White","Man","35-44","HS or less","Control Venezuela",0,0,2,0.25,1,0
+"R_6Orv0Uny4CUAWVX","Democrat","Democrat","White","Man","25-34","HS or less","Treat Venezuela",0,0,5,1,1,1
+"R_1JyILsfkBRPFWpB","Democrat","Democrat","White","Something else (please specify)","45-54","BA","Control Venezuela",0,2,5,1,1,0
+"R_3CVz7pLbyiB9qpP","Republican","Republican","White","Man","55-64","Some college/Associate","Treat Venezuela",1,2,2,0.25,0,0
+"R_65EEcQD4W5hjMPg","Republican","Republican","White","Woman","25-34","BA","Control Venezuela",0,-1,5,1,1,0
+"R_7qfgxx6BbvLyZAi","Democrat","Democrat","Hispanic or Latino","Man","35-44","BA+","Treat Venezuela",0,0,2,0.25,1,1
+"R_3sudQagm2rppttV","Democrat","Democrat","Other","Woman","45-54","BA+","Control Venezuela",1,0,3,0.5,0,1
+"R_72XNqjUsO5Kyddt","Democrat","Democrat","White","Woman","55-64","BA+","Treat Venezuela",0,0,4,0.75,0,1
+"R_6iqKZ4N95lZ1iTf","Democrat","Democrat","Black or African American","Woman","45-54","Some college/Associate","Control Venezuela",0,-3,5,1,0,1
+"R_6pFqiZu7ib9lGd3","Democrat","Democrat","Black or African American","Woman","18-24","Some college/Associate","Treat Venezuela",1,1,1,0,1,0
+"R_3gDo0bWIt3d8lAl","Democrat","Democrat","Black or African American","Man","25-34","Some college/Associate","Control Venezuela",1,1,3,0.5,1,0
+"R_1i9wkxThTZSw0em","Democrat","Democrat","Black or African American","Woman","45-54","Some college/Associate","Treat Venezuela",1,3,1,0,1,0
+"R_54FB4FSVWBBwi2t","Democrat","Democrat","Asian","Man","45-54","BA","Treat Venezuela",1,4,3,0.5,1,1
+"R_78RKwMT7LP4l6pl","Democrat","Democrat","Black or African American","Woman","25-34","HS or less","Control Venezuela",1,-1,3,0.5,0,0
+"R_6MtCYDUsoDu9s9A","Republican","Republican","Asian","Man","55-64","BA+","Treat Venezuela",1,0,4,0.75,0,0
+"R_3tcJpY7xZ1qcOg9","Democrat","Democrat","Black or African American","Woman","25-34","HS or less","Control Venezuela",0,0,4,0.75,1,0
+"R_7vvbQPFBMl2wVzP","Democrat","Democrat","Hispanic or Latino","Woman","45-54","HS or less","Treat Venezuela",1,2,4,0.75,1,0
+"R_6HvlnAofleCG1Yw","Democrat","Democrat","White","Woman","35-44","BA+","Treat Venezuela",1,2,2,0.25,1,0
+"R_1qUPWNDt6qIKGI1","Democrat","Democrat","Hispanic or Latino","Woman","65+","Some college/Associate","Treat Venezuela",1,4,4,0.75,0,0
+"R_7ih6wMrOqMpux3P","Democrat","Democrat","Black or African American","Woman","18-24","Some college/Associate","Control Venezuela",1,-1,1,0,1,0
+"R_3e8PcBvD2jvmFqK","Republican","Republican","White","Man","25-34","HS or less","Control Venezuela",0,-4,5,1,0,1
+"R_5q3ltIkYTELNXLB","Republican","Republican","White","Woman","35-44","HS or less","Treat Venezuela",0,0,3,0.5,1,0
+"R_3Suam9Ezgqxnf33","Republican","Republican","White","Man","35-44","BA","Control Venezuela",0,0,4,0.75,0,1
+"R_6pMArMBJbARbN3a","Democrat","Democrat","Black or African American","Man","65+","HS or less","Control Venezuela",1,3,3,0.5,1,0
+"R_3HZ8pPuvsPf94IP","Democrat","Democrat","White","Woman","45-54","Some college/Associate","Control Venezuela",1,0,1,0,1,0
+"R_6qOqxt56D81HKcf","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",1,2,2,0.25,0,1
+"R_7NyVHA5xnj9HVH3","Republican","Republican","White","Woman","45-54","HS or less","Control Venezuela",0,-6,5,1,1,1
+"R_6E6JtyCdrZTKTS1","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",1,3,3,0.5,0,0
+"R_7lrGrz1LpMWs7ry","Democrat","Democrat","Black or African American","Woman","35-44","HS or less","Treat Venezuela",1,6,3,0.5,0,1
+"R_3mk1RxxM6Ei9TEG","Democrat","Democrat","White","Woman","35-44","BA","Treat Venezuela",1,3,3,0.5,1,0
+"R_67PhrIIma9DUxud","Democrat","Democrat","White","Man","35-44","HS or less","Control Venezuela",1,0,1,0,1,0
+"R_1GpQmtVUZW9rSnm","Democrat","Democrat","White","Man","55-64","Some college/Associate","Control Venezuela",0,0,2,0.25,1,0
+"R_1rNrDP2dAwL1tHz","Republican","Republican","Other","Woman","55-64","Some college/Associate","Treat Venezuela",1,-2,4,0.75,1,0
+"R_3uH4Swfr9XD9aEN","Democrat","Democrat","Black or African American","Woman","18-24","HS or less","Treat Venezuela",1,-6,2,0.25,1,1
+"R_35uoXRqfaaqAqGp","Democrat","Democrat","White","Woman","18-24","BA","Treat Venezuela",1,1,2,0.25,0,0
+"R_5rMzA1aFjuSqkzb","Democrat","Democrat","White","Woman","25-34","HS or less","Control Venezuela",1,3,3,0.5,0,0
+"R_5xDXhueektyBLA0","Democrat","Democrat","Hispanic or Latino","Woman","55-64","Some college/Associate","Control Venezuela",0,0,2,0.25,0,1
+"R_1qDx9My3UjpShWx","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",0,0,5,1,0,1
+"R_16mHEGjZN8XTRsZ","Republican","Republican","White","Woman","55-64","HS or less","Control Venezuela",1,6,1,0,0,1
+"R_5nlbGZYvCbwRquf","Democrat","Democrat","White","Man","35-44","BA","Treat Venezuela",1,0,1,0,0,1
+"R_75SnMCAlJts2TIK","Republican","Republican","White","Man","55-64","HS or less","Control Venezuela",1,2,2,0.25,1,0
+"R_7TNSDg6FgjFsCBs","Republican","Republican","White","Man","55-64","HS or less","Treat Venezuela",1,-2,5,1,0,1
+"R_7lGrAePeHz1ZMSR","Republican","Republican","Black or African American","Man","35-44","HS or less","Control Venezuela",1,6,5,1,0,1
+"R_5rYDDZF7SUoIUJw","Democrat","Democrat","Black or African American","Woman","45-54","Some college/Associate","Treat Venezuela",1,1,4,0.75,1,0
+"R_3cer2Zhcbe23TzP","Republican","Republican","White","Man","25-34","HS or less","Control Venezuela",0,-2,2,0.25,0,1
+"R_34QZtUzs6Kz5TVv","Democrat","Democrat","Black or African American","Man","18-24","Some college/Associate","Treat Venezuela",0,0,3,0.5,1,0
+"R_3vOJ8OBKAdhP4M9","Democrat","Democrat","White","Woman","35-44","HS or less","Control Venezuela",1,6,3,0.5,0,0
+"R_7kUNJuFDZ8MmE8b","Republican","Republican","Asian","Man","35-44","HS or less","Control Venezuela",0,-1,4,0.75,0,1
+"R_1yqL8LBbrWp6aPI","Republican","Republican","White","Man","25-34","BA","Treat Venezuela",0,-1,4,0.75,1,0
+"R_1KvtuDo5FxAUrEB","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,0,3,0.5,0,0
+"R_3N9vx7JTpLU7pFn","Democrat","Democrat","White","Woman","45-54","BA+","Control Venezuela",0,0,1,0,1,0
+"R_3Hjz4Avp40YSnDb","Republican","Republican","Hispanic or Latino","Woman","45-54","Some college/Associate","Control Venezuela",1,0,3,0.5,1,0
+"R_7PRvnrDUNEPKQ5x","Democrat","Democrat","Black or African American","Woman","45-54","HS or less","Treat Venezuela",0,-1,2,0.25,1,0
+"R_1hFgIZMrGy7v1KN","Republican","Republican","White","Woman","65+","Some college/Associate","Treat Venezuela",1,0,4,0.75,0,1
+"R_7rYELKaMetA5aOB","Democrat","Democrat","Black or African American","Man","25-34","HS or less","Control Venezuela",0,-1,1,0,1,0
+"R_3SDCt5eUqrYwF0d","Democrat","Democrat","Black or African American","Woman","55-64","HS or less","Control Venezuela",1,0,3,0.5,0,0
+"R_1uEwfN0jnOStZI2","Democrat","Democrat","Black or African American","Woman","25-34","HS or less","Control Venezuela",1,3,1,0,1,0
+"R_7tqQLlnuggKwOAN","Democrat","Democrat","Asian","Woman","25-34","BA+","Treat Venezuela",1,1,4,0.75,1,0
+"R_5eNcypnrbSw67lf","Democrat","Democrat","White","Man","18-24","HS or less","Treat Venezuela",0,0,1,0,1,0
+"R_5vhLSRIsYtfj1MS","Independent","Democrat","Black or African American","Woman","45-54","Some college/Associate","Treat Venezuela",1,3,4,0.75,0,1
+"R_6pLU8JbqI86Pf1e","Democrat","Democrat","White","Man","55-64","HS or less","Control Venezuela",1,0,2,0.25,1,0
+"R_75NlQUabaLTvQ21","Republican","Republican","White","Man","45-54","HS or less","Treat Venezuela",0,0,3,0.5,0,1
+"R_5CdxpK2FhdcKJIF","Democrat","Democrat","White","Woman","35-44","Some college/Associate","Control Venezuela",1,0,1,0,1,0
+"R_1HbByEmKyHaJqU9","Democrat","Democrat","White","Man","18-24","HS or less","Treat Venezuela",1,1,3,0.5,0,0
+"R_1dZdx94CS3z8gxY","Republican","Republican","White","Woman","65+","HS or less","Control Venezuela",1,0,3,0.5,0,0
+"R_32PigoIzHXdCnAM","Republican","Republican","White","Woman","55-64","Some college/Associate","Control Venezuela",1,0,3,0.5,0,1
+"R_5mXxKAmQ31K8lsR","Democrat","Democrat","White","Woman","35-44","HS or less","Treat Venezuela",1,0,1,0,1,0
+"R_6rrlHggOMi295XF","Republican","Republican","Hispanic or Latino","Woman","65+","Some college/Associate","Control Venezuela",1,0,5,1,0,1
+"R_5asJPTjE9xPbkmw","Republican","Republican","Hispanic or Latino","Man","35-44","Some college/Associate","Treat Venezuela",1,2,1,0,0,0
+"R_5v0n8zYkYFgBwkU","Republican","Republican","White","Woman","65+","HS or less","Treat Venezuela",1,0,3,0.5,0,1
+"R_5mfaww84ysX0aPL","Republican","Republican","Black or African American","Man","25-34","BA","Control Venezuela",0,-2,2,0.25,1,0
+"R_7GCjffXFM5KAua6","Republican","Republican","White","Man","65+","HS or less","Control Venezuela",0,0,4,0.75,0,0
+"R_6PdEoH2ZSeqax6r","Democrat","Democrat","Black or African American","Woman","25-34","HS or less","Treat Venezuela",0,-4,4,0.75,1,1
+"R_5I0Lxirs7ouzJhT","Democrat","Democrat","White","Man","35-44","HS or less","Treat Venezuela",0,1,2,0.25,1,0
+"R_7JFUlkwXq63RM2H","Independent","Republican","White","Woman","65+","HS or less","Control Venezuela",0,-3,2,0.25,0,1
+"R_3yDEjvIGRUBzgwp","Independent","Republican","White","Man","35-44","BA","Control Venezuela",1,1,5,1,0,1
+"R_1zj3KdrWaZto7cy","Republican","Republican","White","Man","65+","HS or less","Treat Venezuela",1,1,4,0.75,0,1
+"R_5Y9XzRQqcjkvP9b","Democrat","Democrat","Hispanic or Latino","Man","25-34","Some college/Associate","Control Venezuela",1,6,1,0,1,0
+"R_3BnFD6Yc4hjYJHr","Republican","Republican","White","Man","55-64","HS or less","Treat Venezuela",1,0,3,0.5,0,0
+"R_7I9GxiB22MNOQ4J","Republican","Republican","Hispanic or Latino","Woman","35-44","HS or less","Control Venezuela",0,0,5,1,1,1
+"R_3p7wf9Vi9dUxnxv","Democrat","Democrat","White","Man","35-44","BA","Treat Venezuela",0,1,4,0.75,1,0
+"R_3HW02Bf1kbgFHBn","Democrat","Democrat","White","Man","35-44","BA","Control Venezuela",0,-1,5,1,1,0
+"R_1UUrtEMlbqJPZqp","Democrat","Democrat","White","Woman","45-54","HS or less","Control Venezuela",0,0,3,0.5,0,1
+"R_5IuhkEODBjqokA8","Republican","Republican","White","Woman","55-64","BA+","Treat Venezuela",0,-4,4,0.75,0,1
+"R_5PdiGo0RHC4kkbK","Republican","Republican","Hispanic or Latino","Woman","45-54","Some college/Associate","Control Venezuela",0,0,1,0,1,0
+"R_1EMbNNxBB7WQ08K","Democrat","Democrat","Black or African American","Man","65+","Some college/Associate","Treat Venezuela",1,5,5,1,1,1
+"R_5LGuGqq5bH5dYR3","Democrat","Democrat","Black or African American","Man","45-54","Some college/Associate","Treat Venezuela",1,0,3,0.5,1,0
+"R_7dKtV1TrEMNWraQ","Democrat","Democrat","Hispanic or Latino","Man","35-44","BA","Control Venezuela",0,-1,1,0,1,0
+"R_1V5UmTOzfhLDDS9","Republican","Republican","White","Man","45-54","Some college/Associate","Treat Venezuela",0,0,5,1,0,1
+"R_5843arSzI3ComPv","Democrat","Democrat","White","Woman","65+","HS or less","Treat Venezuela",0,-1,3,0.5,0,0
+"R_30Scj6cbZgwj3GN","Republican","Republican","White","Woman","65+","HS or less","Control Venezuela",1,4,1,0,0,1
+"R_5OZcxj7C9pPWJG9","Democrat","Democrat","White","Man","35-44","BA","Control Venezuela",0,0,4,0.75,1,0
+"R_3MsSjS3MZ9wsLuN","Republican","Republican","White","Woman","18-24","HS or less","Treat Venezuela",1,0,2,0.25,1,1
+"R_7QzHqqzYP5N1xQJ","Democrat","Democrat","Black or African American","Woman","18-24","BA","Control Venezuela",0,-1,2,0.25,0,0
+"R_7qxa07OIviFBS5w","Democrat","Democrat","White","Man","55-64","BA+","Treat Venezuela",1,0,1,0,1,0
+"R_3d4PNjlVYCXAniU","Republican","Republican","White","Woman","25-34","HS or less","Control Venezuela",1,3,3,0.5,0,1
+"R_3vhQ6phnWP6tuRH","Republican","Republican","White","Woman","45-54","HS or less","Control Venezuela",1,0,3,0.5,0,1
+"R_5MflCHjy5MAufgE","Democrat","Democrat","White","Woman","35-44","HS or less","Treat Venezuela",1,4,2,0.25,1,0
+"R_5FK8Mdeyojte2PV","Democrat","Democrat","White","Woman","65+","BA","Treat Venezuela",0,-3,1,0,1,0
+"R_5uOqELcybpJBBMv","Republican","Republican","White","Woman","45-54","Some college/Associate","Treat Venezuela",1,0,3,0.5,0,1
+"R_6GWSDsy0dx8dEQx","Republican","Republican","White","Man","35-44","BA+","Control Venezuela",1,1,4,0.75,0,0
+"R_7q7Rdp58d6G8Vd3","Republican","Republican","White","Woman","25-34","BA","Treat Venezuela",0,-1,2,0.25,1,0
+"R_3ewQ07dUsgY1kxF","Democrat","Democrat","Black or African American","Woman","35-44","HS or less","Control Venezuela",1,1,5,1,0,1
+"R_5IF4iN4lP9qMBlI","Democrat","Democrat","White","Woman","18-24","BA","Control Venezuela",1,0,1,0,1,0
+"R_3PmKvllpCnzPpHl","Democrat","Democrat","White","Man","35-44","HS or less","Treat Venezuela",0,-4,1,0,1,0
+"R_7PRYWReYO2xbGfe","Republican","Republican","White","Man","25-34","HS or less","Control Venezuela",0,0,5,1,0,0
+"R_3s5xt4zZTqlxHN2","Democrat","Democrat","Black or African American","Man","25-34","Some college/Associate","Treat Venezuela",0,-1,1,0,0,1
+"R_6NVDZIKEOtxkHg9","Republican","Republican","Other","Woman","35-44","HS or less","Control Venezuela",1,1,3,0.5,0,0
+"R_3Jr5dFnBQOrZwKE","Republican","Republican","White","Man","55-64","HS or less","Treat Venezuela",0,-1,3,0.5,0,0
+"R_5qfqY610JUj1Vbw","Republican","Republican","Other","Man","65+","BA","Treat Venezuela",1,4,2,0.25,0,0
+"R_3wQSzWpqJTLEnHf","Republican","Republican","White","Man","25-34","HS or less","Control Venezuela",1,0,5,1,0,1
+"R_77K9ODBFZQXLeIW","Democrat","Democrat","Hispanic or Latino","Man","25-34","Some college/Associate","Treat Venezuela",0,-3,3,0.5,1,0
+"R_1e9eoFSylfA3TWx","Republican","Republican","Hispanic or Latino","Man","55-64","Some college/Associate","Treat Venezuela",1,0,5,1,0,1
+"R_70iuDbdGzzOZ4IO","Republican","Republican","White","Woman","55-64","HS or less","Control Venezuela",0,0,3,0.5,1,0
+"R_5WowU2cEUzH1vQR","Democrat","Democrat","White","Woman","25-34","HS or less","Treat Venezuela",1,0,3,0.5,1,0
+"R_3YIyN8V9U92byRb","Republican","Republican","White","Man","65+","HS or less","Control Venezuela",1,6,5,1,0,1
+"R_3HpiNxOC2DqS52E","Democrat","Democrat","White","Woman","18-24","HS or less","Control Venezuela",0,0,4,0.75,1,0
+"R_51F9o4jCa68fNFx","Republican","Republican","White","Man","25-34","HS or less","Control Venezuela",0,-3,3,0.5,1,0
+"R_7Y5j6te4qKyr0Gs","Democrat","Democrat","White","Woman","65+","Some college/Associate","Control Venezuela",1,6,1,0,0,0
+"R_5ymvcC3R7iIiifK","Republican","Republican","Black or African American","Man","18-24","HS or less","Treat Venezuela",0,-2,2,0.25,1,0
+"R_3JxTW2kATxyzeUx","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",0,0,3,0.5,0,1
+"R_6dlYo1jIz9lz8AJ","Republican","Republican","White","Man","25-34","HS or less","Control Venezuela",0,0,3,0.5,0,1
+"R_6hH2DWzK1pkP1hR","Democrat","Democrat","Asian","Something else (please specify)","25-34","HS or less","Treat Venezuela",0,0,3,0.5,1,0
+"R_7C7RhplYKCe1RwA","Republican","Republican","White","Man","35-44","HS or less","Treat Venezuela",0,0,2,0.25,1,0
+"R_5P56rj8b29Oqn05","Democrat","Democrat","White","Man","25-34","Some college/Associate","Control Venezuela",1,2,2,0.25,0,0
+"R_76vEKJp1wBGJotj","Republican","Republican","White","Woman","65+","BA","Treat Venezuela",1,0,2,0.25,0,1
+"R_7nleYPOaBjvIHD3","Republican","Republican","White","Woman","25-34","BA","Control Venezuela",0,0,4,0.75,0,1
+"R_638drvT5csfUnsd","Democrat","Democrat","White","Woman","55-64","HS or less","Treat Venezuela",0,-1,3,0.5,0,1
+"R_1w6nW1cQytqj8V7","Republican","Republican","White","Man","45-54","HS or less","Control Venezuela",1,2,5,1,0,1
+"R_1FLgPf4b2PjrpMi","Democrat","Democrat","Hispanic or Latino","Man","18-24","BA","Control Venezuela",1,1,2,0.25,1,1
+"R_3HBoiXHEYAfqeyA","Democrat","Democrat","White","Man","35-44","BA","Control Venezuela",1,3,4,0.75,0,1
+"R_7ovFeWtR3DqiyKQ","Independent","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,0,3,0.5,0,1
+"R_5wvHoE4OSep8Hxa","Democrat","Democrat","White","Woman","65+","HS or less","Treat Venezuela",1,3,2,0.25,1,0
+"R_1D5pz9xcMN88a8o","Republican","Republican","White","Man","55-64","BA","Treat Venezuela",0,-1,2,0.25,1,1
+"R_5OpFQRpuGTyrPAL","Republican","Republican","White","Woman","35-44","BA","Control Venezuela",0,0,3,0.5,0,1
+"R_1Eys4P80octnD9V","Republican","Republican","White","Woman","55-64","HS or less","Control Venezuela",1,0,3,0.5,0,1
+"R_7JngKks0pCUYPGn","Republican","Republican","White","Woman","45-54","Some college/Associate","Control Venezuela",1,0,4,0.75,0,1
+"R_6CIzu2FkRuY5AYV","Republican","Republican","White","Woman","65+","HS or less","Treat Venezuela",0,0,5,1,0,1
+"R_5PcHHEYSCH7XI0X","Republican","Republican","White","Man","65+","BA+","Treat Venezuela",0,-1,1,0,0,1
+"R_6HAZ8QewGHiS1py","Democrat","Democrat","Black or African American","Man","65+","BA","Control Venezuela",0,-4,2,0.25,0,0
+"R_1VjYjSthnlbUJO9","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,4,4,0.75,0,1
+"R_6OvmIwjibrbrLnb","Democrat","Democrat","Hispanic or Latino","Woman","45-54","Some college/Associate","Control Venezuela",1,2,1,0,1,0
+"R_7e8NIPOcbEmqJCo","Republican","Republican","White","Man","25-34","HS or less","Treat Venezuela",0,-2,3,0.5,0,0
+"R_7S2JzRZoqSYbvUk","Democrat","Democrat","White","Man","35-44","BA+","Control Venezuela",1,1,5,1,1,0
+"R_3psyV130VKNb3Du","Republican","Republican","White","Woman","65+","Some college/Associate","Treat Venezuela",1,3,2,0.25,0,0
+"R_6GjMndxUPFvBvEM","Republican","Republican","White","Man","35-44","HS or less","Treat Venezuela",1,1,3,0.5,0,0
+"R_7gP2j4yP7nhM4HD","Democrat","Democrat","White","Woman","25-34","HS or less","Control Venezuela",0,1,5,1,1,1
+"R_6fviXswakgYtWxL","Democrat","Democrat","White","Woman","35-44","BA","Control Venezuela",1,2,4,0.75,1,0
+"R_3I6BIUOQJUIkwb7","Republican","Republican","Hispanic or Latino","Man","35-44","HS or less","Treat Venezuela",0,0,3,0.5,0,1
+"R_5NxMltFeqWR12Pb","Republican","Republican","White","Woman","65+","HS or less","Control Venezuela",1,0,4,0.75,0,1
+"R_3irID12iLj1avry","Democrat","Democrat","White","Woman","65+","HS or less","Treat Venezuela",1,4,4,0.75,0,1
+"R_15GxQ8gxHfluq1H","Democrat","Democrat","Hispanic or Latino","Woman","25-34","BA","Treat Venezuela",0,-1,5,1,0,1
+"R_7j2jmp7fWlusV0B","Democrat","Democrat","Black or African American","Woman","25-34","BA+","Control Venezuela",1,-1,3,0.5,1,0
+"R_3qgDtI24Okvp143","Democrat","Democrat","White","Man","35-44","BA+","Treat Venezuela",1,1,5,1,1,0
+"R_3CBLev4XO9EdnLe","Republican","Republican","White","Man","35-44","BA+","Control Venezuela",1,1,4,0.75,1,1
+"R_6rlxLzetLbSYNi2","Democrat","Democrat","Black or African American","Man","65+","BA","Control Venezuela",0,1,4,0.75,0,0
+"R_5sRvznCGPL9A7UY","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,0,3,0.5,0,1
+"R_6qfCpTKDbk4h1wJ","Democrat","Democrat","Hispanic or Latino","Man","25-34","BA","Control Venezuela",0,-4,2,0.25,1,0
+"R_3uIlei3ByMYMyQq","Democrat","Democrat","White","Man","35-44","BA+","Treat Venezuela",0,-1,5,1,1,0
+"R_6TQWmD7o4lvxmG8","Democrat","Democrat","White","Man","25-34","BA+","Treat Venezuela",1,1,3,0.5,1,0
+"R_5PDX1hK3XPk4qtz","Republican","Republican","White","Man","18-24","BA+","Control Venezuela",0,-1,2,0.25,0,1
+"R_54fc43Do5nCJpsd","Independent","Democrat","White","Woman","45-54","HS or less","Treat Venezuela",0,0,3,0.5,1,1
+"R_3rPxSIIGMBHelC7","Democrat","Democrat","Hispanic or Latino","Woman","65+","HS or less","Control Venezuela",1,0,2,0.25,0,0
+"R_5hBkGuGtUZkyV2H","Republican","Republican","Black or African American","Woman","25-34","HS or less","Treat Venezuela",1,-1,4,0.75,1,0
+"R_7cC7zKMpoDHZHuV","Democrat","Democrat","Black or African American","Man","35-44","BA+","Control Venezuela",1,4,1,0,1,0
+"R_6PegrzZ4gVhUSXn","Republican","Republican","White","Man","65+","HS or less","Control Venezuela",1,6,1,0,0,1
+"R_39aKI7cDaWdNfPC","Democrat","Democrat","Hispanic or Latino","Woman","25-34","Some college/Associate","Treat Venezuela",1,0,3,0.5,1,0
+"R_3VreevyL9zjvw65","Republican","Republican","White","Man","25-34","HS or less","Control Venezuela",0,0,3,0.5,1,1
+"R_1966yHtYV13YXoR","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",0,-2,2,0.25,1,0
+"R_7qu5hwYsXuEWiLT","Democrat","Democrat","Asian","Man","18-24","BA","Treat Venezuela",0,-2,3,0.5,0,0
+"R_7B9xa1nPa3l1JHO","Democrat","Democrat","White","Man","25-34","Some college/Associate","Control Venezuela",0,-4,3,0.5,1,0
+"R_30pzHE9CY3cbqnB","Independent","Democrat","White","Man","55-64","Some college/Associate","Control Venezuela",1,2,1,0,1,0
+"R_3qVWKve8TbvdqMu","Republican","Republican","White","Woman","25-34","HS or less","Control Venezuela",0,0,3,0.5,1,0
+"R_5i9z67m58JJptbp","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,4,4,0.75,0,0
+"R_5mxsMbAFBONWDgB","Democrat","Democrat","Asian","Woman","55-64","BA","Treat Venezuela",0,-1,3,0.5,0,1
+"R_5QDJhSlCEolRtEO","Republican","Republican","White","Man","55-64","BA","Treat Venezuela",1,2,4,0.75,0,1
+"R_73WX599xkk03S8Z","Republican","Republican","White","Woman","45-54","HS or less","Control Venezuela",0,-1,3,0.5,1,0
+"R_3sB1nEVHyAvH3VA","Democrat","Democrat","Black or African American","Man","45-54","HS or less","Control Venezuela",1,0,4,0.75,1,0
+"R_7fwODcT6sRGmLTQ","Democrat","Democrat","Black or African American","Woman","45-54","HS or less","Treat Venezuela",1,0,1,0,1,0
+"R_19agOhmmTgZGsoi","Democrat","Democrat","White","Man","18-24","HS or less","Control Venezuela",0,-1,1,0,1,0
+"R_5379DJqaZUiYob7","Republican","Republican","White","Man","18-24","HS or less","Treat Venezuela",0,-2,3,0.5,1,0
+"R_5uKbzPiPidoOPN4","Republican","Republican","White","Woman","65+","BA","Control Venezuela",1,0,2,0.25,0,0
+"R_5NCWlg0c6lo7Uyl","Democrat","Democrat","Black or African American","Man","35-44","BA","Treat Venezuela",1,0,2,0.25,1,0
+"R_5JFvFxJRpXTbQWS","Republican","Republican","White","Man","35-44","BA+","Control Venezuela",1,2,4,0.75,1,1
+"R_3dW0rQoXVgYzqU9","Republican","Republican","White","Man","18-24","HS or less","Treat Venezuela",0,-4,2,0.25,0,1
+"R_6BnXmMcYSPWiIHn","Democrat","Democrat","Hispanic or Latino","Woman","25-34","HS or less","Control Venezuela",1,4,1,0,1,0
+"R_3aPIoqeAqQILYon","Republican","Republican","White","Woman","65+","Some college/Associate","Treat Venezuela",0,0,5,1,0,1
+"R_6dJXPouVmGDl0YM","Republican","Republican","White","Woman","18-24","HS or less","Control Venezuela",0,-3,3,0.5,0,0
+"R_6zNKi1FNszrPT02","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,0,3,0.5,1,1
+"R_53185zEbCtJ9hvu","Democrat","Democrat","Black or African American","Woman","65+","BA","Control Venezuela",1,4,1,0,0,1
+"R_3RNRBncnsJ4MHSN","Republican","Republican","White","Man","45-54","HS or less","Treat Venezuela",1,0,3,0.5,0,1
+"R_7oHlnpeO3n7leKY","Democrat","Democrat","Black or African American","Woman","55-64","BA","Control Venezuela",1,1,1,0,1,0
+"R_3flFpmBjnmn6AhZ","Democrat","Democrat","White","Woman","45-54","HS or less","Treat Venezuela",0,-2,3,0.5,1,1
+"R_6jqa48qlEpbNSdB","Republican","Republican","Hispanic or Latino","Woman","45-54","Some college/Associate","Control Venezuela",0,-1,2,0.25,0,1
+"R_37Qlr8nnjcInocM","Republican","Republican","White","Woman","35-44","HS or less","Treat Venezuela",0,0,2,0.25,1,1
+"R_3rVEeOKr3XLscmL","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",0,-3,1,0,0,0
+"R_7Mxtnfleby8w4Dg","Democrat","Democrat","Black or African American","Man","18-24","HS or less","Control Venezuela",1,6,1,0,1,1
+"R_7CHJQNdpDp0CRQd","Democrat","Democrat","Asian","Man","45-54","BA","Control Venezuela",1,0,3,0.5,0,1
+"R_5R9AI8abVr3aK3a","Democrat","Democrat","Black or African American","Woman","25-34","HS or less","Treat Venezuela",1,3,4,0.75,1,0
+"R_7H5LPKUwfbCKdA4","Independent","Republican","Black or African American","Woman","55-64","Some college/Associate","Control Venezuela",0,0,1,0,0,1
+"R_60vo675470pm7KC","Republican","Republican","Black or African American","Woman","25-34","HS or less","Treat Venezuela",1,0,2,0.25,1,1
+"R_6cSKOCm1BNGCN94","Independent","Democrat","White","Woman","35-44","BA","Control Venezuela",1,3,2,0.25,1,0
+"R_7K6IcAGMf5MHyiw","Democrat","Democrat","White","Man","45-54","HS or less","Treat Venezuela",1,-1,1,0,1,0
+"R_7HbKM6uNzeawerZ","Democrat","Democrat","Hispanic or Latino","Woman","25-34","BA","Control Venezuela",1,0,1,0,1,0
+"R_5SuJTOCCj6vK586","Democrat","Democrat","Black or African American","Woman","55-64","BA+","Treat Venezuela",1,6,3,0.5,0,0
+"R_6H5AcJOT3Qs5Z4S","Republican","Republican","Black or African American","Man","25-34","HS or less","Treat Venezuela",0,1,2,0.25,1,0
+"R_6g2nkTWNQ0vQciR","Independent","Republican","White","Man","65+","BA","Control Venezuela",1,4,4,0.75,0,1
+"R_1PctqeuwIkybzNq","Republican","Republican","White","Man","35-44","BA+","Control Venezuela",1,0,3,0.5,1,0
+"R_5pAthTAIQJspvag","Republican","Republican","Black or African American","Man","18-24","HS or less","Treat Venezuela",0,-4,4,0.75,1,1
+"R_6CfspVNdaGEq0yV","Democrat","Democrat","White","Something else (please specify)","25-34","Some college/Associate","Control Venezuela",1,0,1,0,1,0
+"R_3QYVII8DUbtJyHn","Republican","Republican","White","Man","25-34","HS or less","Treat Venezuela",1,1,5,1,0,1
+"R_2pDzw7PBEXtYFSt","Democrat","Democrat","Asian","Woman","25-34","BA+","Control Venezuela",0,-3,1,0,1,1
+"R_7rreI2G7pVqeLnX","Democrat","Democrat","Black or African American","Woman","45-54","BA","Treat Venezuela",1,1,4,0.75,0,1
+"R_6JLvadkm82OIeab","Democrat","Democrat","Black or African American","Man","35-44","HS or less","Control Venezuela",1,2,3,0.5,0,1
+"R_62WQ4iCzRGMv9hz","Democrat","Democrat","White","Woman","18-24","BA","Treat Venezuela",0,0,1,0,1,0
+"R_30PMAKwlfKlpSqc","Democrat","Democrat","White","Woman","55-64","HS or less","Control Venezuela",1,6,2,0.25,1,0
+"R_397LRLlqmXHBR4t","Democrat","Democrat","Hispanic or Latino","Woman","18-24","BA","Treat Venezuela",1,6,1,0,1,0
+"R_7UPUGIGSSa9U4uJ","Democrat","Democrat","Black or African American","Man","65+","Some college/Associate","Control Venezuela",1,0,1,0,0,1
+"R_79vn67MURQlbuP7","Republican","Republican","White","Woman","45-54","Some college/Associate","Treat Venezuela",0,-1,1,0,1,0
+"R_6m2epxTNs6InEjJ","Democrat","Democrat","Black or African American","Man","35-44","BA","Control Venezuela",1,6,1,0,0,0
+"R_1xL9UO6FoPOWbjP","Democrat","Democrat","White","Woman","18-24","BA","Treat Venezuela",1,0,3,0.5,1,0
+"R_5q89Xk6eIU9m0h0","Democrat","Democrat","White","Man","65+","BA","Control Venezuela",0,-3,2,0.25,0,0
+"R_5rxFYRGknrKziFQ","Republican","Republican","Black or African American","Man","35-44","BA","Treat Venezuela",0,-1,4,0.75,1,1
+"R_5oMkEp214sZ3uIS","Democrat","Democrat","White","Man","55-64","HS or less","Treat Venezuela",1,6,5,1,1,0
+"R_36LGVl7s9p3ITIt","Democrat","Democrat","White","Woman","25-34","HS or less","Control Venezuela",0,5,2,0.25,0,1
+"R_3q1qytqAOY80Snb","Democrat","Democrat","Other","Woman","18-24","Some college/Associate","Treat Venezuela",0,0,4,0.75,1,0
+"R_7M4jXHy8vKefvKe","Democrat","Democrat","White","Woman","25-34","BA+","Control Venezuela",1,2,2,0.25,0,0
+"R_6ffPDIxlmNljGg7","Republican","Republican","White","Man","35-44","HS or less","Treat Venezuela",1,3,4,0.75,0,0
+"R_5GAPkuNUo6AzLsP","Democrat","Democrat","Black or African American","Woman","25-34","HS or less","Control Venezuela",1,1,3,0.5,1,0
+"R_5o6zr6J827yi6Sl","Democrat","Democrat","Black or African American","Man","35-44","HS or less","Treat Venezuela",1,1,3,0.5,1,0
+"R_5mmZ5tla3TWupcO","Democrat","Democrat","White","Man","65+","Some college/Associate","Control Venezuela",1,5,1,0,1,0
+"R_6CIzloUhEexH6N3","Republican","Republican","White","Woman","35-44","BA","Treat Venezuela",1,0,3,0.5,0,1
+"R_5qr5E0M5Qqb863F","Republican","Republican","White","Woman","55-64","Some college/Associate","Control Venezuela",0,-4,5,1,0,1
+"R_34qInm4HT2sfM2L","Democrat","Democrat","White","Man","65+","BA+","Treat Venezuela",0,0,1,0,0,1
+"R_6Ld5eSU12mN6F6o","Republican","Republican","White","Man","18-24","Some college/Associate","Control Venezuela",1,2,4,0.75,1,0
+"R_1ikYuP2KcxKMMeJ","Democrat","Democrat","Black or African American","Man","35-44","HS or less","Treat Venezuela",1,3,5,1,1,1
+"R_7YfvaS9qBdCsvnH","Democrat","Democrat","Black or African American","Woman","25-34","Some college/Associate","Control Venezuela",1,3,5,1,0,0
+"R_5OZHLbURlTgkVFC","Independent","Democrat","White","Man","18-24","Some college/Associate","Treat Venezuela",1,-1,5,1,0,1
+"R_7DwnmiADNMX8EFv","Democrat","Democrat","Black or African American","Woman","65+","Some college/Associate","Control Venezuela",1,0,1,0,1,0
+"R_5QofaTsojk7p5We","Democrat","Democrat","Hispanic or Latino","Woman","45-54","Some college/Associate","Control Venezuela",1,1,3,0.5,1,0
+"R_52xi5yIKA4ydctR","Democrat","Democrat","White","Woman","18-24","BA","Treat Venezuela",0,-1,2,0.25,0,1
+"R_7OMX0r35nZSNXyQ","Democrat","Democrat","White","Man","25-34","Some college/Associate","Control Venezuela",0,0,1,0,1,0
+"R_7NQI45YuB9g1s3n","Democrat","Democrat","Hispanic or Latino","Woman","35-44","BA","Control Venezuela",1,1,1,0,1,0
+"R_3HiZX0uKONEXpyA","Democrat","Democrat","Asian","Woman","18-24","HS or less","Treat Venezuela",1,0,1,0,0,0
+"R_64au2Dx0UCwb3DH","Republican","Republican","Hispanic or Latino","Man","18-24","Some college/Associate","Control Venezuela",0,-1,2,0.25,1,0
+"R_5kNRqVo53x0YGAA","Democrat","Democrat","Hispanic or Latino","Woman","35-44","Some college/Associate","Treat Venezuela",1,-1,3,0.5,0,0
+"R_7akT7Kfpy2j02wJ","Democrat","Democrat","Hispanic or Latino","Man","35-44","BA+","Control Venezuela",0,-2,1,0,1,0
+"R_7ZULTCW02ZOwhoQ","Democrat","Democrat","White","Woman","18-24","Some college/Associate","Treat Venezuela",1,0,2,0.25,1,0
+"R_7O7T2WzBeVZuoLf","Democrat","Democrat","Hispanic or Latino","Man","65+","Some college/Associate","Treat Venezuela",1,0,3,0.5,1,0
+"R_3fdru2asRlub3Ld","Republican","Republican","Hispanic or Latino","Woman","45-54","Some college/Associate","Treat Venezuela",0,-2,5,1,0,1
+"R_5XnfHKlKMUpEsUO","Democrat","Democrat","White","Man","65+","BA+","Control Venezuela",1,1,1,0,0,0
+"R_7knZaKPmRAxNIqJ","Democrat","Democrat","White","Man","25-34","BA","Control Venezuela",0,0,1,0,1,0
+"R_5DUchSwZOcKRa2l","Republican","Republican","Hispanic or Latino","Woman","35-44","Some college/Associate","Treat Venezuela",1,3,3,0.5,0,1
+"R_50TYOYKbQVlGqoA","Democrat","Democrat","Hispanic or Latino","Woman","55-64","BA","Treat Venezuela",1,4,4,0.75,1,0
+"R_5EwxQcmucRs3u4p","Democrat","Democrat","White","Man","35-44","Some college/Associate","Control Venezuela",1,1,2,0.25,1,0
+"R_1MRtgvKLC0fURi1","Democrat","Democrat","White","Woman","65+","BA","Treat Venezuela",1,0,1,0,1,0
+"R_3oKHDLOLJOqKdnB","Democrat","Democrat","White","Man","65+","BA+","Control Venezuela",1,1,3,0.5,0,0
+"R_3JHfojt6SKLU0zD","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",0,0,3,0.5,0,0
+"R_3iu9qLOk3WXzI7n","Democrat","Democrat","White","Woman","55-64","BA+","Control Venezuela",1,3,1,0,1,0
+"R_7cdqcwHlhEoF1pc","Democrat","Democrat","Hispanic or Latino","Man","35-44","BA","Treat Venezuela",1,0,1,0,1,0
+"R_1KpxR16b7T6uyhc","Democrat","Democrat","Hispanic or Latino","Woman","18-24","HS or less","Control Venezuela",1,0,2,0.25,1,0
+"R_7HoGQp1GBmtqen6","Republican","Republican","White","Woman","18-24","Some college/Associate","Treat Venezuela",1,3,2,0.25,1,1
+"R_1M43k6NX60egmLS","Republican","Republican","Hispanic or Latino","Man","18-24","BA","Control Venezuela",0,-2,2,0.25,0,1
+"R_1pLJosskusbRklk","Democrat","Democrat","White","Woman","18-24","Some college/Associate","Treat Venezuela",1,0,2,0.25,1,0
+"R_7CCOSGDpgbLSMou","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",1,1,3,0.5,0,1
+"R_1156lelkhiDFTT3","Republican","Republican","White","Woman","35-44","BA","Control Venezuela",1,0,5,1,0,1
+"R_1L1tPKRH5AbK5kB","Democrat","Democrat","Asian","Man","18-24","HS or less","Treat Venezuela",0,-2,1,0,1,0
+"R_6dE4nNd1XLCvGWe","Democrat","Democrat","White","Man","45-54","HS or less","Control Venezuela",1,4,5,1,1,0
+"R_3WUNQoGK8DLPVyQ","Democrat","Democrat","Black or African American","Woman","25-34","Some college/Associate","Control Venezuela",1,0,1,0,1,0
+"R_6ZDrwKvYAKCrpZJ","Republican","Republican","Hispanic or Latino","Woman","25-34","HS or less","Control Venezuela",0,-1,4,0.75,1,1
+"R_3NCGTX2PIY29iH7","Democrat","Democrat","White","Woman","35-44","BA+","Treat Venezuela",1,0,5,1,1,1
+"R_1ewVKnGsPNiFtep","Republican","Republican","White","Woman","65+","HS or less","Control Venezuela",1,0,5,1,0,1
+"R_3AHIoGIlTINFMFa","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,1,5,1,0,1
+"R_6frnPPE7X1QDVNI","Democrat","Democrat","White","Man","55-64","BA","Treat Venezuela",0,-2,2,0.25,0,1
+"R_3oRDZmICAJ9dld4","Republican","Republican","White","Woman","65+","HS or less","Control Venezuela",1,0,5,1,0,1
+"R_1IdeCE96x5p681A","Democrat","Democrat","White","Man","35-44","BA","Control Venezuela",1,3,2,0.25,1,0
+"R_7cwketXh05AxKH6","Republican","Republican","White","Woman","65+","BA","Control Venezuela",0,0,5,1,0,1
+"R_1NXFURtNQmXb6GR","Democrat","Democrat","White","Woman","18-24","BA","Treat Venezuela",0,0,4,0.75,0,0
+"R_6dNbivX3Qdkj4y9","Republican","Republican","White","Man","55-64","BA","Treat Venezuela",0,-1,4,0.75,0,1
+"R_6gS6tAkxErG49UZ","Independent","Republican","White","Woman","45-54","HS or less","Treat Venezuela",0,0,3,0.5,1,0
+"R_73R3BRSzus8kXCh","Democrat","Democrat","Hispanic or Latino","Woman","35-44","BA","Control Venezuela",0,0,1,0,1,0
+"R_5dfibb6hYZOSIY9","Republican","Republican","White","Woman","65+","BA","Treat Venezuela",0,-1,1,0,1,0
+"R_30JLfgbDDRBPLYw","Democrat","Democrat","Asian","Woman","18-24","HS or less","Control Venezuela",1,0,1,0,0,1
+"R_3FKD8MImh2RlUFJ","Republican","Republican","Hispanic or Latino","Woman","25-34","BA","Control Venezuela",1,3,2,0.25,1,0
+"R_5SNF5vh6R5h0ToR","Independent","Democrat","White","Man","18-24","BA+","Treat Venezuela",1,0,3,0.5,1,1
+"R_102gRPCjl1N0bmN","Republican","Republican","Hispanic or Latino","Woman","35-44","HS or less","Control Venezuela",0,-3,5,1,1,0
+"R_1Lp7cYD9GUj6LiU","Republican","Republican","Hispanic or Latino","Woman","18-24","HS or less","Treat Venezuela",1,0,5,1,0,1
+"R_35B0HcDhTvFd1K3","Democrat","Democrat","White","Man","25-34","BA","Treat Venezuela",1,3,1,0,1,0
+"R_5dvhrOVpobx9PV0","Democrat","Democrat","Asian","Woman","18-24","HS or less","Control Venezuela",1,0,2,0.25,1,0
+"R_7Lwcpu7nvuF01YU","Republican","Republican","White","Woman","25-34","BA+","Treat Venezuela",1,-1,5,1,1,1
+"R_3ekLK7WBRn92du5","Democrat","Democrat","White","Man","18-24","BA+","Control Venezuela",0,1,5,1,1,1
+"R_1g2411mu6efvMqW","Republican","Republican","White","Woman","55-64","HS or less","Control Venezuela",1,0,3,0.5,0,1
+"R_1QuW7fi5RTaH5hU","Independent","Democrat","Asian","Man","18-24","BA","Treat Venezuela",0,0,3,0.5,1,1
+"R_5SzSt7FIy2WlWed","Independent","Democrat","White","Woman","35-44","HS or less","Treat Venezuela",0,0,3,0.5,1,0
+"R_51RWO35CSkBXhyu","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",0,-1,3,0.5,0,0
+"R_3KvScdMBZaAEBvK","Republican","Republican","White","Woman","45-54","BA","Control Venezuela",0,1,4,0.75,0,1
+"R_6FeSIaaAMwHkDqL","Democrat","Democrat","White","Woman","65+","BA","Control Venezuela",1,3,1,0,1,0
+"R_61zEzTeHwiKKozh","Republican","Republican","White","Woman","25-34","HS or less","Control Venezuela",0,-3,2,0.25,0,1
+"R_6fBdILHt0GCLMl0","Democrat","Democrat","White","Woman","55-64","HS or less","Treat Venezuela",1,1,3,0.5,0,1
+"R_5hiSsKFmF8esH2F","Republican","Republican","White","Man","18-24","BA+","Treat Venezuela",1,1,4,0.75,0,1
+"R_3gLC1xw2hmXXDAE","Democrat","Democrat","White","Woman","35-44","BA","Control Venezuela",1,1,4,0.75,1,1
+"R_775DFLZGF8wYzjb","Republican","Republican","Black or African American","Woman","18-24","HS or less","Control Venezuela",0,1,5,1,1,1
+"R_3qEk7Dvd7UDBxiq","Republican","Republican","White","Man","45-54","Some college/Associate","Treat Venezuela",1,-1,4,0.75,0,1
+"R_7bFDyZ7wYvFvajn","Republican","Republican","White","Man","45-54","BA","Control Venezuela",1,3,5,1,0,1
+"R_5PNeRJQH2AviMVZ","Republican","Republican","White","Man","55-64","HS or less","Treat Venezuela",1,5,5,1,0,1
+"R_7TnQ5fXKBIoPNBM","Republican","Republican","White","Man","45-54","Some college/Associate","Control Venezuela",1,2,5,1,1,1
+"R_3Xibh2kpZkQvE5P","Republican","Republican","White","Man","25-34","BA","Treat Venezuela",0,-1,3,0.5,0,1
+"R_3S9rm3cNyh97Wt9","Democrat","Democrat","White","Woman","45-54","HS or less","Control Venezuela",1,0,2,0.25,0,1
+"R_5zRBErWlLvZehLH","Republican","Republican","White","Man","45-54","HS or less","Control Venezuela",1,-2,2,0.25,1,0
+"R_7GrGAQHSpcavxl4","Republican","Republican","White","Woman","18-24","Some college/Associate","Treat Venezuela",0,-1,3,0.5,1,0
+"R_7YS0sdOvDCiEhAR","Republican","Republican","White","Woman","55-64","HS or less","Treat Venezuela",1,1,4,0.75,0,1
+"R_1eJpYy9IKkbQ3nm","Independent","Democrat","White","Man","25-34","BA+","Control Venezuela",1,0,1,0,1,0
+"R_1QtinWYr0uPlybn","Democrat","Democrat","Black or African American","Man","18-24","HS or less","Treat Venezuela",1,3,4,0.75,1,1
+"R_6iQMknk7q7aMigF","Democrat","Democrat","White","Man","35-44","BA","Control Venezuela",1,2,1,0,1,0
+"R_6CVc2r726eYyTOy","Republican","Republican","White","Woman","45-54","Some college/Associate","Treat Venezuela",0,-1,2,0.25,1,1
+"R_3lzViOdPlsNvLQw","Democrat","Democrat","Other","Something else (please specify)","18-24","BA","Control Venezuela",1,0,1,0,1,0
+"R_7DSVIvyxezvrnFS","Democrat","Democrat","Black or African American","Woman","25-34","HS or less","Treat Venezuela",1,0,1,0,1,0
+"R_8pPK1sQTaeAE2T9","Democrat","Democrat","White","Woman","18-24","HS or less","Treat Venezuela",1,0,2,0.25,1,0
+"R_3sBbPiLgc5MuPpU","Democrat","Democrat","White","Woman","55-64","HS or less","Control Venezuela",0,1,2,0.25,1,0
+"R_3koc5ysgcfl561l","Independent","Republican","White","Man","35-44","BA","Treat Venezuela",0,0,3,0.5,0,1
+"R_7jTH2nRqBQDyTih","Republican","Republican","White","Man","35-44","HS or less","Control Venezuela",1,2,4,0.75,0,0
+"R_1jjnUt59zHnuWXO","Republican","Republican","Hispanic or Latino","Woman","35-44","BA","Treat Venezuela",1,3,4,0.75,0,1
+"R_3feonFc4YPV1hr8","Republican","Republican","White","Man","65+","BA","Treat Venezuela",0,-1,2,0.25,0,0
+"R_6CJSOeHZ9BWXL1I","Democrat","Democrat","White","Man","25-34","BA+","Control Venezuela",0,-1,1,0,1,0
+"R_1FA08XzbYZ0Gyl1","Democrat","Democrat","White","Woman","45-54","HS or less","Control Venezuela",1,5,1,0,1,0
+"R_3GDKW87QTm5M1jZ","Democrat","Democrat","White","Man","25-34","HS or less","Control Venezuela",0,0,1,0,1,0
+"R_1D60jADlU0rGXIt","Democrat","Democrat","White","Man","18-24","HS or less","Control Venezuela",1,0,2,0.25,1,0
+"R_1lPORy1nvcyaGtz","Democrat","Democrat","Hispanic or Latino","Woman","18-24","HS or less","Treat Venezuela",1,4,4,0.75,1,0
+"R_61coxCCN31SWMxZ","Democrat","Democrat","White","Man","25-34","BA","Treat Venezuela",1,0,1,0,1,0
+"R_72mkzzuQucMZFI5","Republican","Republican","White","Woman","65+","HS or less","Treat Venezuela",1,0,4,0.75,0,1
+"R_6XaCF1XDzz0MlRh","Independent","Republican","White","Woman","45-54","Some college/Associate","Control Venezuela",1,1,3,0.5,0,1
+"R_7UYm1VScuoijAiH","Democrat","Democrat","White","Woman","55-64","HS or less","Control Venezuela",1,0,4,0.75,0,1
+"R_6pwHTYuiDgQ3RjX","Republican","Republican","White","Woman","45-54","HS or less","Treat Venezuela",0,-1,3,0.5,1,0
+"R_1HFY0gdHnM0x5Iq","Republican","Republican","White","Woman","25-34","Some college/Associate","Treat Venezuela",0,0,5,1,0,1
+"R_7ufzvVfUpe2sPct","Democrat","Democrat","White","Man","25-34","BA","Control Venezuela",0,-3,4,0.75,0,1
+"R_5tpdlrcPae5xlYJ","Republican","Republican","White","Woman","25-34","BA","Treat Venezuela",1,1,3,0.5,0,1
+"R_11iWdMA7RXEknE4","Republican","Republican","White","Woman","25-34","BA+","Control Venezuela",1,-1,4,0.75,1,1
+"R_7OrZrHlDqxNBHYP","Democrat","Democrat","White","Man","45-54","BA","Treat Venezuela",0,-1,1,0,0,1
+"R_17ywvF3JyzrYRFD","Republican","Republican","White","Woman","55-64","BA","Treat Venezuela",0,0,4,0.75,0,1
+"R_34NlWkVc6azY5FG","Democrat","Democrat","Black or African American","Woman","25-34","HS or less","Control Venezuela",1,5,2,0.25,1,0
+"R_7j7YvkLCiXmJeSK","Democrat","Democrat","White","Woman","35-44","HS or less","Control Venezuela",0,0,3,0.5,1,0
+"R_382NFp2602BFGFP","Democrat","Democrat","White","Man","45-54","BA","Treat Venezuela",1,4,5,1,0,1
+"R_1bQsSJjxtKdPThD","Republican","Republican","White","Man","65+","HS or less","Control Venezuela",1,0,4,0.75,0,0
+"R_1dykBNIy86l1uz8","Republican","Republican","White","Woman","25-34","HS or less","Treat Venezuela",0,0,5,1,0,1
+"R_7v18fWtN74vOOyb","Democrat","Democrat","White","Man","45-54","BA+","Control Venezuela",0,0,2,0.25,1,0
+"R_1iX2T887nQoDhEa","Democrat","Democrat","White","Woman","35-44","BA","Treat Venezuela",1,0,1,0,0,0
+"R_5OeLeLiamkYscIs","Democrat","Democrat","Black or African American","Man","18-24","Some college/Associate","Control Venezuela",0,0,3,0.5,1,0
+"R_52xKIxOevRUZcyb","Democrat","Democrat","White","Man","45-54","BA","Control Venezuela",1,1,1,0,1,0
+"R_3FJt1LLT3lK3LTk","Republican","Republican","White","Woman","55-64","Some college/Associate","Treat Venezuela",1,2,2,0.25,0,0
+"R_7ptcLJNpsamd0HG","Democrat","Democrat","Asian","Man","18-24","BA","Control Venezuela",0,0,1,0,1,0
+"R_7B7ahPAMNXgiCDT","Democrat","Democrat","Other","Woman","25-34","Some college/Associate","Treat Venezuela",1,1,3,0.5,0,1
